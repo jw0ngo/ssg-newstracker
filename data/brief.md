@@ -1,64 +1,52 @@
-SSG Newstracker · Morning Brief · PE Clients · Sat 28 Nov, 07:37 SGT
-13 new stories since the last publish, 1 hot.
+SSG Newstracker · Morning Brief · PE Clients · Sun 29 Nov, 07:36 SGT
+8 new stories since the last publish.
 
-1. [HOT 70] EQT receives bids for minority stake in Singapore's HMI Medical
-   EQT · DealStreetAsia · 27 Nov
-   Why: EQT is reported to be moving on HMI Medical in Southeast Asia: a buy-side tech DD is being scoped now.
-   Call: Call the EQT Southeast Asia deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMifEFVX3lxTFB5RDNjQXFCNV8xaDBSVUZ6MVRkd2VDQ0pPWFdieVkweUxCMXFXT1hUSUI4eWxvX185OUI1bHhuaFpmWjVrbUlBMFdCMl8tT3Y2Vldhdmk0Zmg4SHpsMm5xS0VaYjMtZ2FHU1M2TXFjSHlVWnN4TUU5ODVHQ2g?oc=5
+1. [WARM 57] India's AI, startup boom still in early stages, says Peak XV's Anandan
+   Peak XV Partners · Business Standard · 28 Nov
+   Why: A reported move by Peak XV Partners in India or ANZ: not yet an event, but worth a watch.
+   Call: Watch; no call yet. Re-read when the next report lands.
+   https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ?oc=5
 
-2. [WARM 61] Samsung SDS to Cancel 27,614 Treasury Shares... Plans Separate Purchase of 195,000 Shares for Employees’ Compensation
-   KKR · 아시아경제 · 27 Nov
-   Why: Samsung SDS, a KKR portfolio company, is buying Treasury Shares.. in Asia: the integration plan is the open question.
-   Call: Call the KKR deal team covering Samsung SDS: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kVld0Y21wVFIxejJIQWNUQnpSOEhiUHRqblhNbEFqakQ4Ym5xdmhjRGtWeWE2SE8wMVpmVGpEWGVXT0s1VXJxaEJmb1RoSGNhRVRnOUxUMk9nYlJtUHIyODU3MWE?oc=5
+2. [WARM 55] Market Chatter: KKR in Talks to Buy EdgeCore at Valuation of Up to $10 Billion
+   KKR · Moomoo · 28 Nov
+   Why: KKR is reported to be moving on EdgeCore ($10 Billion): a buy-side tech DD is being scoped now.
+   Call: Call the KKR deal team today and offer to scope the buy-side tech DD before advisers are set.
+   https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVlPWVBicWd3WDlrUmwyODFwcGV0QnFBOHlwbXU4ZE9qSFhBY1k2NnZrYnlvajM3a1BMQ3VYcUdKNUttRkltSVBpeExOLXJleU5EaWktR0pNZDVxZGdVeDFRNzFDNU9keU5KMUh5NVZTdmFFaGJ0N0dMR3ozbHlsR1JOaUY0SHVhXzdMVkZXZFRKY3QzZHh5cXRlQXNpN1BEUVE?oc=5
 
-3. [WARM 60] Waystar to acquire Iodine Software from Advent and others for $1.25bn
-   EQT · PEI Private Equity · 25 Nov
-   Why: Waystar, a EQT portfolio company, is buying Iodine Software ($1.25bn): the integration plan is the open question.
-   Call: Call the EQT deal team covering Waystar: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWc4a3hsa0JKX1RoVWpBR2puMjk4ME16OGVYQ0ltV0R5eXZsd19zdzB4QXRPY3hOZmpPRS1XblNSYlhJUjZPbExvSm9OX3BWVmNUakZ5VnhkQUpvaFRyWkJNZTY2NEN0OWF4NHg4RjNhYkdYc0RBcXBMY2h1NXdvU09LNWc5XzRwUk5VWi1JcGg3TUFEN0NraWtSTlhHUEd2U1RjZzhENkxhQXA5aEZyQi1B?oc=5
-
-4. [WARM 55] Kalyan Jewellers Eyes ₹2,000 Crore Fundraise Through Candere and ATM Stake Sales; Warburg Pincus in Talks
-   Warburg Pincus · Kotak Neo · 23 Nov
-   Why: Warburg Pincus is reported to be moving on Kalyan Jewellers in India or ANZ (₹2,000 Crore): a buy-side tech DD is being scoped now.
-   Call: Call the Warburg Pincus India or ANZ deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMipwFBVV95cUxNSDlxV0lzMFVYZnFJbXpPNHM3dFlzY1N2MzROLUVHc3ZXeTZQVjdueUtnQUwwV2J0djhCWnhualNqQWpxS2twa1VKZERLbmo1bXBTeTByelZ2cWdzWTktOWxHb3BCMWZaSkxKOGpOSFFRU29VUFZtZW85ZHNxOHdYUllkbXJZZ0RkYUZ0LWJhVVhHVkVNSE10V2RieEFYcE9LWmRDRHl1UQ?oc=5
-
-5. [WARM 54] EQT Healthcare Growth to acquire Kelso Pharma from Apposite Capital; Ardian’s Fermax looks to expand in France with Noralsy deal
-   EQT · PEI Private Equity · 27 Nov · 6 outlets
+3. [WARM 54] EQT stock: Healthcare arm agrees to buy Kelso Pharma stake
+   EQT · ad-hoc-news.de · 28 Nov
    Why: EQT has agreed to buy Kelso Pharma in health IT: buy-side DD is done and the post-close tech agenda is open.
    Call: Pitch the EQT deal team the 100-day tech plan, an AI-readiness review and, if a carve-out, the separation work.
-   https://news.google.com/rss/articles/CBMi_wFBVV95cUxPWHFySXJKeG5VSGVjckZnbXNoN01tcFNXc0kyd3p4Z1dUSGtmd3VOc2lXT3hKWmlJcXU4S0JmMTR0TFVoQjN6ZS1fbjR5VFpJc2tQQ3dhODJNLXN1dDJXTEdLS1Z0bmFjblRrMUdaV0pPSUh6anE0V29VS1pFRjg3MVEwMTZwOTRNN3Frb1NsdEE1SEFadFdOZ0FydEVfcnBVTzYxa3d5ajI3VGk1ZVJkbTFyRU4xUDRCOWJFdURHSW53MXpfSjRKUXpYSTVqYnoxQkltVTRkSW5VZ1lMdUtrcFdvcFNVUXFjcUpuMy1DalBWdTVqZm9PNTVzM0FFUFU?oc=5
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWdtSjQ3bW0yWUdiNVRydVlKR1U1UTdlU2RGV2w2Z0lTaHdzUVd4UWxqMURmYXFtNHBwWUVrV0VFRFNDWGRsWlJtSmZNZXhsUkljT1NGRm1OeUtnLTYyQjRfdVhQb0xTWWZaYVpaaTZRZHRBVENqeFRYV2FYZ0NKcHFDWXB6ck16N25DNkc3UEFURzJ5bkhyYUw0Q0ZuSjA3YTlWWWFtaU51SVNPdy1hQzg5cXNINk0yMHRzUQ?oc=5
 
-6. [WARM 54] KakaoBank Mulls Acquisition of Lotte Card at Around 2 Trillion Won
-   TPG · 뉴스톱 · 24 Nov
-   Why: KakaoBank, a TPG portfolio company, is looking at Lotte Card (2 Trillion): tech DD on the target plus integration fit with the platform.
-   Call: Call the TPG deal team covering KakaoBank: offer target tech DD and an integration plan.
-   https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jTFZfSkhYVzF4cXBfWXh1X1ljT2d1d19zeWd3N3VXcldoWTBNSk9FNnBpRXVRSnlrOTNFREhzblM4aXJpMFEwQnBvR0hJUDJkSGRHdUNaUEFBMVRzcnc?oc=5
+4. [WARM 53] IPL 2027: Rinku Singh Likely to Become KKR Captain, opines Irfan Pathan; Ex-India batter backs him
+   KKR · myKhel · 28 Nov
+   Why: KKR is backing IPL in India or ANZ: confirmatory DD is likely done.
+   Call: Offer the KKR team an AI-readiness or scale-up diagnostic as the follow-on.
+   https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BFcEVrZ3NVYUU0VGpRU2R0bGlYMzI5cE9yamdWUjVKZTkweDgzSlhJcGc3bTNjOFZubGtaSHo5TGQydGZ5cE1Sc1NzSWR2WVFRanJJOTUzdTdSQmY3cnRFVkxLUUlpWThuMVhRcjhRNUJHOHBoalozQmRJa09TQlZDc1pwZlVRZGpTR19rNHVuWFQ2R25tZnFtZzg5dS1ZajYyalZkajQ3S1JVNERZWktwamVsaERBdzF3MEY1Nkx5TmQyaGlvZG8yZ3hSWnhNSlRJRg?oc=5
 
-7. [WARM 51] Kakao-TPG dispute draws scrutiny as IPO delays cloud investor exits
+5. [WARM 45] Kakao-TPG dispute draws investor attention as subsidiary IPO delays impede exits
    TPG · Chosunbiz · 28 Nov
    Why: TPG has pulled or paused the sale of Kakao in Asia: the asset will come back to market.
    Call: Stay close to the TPG portfolio team; a paused process is usually re-run within the year.
-   https://news.google.com/rss/articles/CBMilAFBVV95cUxQMFk1UWlVcmNmRl83NGFIVWNRSlQyWGlmZktCTHlkQ0JNUmJjUFRCZHdkZlZsRTlaRVdvaGlBMFFnT005ODE3a0YtWHp1Y2dUWWN0R3dHXzRIZUR0Q2lLQ014TkNpY2NMbzg1RV9rUEdRZHRpbjFiRC1LLTJ0VW8zdE04cFc5TXppMVpXTlpJVDNNeU1m0gGUAUFVX3lxTFAwWTVRaVVyY2ZGXzc0YUhVY1FKVDJYaWZmS0JMeWRDQk1SYmNQVEJkd2RmVmxFOVpFV29oaUEwUWdPTTk4MTdrRi1YenVjZ1RZY3RHd0dfNEhlRHRDaUtDTXhOQ2ljY0xvODVFX2tQR1FkdGluMWJELUstMnRVbzN0TThwVzlNemkxWldOWklUM015TWY?oc=5
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxPekhmcmVicjB0X0dobmxQWkhQZGdkS3dQdHhXcGFWbEotekdvbU8tbHV1a1BCbmx3RFZUSUQ3SVdQb0pLSEZwQlB5dFl5MjJxN2cxUVN2bU9oOExCbnhDUlBMOVg4Qk12ekpzeGRiN2gyUXE5RXVCbTFNOW1CbGtYVNIBlAFBVV95cUxQMFk1UWlVcmNmRl83NGFIVWNRSlQyWGlmZktCTHlkQ0JNUmJjUFRCZHdkZlZsRTlaRVdvaGlBMFFnT005ODE3a0YtWHp1Y2dUWWN0R3dHXzRIZUR0Q2lLQ014TkNpY2NMbzg1RV9rUEdRZHRpbjFiRC1LLTJ0VW8zdE04cFc5TXppMVpXTlpJVDNNeU1m?oc=5
 
-8. [WARM 48] Igloo debuts in Gulf with Dubai insurtech Democrance purchase
-   Openspace Ventures · Life Insurance International · 27 Nov
-   Why: Igloo, a Openspace Ventures portfolio company, is buying Gulf: the integration plan is the open question.
-   Call: Call the Openspace Ventures deal team covering Igloo: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnZhbE5mUG4zNUhvRXU2aHRkbndkSjcyZ3UzYkE4Ti1aQVoyRmh1WUs1ZGhJM1dJT3R6Z3FqNjVHVV91VmxOZGR2ODF0ZjlnTXdUcEE5dnNYd2Zkd29sZi1PdkpUZlhRV3pGUVkxcjM2SDVvSUk2bzJGQ0prUXozQnhDTWxtMWpWLVAyWA?oc=5
-
-9. [WARM 45] KKR planning to withdraw buyout proposal for Sankei Real Estate, sources say
-   KKR · The Japan Times · 27 Nov
-   Why: KKR has walked away from Sankei: the asset is still for sale.
-   Call: Call the other bidders’ deal teams; the one that stays in needs tech DD.
-   https://news.google.com/rss/articles/CBMiigFBVV95cUxOWHFFbzMwTzVyNGdwQ0ZiRktidzlUcFktN2hKYmJoNWF5VDFRa1c3UVAzU3BoMVdzZGhvbjU0TndOVHRLZUZONjg1R3RkcWlmRWpfMWNfMW1WSmhXelRKYzJibTN1U3lKSmRWX2drbEdyQVZUSlZfMUQ5MDA0LVhGX1VVNHFnUWlEUHc?oc=5
-
-10. [WARM 45] Barclays Capital Securities Discloses 3.15% Interest in DCC Energy PLC Amid Energy Capital Partners and KKR Takeover Offer
-   KKR · kalkine.co.uk · 26 Nov
-   Why: KKR is reported to be moving on Barclays: a buy-side tech DD is being scoped now.
+6. [WARM 45] KKR nears deal to buy Ivirma Global: Bloomberg
+   KKR · PEI Private Equity · 27 Nov
+   Why: KKR is reported to be moving on Ivirma Global: a buy-side tech DD is being scoped now.
    Call: Call the KKR deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM3NhOHEzc1psR1phQXc0TGc0N2RyUEsxeHBiUjJWbnhYclg5aFotdl9WVVdUT0pvOFg1ekU1enZiMGUxWVAzMzJYMXlKb2plVUpTU21YRU4yX29vMW5TOGxCSFZZRE5mV2syVlNfaldvenE0RTE2cGdwN0xrVndXQWxyeE1aMWtxdS1wbF9NOTZ0UlpzakFZWjU0bUxUNnY1NWtERkJsY18zMGVNRDMydUFpNW42SEMtQnVrYkJEVC1xWl8takx5NHM1clk4Qm5ibFpEMzZvdE10RktvY2RYTHUxSVM5Mm1OOFlLaWhOMlF4bmc?oc=5
+   https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWxNZmgtMGVOSkUwc085U3owYjY2Z1IzNm02MHpEbzM3Z3JVNzU2aklZeS1haVl5cWkxQXRoT2ZDT1M1TW9JWHYxZXJmc3NyR2VuNTRTTzdhTFBfVWlNZ3VMSzNXOU1GLVgyZ1ZLamc4WnJ3NmVENHZkT192SWFnSER5cmlaTkZSUTdEUm02aVlzR1U?oc=5
+
+7. [WARM 44] UAE Business: Igloo enters EMEA with acquisition of Dubai InsurTech Democrance
+   Openspace Ventures · Gulf Daily News (Bahrain) · 26 Nov
+   Why: Igloo, a Openspace Ventures portfolio company, is buying EMEA: the integration plan is the open question.
+   Call: Call the Openspace Ventures deal team covering Igloo: stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDNoNTFnb1lZa2xuX3NPNHVFVzJmeERob05Tc0ozUG9SdjM1MngxUDlKRmdfZmlzNVBhbFg1bGZQel9wU1J5Wkh6UVQtcVRsckROd01Qa0NhNVFJZ2RRTEFIVnpwb1hoRXJfOTdBcGM4OUpsTEhwaXhPTnVaNWNsX2JYYnZRMDZLYXdNNE41WXhyOTVnbGVIZ2paSWRZMVI0c0IxUVNSRUROQQ?oc=5
+
+8. [31] KKR completes $2.55 billion sale of CIRCOR Aerospace unit
+   KKR · Investing.com · 24 Nov
+   Why: KKR has exited CIRCOR Aerospace ($2.55 billion): capital is returning to the fund and the deal team is free for the next platform.
+   Call: Relationship touchpoint with the KKR team: ask what the next platform in APAC is.
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxOWU4yMHFHVTMzbDA2R0JLVFE4SENMNXA4YTJmem5xd2JQb0tFbF8waENOVmZfQkx3djV2R2hOM083bDJvYlp4OURCNTdBa2h0X2Q3MWw3OHY4SmJDQ1lwMXFNNllNMWhiUlRBX1BkVTBfbHd5ZXE5clRnM2xsUlJuOVlGNTRMUFBVQWJ6ZUdva3lDUy1lU1RUcHZkVGY0RkQyUDAwYVdhSW90UTF1MDFGSTh3?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/

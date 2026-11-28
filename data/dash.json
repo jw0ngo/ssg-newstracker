@@ -1,5 +1,5 @@
 {
- "at": "2026-11-27T23:37:11Z",
+ "at": "2026-11-28T23:36:44Z",
  "from": "2020-06",
  "to": "2026-11",
  "months": [
@@ -82,10 +82,22 @@
   "2026-10",
   "2026-11"
  ],
- "archived": 15861,
- "candidates": 308,
+ "archived": 15951,
+ "candidates": 311,
  "fromSignals": 31,
  "boltons": [
+  {
+   "n": 1,
+   "date": "2026-11-27",
+   "month": "2026-11",
+   "firm": "kkr",
+   "portco": "samsung-sds",
+   "buyer": "Samsung SDS",
+   "title": "Samsung SDS to Cancel 27,614 Treasury Shares... Plans Separate Purchase of 195,000 Shares for Employees’ Compensation",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kVld0Y21wVFIxejJIQWNUQnpSOEhiUHRqblhNbEFqakQ4Ym5xdmhjRGtWeWE2SE8wMVpmVGpEWGVXT0s1VXJxaEJmb1RoSGNhRVRnOUxUMk9nYlJtUHIyODU3MWE?oc=5",
+   "publisher": "아시아경제",
+   "stage": "signed"
+  },
   {
    "n": 1,
    "date": "2026-11-26",
@@ -108,6 +120,18 @@
    "title": "Vistra Underperforms Industry in the Past Year: Time to Buy or Wait?",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1ZuOGxpLXptV3RDLXN0bk0wZEtTTU1zTEhHd2hrYThVMVJJRUF1LUxIM0ZlbWtIaWFHWVg3Qmc4TjZad1V3NFhPRXp6ODJ6SmFhSUdxbHcyNm9iX2lOSE9ydFRadG5TY2lfanpsMEViS0R4bUE1Q1FyR3JhYVZ3eU1ORjlIWjhTTkdvY2FEaHRGWllUQ010THdoRnEtUGZLMGM5dDh2VWVPRk0?oc=5",
    "publisher": "Zacks Investment Research",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "firm": "eqt",
+   "portco": "waystar",
+   "buyer": "Waystar",
+   "title": "Waystar to acquire Iodine Software from Advent and others for $1.25bn",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWc4a3hsa0JKX1RoVWpBR2puMjk4ME16OGVYQ0ltV0R5eXZsd19zdzB4QXRPY3hOZmpPRS1XblNSYlhJUjZPbExvSm9OX3BWVmNUakZ5VnhkQUpvaFRyWkJNZTY2NEN0OWF4NHg4RjNhYkdYc0RBcXBMY2h1NXdvU09LNWc5XzRwUk5VWi1JcGg3TUFEN0NraWtSTlhHUEd2U1RjZzhENkxhQXA5aEZyQi1B?oc=5",
+   "publisher": "PEI Private Equity",
    "stage": "signed"
   },
   {
@@ -1384,7 +1408,7 @@
    "stage": "signed"
   },
   {
-   "n": 3,
+   "n": 4,
    "date": "2025-04-28",
    "month": "2025-04",
    "firm": "warburg-pincus",

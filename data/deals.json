@@ -2760,6 +2760,18 @@
   "firstSeen": "2026-11-02T23:38:36.994Z"
  },
  {
+  "id": "0df56e919ccd",
+  "firm": "eqt",
+  "title": "Commission’s approval of EQT FUNDS / CORZA BIOSURGERY BUSINESS now published",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNjZjeGhNR0MyZ1A3QzBJTzViTXF5TldsWmR5b1J4cjFmdy1HZkZVUFZwcGFTUGxKWGhPbWJXWHlmRXE0U1N5OGItVU90TWhrNVZsaUQ1UW5CX1pkcGZXVmlWaGRoQV9kbDVKMlFVMHM0a0hOWHJsYk1jZG83ZXhsbGEyY0NKWFZmd0ZZdFRqeTBxUTZvbmVNUHJneHB5Y2Vpc0E3M1otaUpUWHN4TnQ2SzA2Uk0tQQ?oc=5",
+  "date": "2026-11-27T09:41:42.000Z",
+  "summary": "",
+  "publisher": "EU Law Live",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "0e1e7141627c",
   "firm": "macquarie-capital",
   "title": "Macquarie-backed Blueleaf Energy and Universal Peak close financing on Malaysia tender-winning BESS project",
@@ -4707,6 +4719,19 @@
   "firstSeen": "2026-10-05T00:18:25.007Z"
  },
  {
+  "id": "17bcd133895d",
+  "firm": "tpg",
+  "title": "TPG to acquire Australia’s Infomedia in AUD651m take-private deal",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV200ODJJb2ZBYjlEWHdRZ05MZFpxX0lfOUxFaUhQUThtM2JlTW9kc19keGxDUWlWdDlNTEJsTzN4Yklnb3pLREFSaWdSc01RSE5SZlFFNlZPV0Z1THR1TTV5UnJ4R2t4R0NMdTR0R1ZrdTZST3gweHQ1THoyVmIzS2VLbzlUZWpwWkRWNHlRZ3NRNE9xMG9aZUtGYjJDeFRS?oc=5",
+  "date": "2026-11-24T16:31:13.000Z",
+  "summary": "",
+  "publisher": "Private Equity Wire",
+  "source": "portco:infomedia",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "infomedia"
+ },
+ {
   "id": "17cb9eec368d",
   "firm": "warburg-pincus",
   "title": "Ingenia Communities receives updated Warburg Pincus bid",
@@ -5697,6 +5722,19 @@
   "firstSeen": "2026-10-11T23:38:23.157Z"
  },
  {
+  "id": "1c8a088e636d",
+  "firm": "openspace",
+  "title": "UAE Business: Igloo enters EMEA with acquisition of Dubai InsurTech Democrance",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDNoNTFnb1lZa2xuX3NPNHVFVzJmeERob05Tc0ozUG9SdjM1MngxUDlKRmdfZmlzNVBhbFg1bGZQel9wU1J5Wkh6UVQtcVRsckROd01Qa0NhNVFJZ2RRTEFIVnpwb1hoRXJfOTdBcGM4OUpsTEhwaXhPTnVaNWNsX2JYYnZRMDZLYXdNNE41WXhyOTVnbGVIZ2paSWRZMVI0c0IxUVNSRUROQQ?oc=5",
+  "date": "2026-11-26T09:27:13.000Z",
+  "summary": "",
+  "publisher": "Gulf Daily News (Bahrain)",
+  "source": "portco:igloo",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "igloo"
+ },
+ {
   "id": "1c8c153de034",
   "firm": "tpg",
   "title": "Market Chatter: TPG in Talks to Buy UK Data Center Operator Ark for $5 Billion",
@@ -6311,6 +6349,18 @@
   "official": false,
   "firstSeen": "2026-10-12T23:37:41.243Z",
   "portco": "indira-ivf"
+ },
+ {
+  "id": "1f6489dfa5d9",
+  "firm": "kkr",
+  "title": "B-KKR - Airbus A321-251NX - HK express",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82Y1JSMDFFaVVqdURjRWY0MVdFMTFSNl9iYmdtRE45cFNpdjdPMEk4NGhvbTVPWkJGV2lUQWZuSXh5aFBSVzgzaDlEX0Z3aU83X1pHZU85UmJDRFB4Y3c?oc=5",
+  "date": "2026-11-28T04:41:36.000Z",
+  "summary": "",
+  "publisher": "Flightradar24",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "1f6676b4c9ef",
@@ -7459,6 +7509,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-22T23:38:43.493Z"
+ },
+ {
+  "id": "245e5f5b670f",
+  "firm": "kkr",
+  "title": "Rinku Singh Tipped to Become KKR Skipper as a New Leadership Era Beckons",
+  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mT3l5RWV4dGdnU21zQlBxX2oxVGxLbmEzUkdLbE1hQlZpT3NTZW5CNE9UekxfMDFhUlZsUE15ZUFZSUxXSjJ6RUJ4Vm5rTkxkU3ROWEVlRjBlc0xLLWFBcA?oc=5",
+  "date": "2026-11-27T08:00:00.000Z",
+  "summary": "",
+  "publisher": "TechnoSports Media Group",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "2462fe017df5",
@@ -9213,6 +9275,18 @@
   "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
+  "id": "2caa36996996",
+  "firm": "kkr",
+  "title": "Rinku Singh likely to be named KKR captain for IPL 2027, says Irfan Pathan",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hVUpBenFPQVdZS0hud0FEcTNmcXdNX1pSVjJQMENad3hWUzF6WHp1LTZMcmxKOXMzQWhVMTJJWmpHVkVNOHRCZmFJVXNTRGtwNTVTNy1CNTZYajRRbC1ZX0UxODg0eE9fb3VockltQ215M3MxMnRjOVN6WQ?oc=5",
+  "date": "2026-11-28T10:15:41.000Z",
+  "summary": "",
+  "publisher": "Munsif News 24x7",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "2cadf0421687",
   "firm": "kkr",
   "title": "KKR Real Estate Finance Trust Reports 57.3M Shares Outstanding and Strategic Review in Q3 2026 Filing",
@@ -9439,6 +9513,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-24T23:37:10Z"
+ },
+ {
+  "id": "2de09d2d5143",
+  "firm": "partners-group",
+  "title": "Delhivery takes Warburg Pincus, Partners Group and UK's BII to Singapore arbitration over Rs 51.9 crore",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdFlNZE5JSjMtbkcxVDRmTTBibzRzZFBUU1lsaXVZV3pCZ0I0V0d0SzdpS3M2UlVHeGU1UnprOEFSbmFZUHJJNFdxdUF5aDA2NEhRcnphX0JoeTBxSUNGV3FHOWhRV2hfNF8tMXViYWpESkp3aWVYT0wtZ1c3SjlfbXo4cG9qWjZVR1RnRFJzUi1VLWNfbzRaWXJ6NDEzVWpUSE5SZ00yVnJfU2lKMXFWRXdzU1FyOEt6aGM3WUJQM2FVa0p5eTJmTFFyV2pmclR4SG10eE50TmZzZ05m0gHcAUFVX3lxTE50WU1kTklKMy1uRzFUNGZNMGJvNHNkUFRTWWxpdVlXekJnQjRXR3RLN2lLczZSVUd4ZTVSems4QVJuYVlQckk0V3F1QXloMDY0SFFyemFfQmh5MHFJQ0ZXcUc5aFFXaF80Xy0xdWJhakRKSndpZVhPTC1nVzdKOV9tejhwb2paNlVHVGdEUnNSLVUtY19vNFpZcno0MTNValRITlJnTTJWcl9TaUoxcVZFd3NTUXI4S3poYzdZQlAzYVVrSnl5MmZMUXJXamZyVHhIbXR4TnROZnNnTmY?oc=5",
+  "date": "2026-11-28T10:04:56.000Z",
+  "summary": "",
+  "publisher": "Indian Startup News",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "2de0bc405780",
@@ -10021,18 +10107,6 @@
   "portco": "solifi"
  },
  {
-  "id": "2fdc8dc7a9f0",
-  "firm": "kkr",
-  "title": "Aon nears around $17B deal to buy KKR-backed USI Insurance – WSJ",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT1VabHR0TnpUQ3MyWFh4MUM2OHNSRldWRWw4dzh2Tjl5UkhNX3JvTDAtRzhwZTlVWlZtay10Ry1pY1pGcnllZ0Y2UUJYRkJLeFFaakxoVjdKV1g2Z29ZN3VDZGR2STZ6dVRRQ1lveFQ4Z3NsMnNVdFdabTFMeGtpQk1NeFRHQ3hyUzByNElhdVBUOEVk?oc=5",
-  "date": "2026-08-30T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Yahoo Finance",
-  "source": "backed",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "2fe63d30c8da",
   "firm": "eqt",
   "title": "EQT Raised Its Kakaku.com Tender Offer for a Sixth Time and Extended the Deadline to October 28",
@@ -10080,6 +10154,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-17T23:37:00Z"
+ },
+ {
+  "id": "3027f8799abd",
+  "firm": "kkr",
+  "title": "'Best option': Why Irfan Pathan and Aakash Chopra see Rinku Singh as the right choice to lead KKR",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOcU13YVdtNlczYTc2ZG53VVV0d2lFWjE2dnEzeGdqWWNDUG5mWjFEc3FMRVNNRklQLWR4SWE4aWJUX2hOTGNqUkx3azhqSHZLcVZjT29KSkV2Z2pVSjlSNEo0VWlGTjZQdWVIbk5BQlQtWk9VZFJYTGNPb1pHTlQ5LUpkbm8xZm9US3V3dzc0WFcwZk5LOS1wNkIweWI5bHBva0Rid0lnNDhiN2RZbW50QkdNakI1UkZsczVCbE1fSzEyZ216MFFDZmxtcUFOM1p2Mlo1MjU4dkVLMGVLbUJUVTk2LUZwc3NyaVRRcmpBRk9la1hMd1V5UDlHNXBSSGFpR0JUY04tLWd6c0RRcm5KXzlrb2ZNUdIBmwJBVV95cUxPaWZpMmY3WVY1X0JRSXhsXzJlWnBZU3JNVW8wWHZ2TU1hRS1KNUw3WkQxX01SZnhrYjlNNHZGOFcxcXFRVWlnNW53Q3ZYdFg1VmoyRWF3VkZkNU1DTW4zdldSUWhCUXo2UXFPUS1HR0hVLWhnYjR4Rkg2RXJtMU9BNURwZzJDQzBWR3FDSHpuY3ljMjRSeU1XSGZYR2lYNlRwaHN4a29VOE1ZSFRDNTB6aDNPTFY3cXlFR3RrVE16cVpsTHRJTkl5SW1EaTBrOGlBNzJyZjk1UjZSUVp3VGptMnluMTZ5U0daQU1WNXExdFRiUHhmVU9uMHIyVmFYakdxLWg5RldCNXFkSGNwbE44S0dRQzBNVlBnSzVj?oc=5",
+  "date": "2026-11-28T10:46:00.000Z",
+  "summary": "",
+  "publisher": "The Times of India",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "30399a7f03ee",
@@ -10405,6 +10491,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-18T23:37:41.361Z"
+ },
+ {
+  "id": "31d7d165caf3",
+  "firm": "warburg-pincus",
+  "title": "Delhivery takes Warburg Pincus, Partners Group and UK's BII to Singapore arbitration over Rs 51.9 crore",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdFlNZE5JSjMtbkcxVDRmTTBibzRzZFBUU1lsaXVZV3pCZ0I0V0d0SzdpS3M2UlVHeGU1UnprOEFSbmFZUHJJNFdxdUF5aDA2NEhRcnphX0JoeTBxSUNGV3FHOWhRV2hfNF8tMXViYWpESkp3aWVYT0wtZ1c3SjlfbXo4cG9qWjZVR1RnRFJzUi1VLWNfbzRaWXJ6NDEzVWpUSE5SZ00yVnJfU2lKMXFWRXdzU1FyOEt6aGM3WUJQM2FVa0p5eTJmTFFyV2pmclR4SG10eE50TmZzZ05m0gHcAUFVX3lxTE50WU1kTklKMy1uRzFUNGZNMGJvNHNkUFRTWWxpdVlXekJnQjRXR3RLN2lLczZSVUd4ZTVSems4QVJuYVlQckk0V3F1QXloMDY0SFFyemFfQmh5MHFJQ0ZXcUc5aFFXaF80Xy0xdWJhakRKSndpZVhPTC1nVzdKOV9tejhwb2paNlVHVGdEUnNSLVUtY19vNFpZcno0MTNValRITlJnTTJWcl9TaUoxcVZFd3NTUXI4S3poYzdZQlAzYVVrSnl5MmZMUXJXamZyVHhIbXR4TnROZnNnTmY?oc=5",
+  "date": "2026-11-28T10:04:56.000Z",
+  "summary": "",
+  "publisher": "Indian Startup News",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "31e3787fedcb",
@@ -12557,6 +12655,18 @@
   "firstSeen": "2026-11-25T23:36:33Z"
  },
  {
+  "id": "3d21403c2bb0",
+  "firm": "brookfield",
+  "title": "Brookfield-backed Modulaire Group acquires Mobile Mini UK",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkE4Q1hwTlRqY0NwQlY2S3RaYmZ3QUdzaW8zZWNLOE5QUThWbGRmakY0TnI3cTlzcmZST0JtckcxRlRFbkpqZGs0TEM3MW5QVWhjR2Vob2dVZUFrT2JIM0lwR0ZwTjlBTWNoTXZIT2poVUFTYUNLRmgyM01aYTNxUkFYdGt2VExMWXlxVVRuZmNTSmN1V3dTd2htcExCWlRuRkFB?oc=5",
+  "date": "2026-11-27T14:59:02.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "backed",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "3d2a3200f987",
   "firm": "kkr",
   "title": "KKR & Co.: Will The Last Private Credit Fund Please Turn Off The Lights (NYSE:KKR)",
@@ -12797,6 +12907,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-20T23:38:29.105Z"
+ },
+ {
+  "id": "3e914790bd7c",
+  "firm": "kkr",
+  "title": "Rinku Singh is the best option to lead KKR in IPL 2027, feels Irfan Pathan",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGxhdFQtNnR5SElNNnlfU08tQmhwSXg0T2s1cTcxNXBsNWQwMkFwWm1PVG5BUV9lMFNYTkt5Ny16MGtKeWRfX21YZnRieHpJdVlkODdWWVNiTUU5ODQ1VEx5Y3BtT1YyZWZzX2I3Wkx6LVhzMDkzcXJMbHRoM1U5MFdwYjR4NjJnSWlJZ182ZG1HZWk4Rm94TktaQmhnajlSVWFOWm5wZVBlVllKblkxZV85M25iaXZBdXFyb0Zn0gHDAUFVX3lxTFBBeDdXb3FtRnludEFndmszR2RQUnZYOUJnT1NYaklUY1BxWjhMRlVNMkMzRjlNWmQ3UTRsOTkySUgzbWl4Zk1TYkxyQUI1UUNpdDNTSGVyazZ2YmtJVGFxTTJ1aDkzTS0ySDdOa3RMWEdzYzlmVEdkOEhBaGNfM01aQVFYSDg4Y2psSG03M0RLUmljd1docFZlTHRqQXp0THFtdkV4RzREYnZaYVp0Z0VXTUtqcWdiUF9SNjJveHRnZkNRUQ?oc=5",
+  "date": "2026-11-28T15:49:43.000Z",
+  "summary": "",
+  "publisher": "India Today",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "3e921c01462f",
@@ -15885,6 +16007,18 @@
   "firstSeen": "2026-11-14T23:37:21Z"
  },
  {
+  "id": "4d1adefa485d",
+  "firm": "partners-group",
+  "title": "Partners Group Clinches StraitNZ Deal and Fund Split as Barclays Cuts Its Rating",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUGxiY1FILVd5LWNlTnN2dlJHRG9zTHVvT0prRnpSM3QyZXQyVGdBQlNOZkpMSDViSERpSHZ0SUtDNTc1WHR3WmpZSTJ6RVZtelc0YnRpZG1MaW4yNXRUTjlNVEFRcWtjWkYtNXp3dUR3Z2J6YUtyYURVVlpvVmhTRHZqUW85YTBMdHNnVmx6bGNSTndIZUhZRDc1TUxkcmJmcXhUMjVWbXJfZFVWUmtWLTdWMGppNHlmaEpDTUdBVGpzQjZEblFISk43SHd2S1BlV1ZNTC00NWZGQlV4aWswUFhldF9aRms?oc=5",
+  "date": "2026-11-28T14:52:37.000Z",
+  "summary": "",
+  "publisher": "ad-hoc-news.de",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "4d2b6eee5bcb",
   "firm": "kkr",
   "title": "KKR Refis Brooklyn Apartments With $95M Loan",
@@ -16401,6 +16535,18 @@
   "official": false,
   "firstSeen": "2026-11-23T23:36:45Z",
   "portco": "psi-software"
+ },
+ {
+  "id": "4f4b1b3e4ff2",
+  "firm": "eqt",
+  "title": "EQT: Regulatory requirements create 'durable demand' in TICC; CVC DIF to acquire medical waste biz",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYlNpcWxxNXhrRWIwREtRa003NzlfVFMzZlZIUERiUVpaMEtWckdCUjVoNUlWWTI1MnFXNFJtal9ZcjI0SE5yNUFrNk8xaVh5Tm5GRm56bmJXNU5IZmNaMWlhVC02dDJvME8zd3p4dDRnczFkV3BHNGtvVmRPcWRhNXVISF9nblZENWo4QmpOWGV6RklIN1Vwd3FlYy1PbUdLWm5VN2NqS2lfQ2taRG1XUHFBYjFqaEUzUGJqaVBodVd1SFFZTEo1UldYb1BUTnE4blRraQ?oc=5",
+  "date": "2026-11-27T09:56:16.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "4f4d503c270f",
@@ -17322,6 +17468,18 @@
   "firstSeen": "2026-11-09T23:40:00.470Z"
  },
  {
+  "id": "535626a2307d",
+  "firm": "tpg",
+  "title": "Kakao-TPG dispute draws investor attention as subsidiary IPO delays impede exits",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekhmcmVicjB0X0dobmxQWkhQZGdkS3dQdHhXcGFWbEotekdvbU8tbHV1a1BCbmx3RFZUSUQ3SVdQb0pLSEZwQlB5dFl5MjJxN2cxUVN2bU9oOExCbnhDUlBMOVg4Qk12ekpzeGRiN2gyUXE5RXVCbTFNOW1CbGtYVNIBlAFBVV95cUxQMFk1UWlVcmNmRl83NGFIVWNRSlQyWGlmZktCTHlkQ0JNUmJjUFRCZHdkZlZsRTlaRVdvaGlBMFFnT005ODE3a0YtWHp1Y2dUWWN0R3dHXzRIZUR0Q2lLQ014TkNpY2NMbzg1RV9rUEdRZHRpbjFiRC1LLTJ0VW8zdE04cFc5TXppMVpXTlpJVDNNeU1m?oc=5",
+  "date": "2026-11-27T21:00:00.000Z",
+  "summary": "",
+  "publisher": "Chosunbiz",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "53614da52e1b",
   "firm": "eqt",
   "title": "Private equity firm EQT launches Middle East platform and opens Abu Dhabi office",
@@ -17719,6 +17877,18 @@
   "firstSeen": "2026-10-31T22:53:53Z"
  },
  {
+  "id": "55927246c802",
+  "firm": "kkr",
+  "title": "Defending the Indefensible: Permira, KKR, 3i, Carlyle and Blackstone",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0xiR2xRa1VzMlBYM3I1cjhBMkl1WXpHNHI0cE51a04yLTZhRDllMnFUQnNRenZnSExLdGs4UXRXSW5tQlJLd1hRQmJRa0N4Uk0wMEdweERiN0lwRDN6ZVdsQ3JGUmdZY3JpU2JzeDFLaERVZWhGUTlUdEp4cnQyZGFzUHhiUHgwRDdtbWNGQ3ZBUmUwd2pOYWoyME1nVU5XYmx2ZW9BaU9UQW1Z?oc=5",
+  "date": "2026-11-28T14:29:18.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "55a2882b1fb5",
   "firm": "eqt",
   "title": "BPEA Private Equity Rebrands as Brooke Private Equity",
@@ -17947,6 +18117,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-22T23:38:43.493Z"
+ },
+ {
+  "id": "57f5ebb6d15e",
+  "firm": "kkr",
+  "title": "KKR & Co. Inc. (0Z1W.L) Seasonal returns chart",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xNW9FcURkRG9US2g1Rkp4YTVkdjdvNWNPRjJ4bUV0bm95aDRNMUttUDU1T1hqMWtUaFM0N1A2ai0tY0c1ZjhQcmJZcnBIS2xWbUtuTGxQVEl0LVU2aTVWeUJhb3A?oc=5",
+  "date": "2026-11-25T14:49:21.000Z",
+  "summary": "",
+  "publisher": "Yahoo Finance UK",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "580cc133589d",
@@ -21076,6 +21258,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-30T23:38:31.089Z"
+ },
+ {
+  "id": "673c01dcf175",
+  "firm": "kkr",
+  "title": "'Rinku Singh Best Option for KKR Captaincy in IPL 2027'",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONG1NZmt2blhvTE5fTUwwc25IVnFrTGxhdEpZZjJOdGlDN3BUM1JGa0NtREVtT2pEa3dkRmkwbjRVTWpqdko3RE1MMTQtU1dfWmJ6dzlCWFFZLVRnOXRJZVRxMHdaUkNlTmxLbHpucDVRdzJ0YU5XenlKSzAyZDdkZEVUdGVsanl2THVqdzlpOVRiSUZQcGR0S1FpeTZ3RUpkcGpGVzVZONIBqgFBVV95cUxNUy1LUVNVUEZZMUtlNWk5U2RwMDV6eXoyXzNmcmpWTGF6dTN3VkhpVnN1bUFWRXNueTV3aUttRU5CeU1rVl9JTFlJeURxVUlNOUZjUWZ2UFNKZm9YOXFzMkMzbm1mQmg5djlHRU5VVm96NFFNREs3NmszWEZjMUtLTHctUUJQNXVwOHV6d1BMRkhzZUw1ZHk0MEpCYzhNdnJFcDlQakNCalkxdw?oc=5",
+  "date": "2026-11-28T10:32:09.000Z",
+  "summary": "",
+  "publisher": "Rediff.com",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "6753fd5c482d",
@@ -27664,6 +27858,18 @@
   "firstSeen": "2026-11-06T23:38:26.940Z"
  },
  {
+  "id": "8992cf98ee43",
+  "firm": "kkr",
+  "title": "IPL 2027: Rinku Singh Likely to Become KKR Captain, opines Irfan Pathan; Ex-India batter backs him",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BFcEVrZ3NVYUU0VGpRU2R0bGlYMzI5cE9yamdWUjVKZTkweDgzSlhJcGc3bTNjOFZubGtaSHo5TGQydGZ5cE1Sc1NzSWR2WVFRanJJOTUzdTdSQmY3cnRFVkxLUUlpWThuMVhRcjhRNUJHOHBoalozQmRJa09TQlZDc1pwZlVRZGpTR19rNHVuWFQ2R25tZnFtZzg5dS1ZajYyalZkajQ3S1JVNERZWktwamVsaERBdzF3MEY1Nkx5TmQyaGlvZG8yZ3hSWnhNSlRJRg?oc=5",
+  "date": "2026-11-28T10:55:11.000Z",
+  "summary": "",
+  "publisher": "myKhel",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "899462b05be5",
   "firm": "kkr",
   "title": "KKR Real Estate Finance Trust Inc. Declares Preferred Stock Dividend",
@@ -28231,18 +28437,6 @@
   "official": false,
   "firstSeen": "2026-11-06T23:38:26.940Z",
   "portco": "sagility"
- },
- {
-  "id": "8c43c98dd055",
-  "firm": "kkr",
-  "title": "Aon Poised to Acquire KKR-Backed USI Insurance in $17 Billion Transaction",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZlpfRFRFRGVONzR6S1dPZmZyd3pqcWduU1NLWXdwOTViS3diamNzd2VlZ2llb2tXTGtVVGZyRnY5Ukk2Nlhha1l6RTRLZ21Gb1c3Z201VW5QTmlBamo1QmY3MENVdXAzREEtcGlFaTE0Sm01OEE?oc=5",
-  "date": "2026-08-30T07:00:00.000Z",
-  "summary": "",
-  "publisher": "BigGo Finance",
-  "source": "backed",
-  "official": false,
-  "firstSeen": "2026-10-12T23:37:41.243Z"
  },
  {
   "id": "8c45e29aaccf",
@@ -29895,6 +30089,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-18T23:37:55Z"
+ },
+ {
+  "id": "94e2afc8f74f",
+  "firm": "kkr",
+  "title": "Rinku Singh to lead KKR in IPL 2027? Former India star predicts Rahane’s successor",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb0tSejFxMEdDLWs2ZmJMS2I1TGN4WmpDNFhyS0NNTjBZYk1zV240U25YdEVYQTdkdG1sclRTQXRXMk5haDBKUFlZaHRDeTl0THkwR0drUGxQRWNDa1I2QU1fQmc3Rm41ampRZE1aV281N1ZXdkJGbVJ2QlRfcXk0bUhpc2x5QlBDOGUyM2NUZkRGeWIyUlA2UUVpNGxLQ2pyMFgyMUY5X3hCYWJqUTN1MzdMclU0U1RhdEJtRW9HVS1aQS1uX3cxRGpsQlTSAdIBQVVfeXFMUE84eVlhNk5HaHhPcGRkQVZaWE5iQWtmblRmMks3VXVYbm9Ya180NzAyMXAwcU9mT3ZRenRRaUxrWWtVTHRTRUxxWWdTcGswcnNKWU1WaUZiMzRiWncyYUVCYXRxQWVPSzRCWVdNS3dsb1dDY1RIYVVPYXlvamlQZVJhX2ZhbXZTT2tia0s4cWszeFQtNUZpcDBnR1VIcDU4V1BTVi1ZOGs2OVdJX19aZU96SEZNOG1zX1BCYmpjdE5DMkdONEl6RW1tbjlwUjdkcE53?oc=5",
+  "date": "2026-11-28T10:52:00.000Z",
+  "summary": "",
+  "publisher": "The Statesman",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "94e68e7151a4",
@@ -31961,6 +32167,18 @@
   "firstSeen": "2026-10-11T23:38:23.157Z"
  },
  {
+  "id": "9ef4b1f77d88",
+  "firm": "kkr",
+  "title": "KKR ritirerà l'offerta di acquisizione per Sankei Real Estate - Bloomberg News",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YOWhoLVVBYkNlTFZFRXdHZDR4X3dNMGFPeGN1QzZwd0x2RFNiMWcwV3U0NGlaRmRmYnZsSFBpSmprX0daVjE2ekhfT1dFbF9sM3hYbi1VNEc4N1A0T2ZuNVIyMlozR0RiZU5sNi1GR2ZTRVdWaTl5VA?oc=5",
+  "date": "2026-11-26T10:05:03.000Z",
+  "summary": "",
+  "publisher": "TradingView",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "9ef9b5463875",
   "firm": "peak-xv",
   "title": "Paytm to invest up to ₹200 crore in Funding Societies subsidiaries, acquire 19.1% stake in CardUp",
@@ -33396,6 +33614,18 @@
   "firstSeen": "2026-10-11T23:38:23.157Z"
  },
  {
+  "id": "a6e138b3d823",
+  "firm": "kkr",
+  "title": "Market Chatter: KKR in Talks to Buy EdgeCore at Valuation of Up to $10 Billion",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVlPWVBicWd3WDlrUmwyODFwcGV0QnFBOHlwbXU4ZE9qSFhBY1k2NnZrYnlvajM3a1BMQ3VYcUdKNUttRkltSVBpeExOLXJleU5EaWktR0pNZDVxZGdVeDFRNzFDNU9keU5KMUh5NVZTdmFFaGJ0N0dMR3ozbHlsR1JOaUY0SHVhXzdMVkZXZFRKY3QzZHh5cXRlQXNpN1BEUVE?oc=5",
+  "date": "2026-11-27T23:40:30.000Z",
+  "summary": "",
+  "publisher": "Moomoo",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "a6e29548b5ef",
   "firm": "eqt",
   "title": "[Japan M&A] Bain/LY Top EQT's ¥3,682 Kakaku Bid at ¥3,700 W/O KDDI, ¥3,720 W/ KDDI. EQT's Ball Now.",
@@ -34590,6 +34820,18 @@
   "firstSeen": "2026-11-09T23:40:00.470Z"
  },
  {
+  "id": "aca581161ad8",
+  "firm": "warburg-pincus",
+  "title": "Delhivery Takes Warburg Pincus, BII To Arbitration Over Ecom Express Deal",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcFRkU3FyYWVqTEMyOHRCOFptbUFrbTFab01UVDZHZkhMQVJFZ2wtMXBLU0E2aUg3OS1DMlcxM3p0VTR5eXdnMHZwX0IyMmpWSXJwUWFIWm5FT2daZzRmWl9zMXo1VTQxWkQyOWhNZkVXakhmZWl6ZDdhcFlESGZLNnVBYlBOMlZVN2ZpWWE4ZU0yMEpoSENMTjFQZkg?oc=5",
+  "date": "2026-11-28T06:22:33.000Z",
+  "summary": "",
+  "publisher": "Inc42",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "acac1517828e",
   "firm": "tpg",
   "title": "UnitedHealth Partners with TPG to Strengthen Underperforming Florida Clinics",
@@ -35155,6 +35397,18 @@
   "firstSeen": "2026-11-07T23:40:07.729Z"
  },
  {
+  "id": "af8c5c111384",
+  "firm": "kkr",
+  "title": "KKR completes $2.55 billion sale of CIRCOR Aerospace unit",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWU4yMHFHVTMzbDA2R0JLVFE4SENMNXA4YTJmem5xd2JQb0tFbF8waENOVmZfQkx3djV2R2hOM083bDJvYlp4OURCNTdBa2h0X2Q3MWw3OHY4SmJDQ1lwMXFNNllNMWhiUlRBX1BkVTBfbHd5ZXE5clRnM2xsUlJuOVlGNTRMUFBVQWJ6ZUdva3lDUy1lU1RUcHZkVGY0RkQyUDAwYVdhSW90UTF1MDFGSTh3?oc=5",
+  "date": "2026-11-24T12:42:35.000Z",
+  "summary": "",
+  "publisher": "Investing.com",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "af9aa7f45954",
   "firm": "kkr",
   "title": "KKR closes complex Internet Brands transaction; private equity bets on staffing",
@@ -35228,6 +35482,18 @@
   "firstSeen": "2026-11-17T23:37:00Z"
  },
  {
+  "id": "aff829bc5b17",
+  "firm": "peak-xv",
+  "title": "India's AI, startup boom still in early stages, says Peak XV's Anandan",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOHlMX0JlcmE1SUp2UWs1ckVjN1NLTjJuakFGN1YzVm9jU2VTMnB4TU5jRlM2c1FSNVZ3NHZ6QVRpaFpXVUxoT2lTWVI3ZnR0amtjaWtBdHhjUUhlcmxvUW0wYmxkMEdBZFpoRXlLX0g4aWhxOHdZcXVIbEpSUFkzWVNCbnctTkZtelYtOVQxWlFtemtJS0s4YzJRZlE5UkhwMkF3Y09maElqNHB4akxBRDdpemx5VHFvbzh5RXhCbHNDV0xQN2tlZDFB0gHPAUFVX3lxTFBaVm1WV2NvbTJ0QXJIMHRaUjdvdW9pNDYzU19tT3M4VDBVc3JtN0QtZHEtRXdLanNoOUkxMGZRTTFkdE5ia1ZDZy1QZ1RacXpyTHEwRTBGQ2h3TDRoNW54MnJob2NXeWY0VkNwV0pfWUZlbHVMdWZHX3J2NEh5WlVGaUtVdTlFSE9qR0dsbzV3T3BTZnh4Sl9ydzYxOExtWERNREtrd253eEVIem01c1J0dWNkWHRncjdOalZpdXFYVUxFRlpxbDBnOFN4YmlLTQ?oc=5",
+  "date": "2026-11-28T08:56:29.000Z",
+  "summary": "",
+  "publisher": "Business Standard",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "b0053a00d8fd",
   "firm": "eqt",
   "title": "EQT lands $2 billion swoop for McGill and Partners as private equity's insurance spree rolls on",
@@ -35250,6 +35516,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-15T23:36:40Z"
+ },
+ {
+  "id": "b00783227c3b",
+  "firm": "partners-group",
+  "title": "Partners Group to Acquire Transport Infrastructure Company StraitNZ",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNb2RVVW52M0NKQUNDOHlaUzJYNWN2LWRROWpPTXY3V0ZjaExQTDU1ZWZtWlduanVNZnBpUkQtUFFGTkZNSEw3OVJnZVRoRDlaVW4yWnphbUFoRGtEd0JKRVdvNkNLOWROMGxmd19DLVlFQUg5T1hZOW5KM0djSWZveUhZeEFHRG94QlBIX2hrX2p5cHNObDYtSUw1Ym9qVzdFQkFtQlN5c0Ita3RHSk5LT2dfSUdIZVdLdjMtNw?oc=5",
+  "date": "2026-11-23T05:01:29.000Z",
+  "summary": "",
+  "publisher": "www.marketscreener.com",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "b00ee10d318b",
@@ -35973,6 +36251,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-05T07:17:26.548Z"
+ },
+ {
+  "id": "b3abc506de0a",
+  "firm": "brookfield",
+  "title": "Brookfield-backed Enercare acquires Quebec's HydroSolution",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWtvUUpIVzVKQ3dFUm55dlZ6YjJoN1lEQmFNZEVUMk91M0RYajMtN0tiYXhNQkxBc01jREIzWFd1TmotcE4tSUs3LTY2RFhIcUJpM0paaFgxdm8yNUpRT1hyVUVFRlMxcVpjaFRxVTZTNjBTTjNnR0VJVjNRWHQwZ1I5T3RQTW5UN1NFZ1VVeldMakE?oc=5",
+  "date": "2026-11-27T04:38:40.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "b3bbea09131b",
@@ -37088,6 +37378,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-17T23:37:00Z"
+ },
+ {
+  "id": "b9977edf6753",
+  "firm": "eqt",
+  "title": "EQT stock: Healthcare arm agrees to buy Kelso Pharma stake",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWdtSjQ3bW0yWUdiNVRydVlKR1U1UTdlU2RGV2w2Z0lTaHdzUVd4UWxqMURmYXFtNHBwWUVrV0VFRFNDWGRsWlJtSmZNZXhsUkljT1NGRm1OeUtnLTYyQjRfdVhQb0xTWWZaYVpaaTZRZHRBVENqeFRYV2FYZ0NKcHFDWXB6ck16N25DNkc3UEFURzJ5bkhyYUw0Q0ZuSjA3YTlWWWFtaU51SVNPdy1hQzg5cXNINk0yMHRzUQ?oc=5",
+  "date": "2026-11-28T10:36:32.000Z",
+  "summary": "",
+  "publisher": "ad-hoc-news.de",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "b9b34404f64d",
@@ -39307,6 +39609,18 @@
   "portco": "carenet"
  },
  {
+  "id": "c6aeec9ffb0c",
+  "firm": "kkr",
+  "title": "KKR nears deal to buy Ivirma Global: Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYWxNZmgtMGVOSkUwc085U3owYjY2Z1IzNm02MHpEbzM3Z3JVNzU2aklZeS1haVl5cWkxQXRoT2ZDT1M1TW9JWHYxZXJmc3NyR2VuNTRTTzdhTFBfVWlNZ3VMSzNXOU1GLVgyZ1ZLamc4WnJ3NmVENHZkT192SWFnSER5cmlaTkZSUTdEUm02aVlzR1U?oc=5",
+  "date": "2026-11-27T14:29:27.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "c6b4fe0a1c95",
   "firm": "eqt",
   "title": "Netherlands' Qiagen agrees EUR 10.8 bln EQT buyout; suspends FY 2026 outlook",
@@ -40451,6 +40765,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-25T23:38:35.886Z"
+ },
+ {
+  "id": "cca90c8ac525",
+  "firm": "kkr",
+  "title": "Ex-India Cricketers Back Rinku Singh Alongside Two Surprise Contenders For KKR Captaincy In IPL 2027",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2ZjOXZLYXRNV2FHT0txLUdKYy1KZUxuYTk1WDJmNTVybGpHZ0JrcGxLRzB6bF9WVDhxQ09JdjdFbE9Jbll4MGlhbm1TOGg2YzJZc1dZTzA4VFUzNjFOUk0zNVdGckVfS1RZQXVvQWV3dlQxdGo0US1RbFpVdmxJTW5rOWRrSHc0alNrRlBxNTJLTFFTV2trZnBVNHJYRE9SSlNPM1JtQWE1VXltdEVyVUtyY0tIRVll0gHGAUFVX3lxTE5yTUNCODJvRm9TMUVQYVhZWkJGWTVvLVhUS2wzYjJYY1BpZy1uZ01pYW94VHpKOFlJNHd5OFZkY3NWRlU3RVBqeVVaTkptb0xpRURGd2xDd3BaejNuWTFOUE91U3AteEhDczRUWEgweDJTdVVpXzAwY3U2LUN6Wk5vU2xiUlA3eEk3ZmFXUWNkTXVoRndTbVJFaDg0ZkVKeVNKZkxfTWwyWGNBcXFoMUxsOHpJUjMtc2ppYjB1RHAydDhsYnNOZw?oc=5",
+  "date": "2026-11-28T17:30:03.000Z",
+  "summary": "",
+  "publisher": "Outlook India",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "ccb35bdd8aaa",
@@ -42416,6 +42742,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z"
+ },
+ {
+  "id": "d5de4e150ba7",
+  "firm": "partners-group",
+  "title": "Partners Group stock: StraitNZ deal marks week's key move",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX28tV0xWZGx4dzB5N0thQ25HX1IyUHZQcE4tc19vZVNrVFdBWkpveUM4NnZuWmNSNVgyajFubXZwRlRwY1ZjVFNSSmVTdW5IbzhPZ3dfZjRuNzR1N3dHMHZqRGxNUzJtX2J0Z0lZbmU1U19wbDFaZThCNkRxY1oxR0VFZHhyRFBQUHNYcGJQb3UzSXVLR0k5SlNhcWk0M0F6bEhrZUtYZF9tekdZUGhBcWRRdjdPSGxHZ3Rr?oc=5",
+  "date": "2026-11-28T11:08:44.000Z",
+  "summary": "",
+  "publisher": "ad-hoc-news.de",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "d5e726edec4a",
@@ -46710,6 +47048,18 @@
   "firstSeen": "2026-11-06T23:38:26.940Z"
  },
  {
+  "id": "eb9b1da65995",
+  "firm": "eqt",
+  "title": "EQT acquires majority stake in Edinburgh specialty pharmaceutical firm",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLTVxa1ZkNkhON2tuWXN4Nk50WkdVVVZHRnRIbGl2Sl9NT3U0eHN5bk9hdjlVU05uODktZEVUdkZQZlMyVnp4a2ZxMzh4dVhRRE9pQjBSOE1KT1UwZ0dPSlpSQnZUVlpRMjB6bU1BZ3FTMWFpRnkxc0NCc3BGMnlrZ2FwMU43UkgwblQyejk5azJQUEFhTXI0aGk5NndEVXlIRER5UWgzb3B3MlpyOXlPQzQ2RFBwaFJ1U0dJbUxtNA?oc=5",
+  "date": "2026-11-27T10:29:53.000Z",
+  "summary": "",
+  "publisher": "Trending Now Infrastructure",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
+ },
+ {
   "id": "eba491bb93bc",
   "firm": "sequoia",
   "title": "Sequoia-backed Reflect Orbital raises $73.5M to beam sunlight to Earth after dark",
@@ -46984,6 +47334,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-16T23:37:45.990Z"
+ },
+ {
+  "id": "ecdf8cfe166f",
+  "firm": "kkr",
+  "title": "Japan’s Sankei REIT Says No Withdrawal Notice After KKR Reportedly Drops Bid",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUFhrdmJobWdSMEtrUHA1aVpYeTNYUkZweThqM1NXclhkdzdGM1lFTzFEdWpfcXA5emJOM2RraU9MZ2ZYazllR1I1a1daalpKZHBtdVpLT2hoTFNtdHZjSi16U3VMNlhSYnljQlF1T3NSTk5KOC1mckJHMk5EaDdnc3RFSERZTmpIWGx6SEdtUloxZXpJbDE5MHh3bUVUeHM2ZHhXRlFERi0?oc=5",
+  "date": "2026-11-28T03:34:39.000Z",
+  "summary": "",
+  "publisher": "Mingtiandi",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
   "id": "ece844747cac",
@@ -50642,6 +51004,102 @@
   "firstSeen": "2026-11-25T23:36:33Z"
  },
  {
+  "id": "21cc6eda99d1",
+  "firm": "kkr",
+  "title": "Indian billionaire Ranjan Pai-backed InCred cuts IPO share sale by 40%",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmh1ZTJtRGJZWFpGX21iWE5JMWJYbFJBUU1NWTF6VTlpNjc1T2IwZk1RcTJKNTFjblJhdERDT3FLWVVyWWw3Z1pacDhycTRlQTdzVXRsMEotSktqRl9zazVEUS1OdWNXT1VKWGZONmtHbktJRjRMb05vQVpiR3hnb1RlZWRtRFdoWnktTGxJTEZCVzYyVkNfaHZ0REc3YnhtQjI4djBHNzNvY0pVRTVwMzA2NA?oc=5",
+  "date": "2026-11-28T22:33:16.000Z",
+  "publisher": "Billionaires.Africa",
+  "source": "portco:incred",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "incred"
+ },
+ {
+  "id": "0e4c9c579e00",
+  "firm": "eqt",
+  "title": "Does Raised 2026 Outlook Change The Bull Case For Vistra Stock (VST)?",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZlpwTk9SWHRvdWd3RzFXblZyWnRKVTBSTndDWWlCUE5mcTI5ZG1RaGxVSjR5bTlMWlNJWkxFVEtUYi1JTG9BQ3pOXzN2R3pSLVdrQ2R0SDQ0Q1RmMDVtaURSa1ItQTg1TG9uYjBlYTVWRTNPNHE2dE0xc1Q0c3EwaElhSF9EYjhmRzUxVkhlMC1kSFQ4UHNIcFNvSUg1SXltdnB5a2FnZnNSN2J4LU5fTkpwRUxxZ0NSVmFkUnFIV2vSAcYBQVVfeXFMTjNjTGpRWDlXUlQtQWpNUW1JRDRvbXh1eEZZV0hrVnhmRmVPa2FYZjZqaXR5SGxmdHJXTW9wWmRkaUloNEtiV0JIbkFiXy1BUlAzNmFBNzdCWEphMWloMVZmTV9rR2pvbUhCdXVJMUN3b0ZiS2NXZHhPdUJTcWwxVFVlUDl0SWVfUnczNDR3Sm5XVUwxa1l5WWxNb1lnRTVZQzU0Vklmc2IwSHVQOU1kcFZXSTZLdFZRb0xKcGJ3Tm1zZ2taQ3F3?oc=5",
+  "date": "2026-11-28T14:11:45.000Z",
+  "publisher": "Simply Wall St",
+  "source": "portco:vistra",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "vistra"
+ },
+ {
+  "id": "998913631400",
+  "firm": "ta-associates",
+  "title": "BTG sets up $270M fund to buy BRB payroll loans amid liquidity crunch",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMm5YRXdYVmRFamgtZTlOV2s1QlR0c3FrM0lZZjZpTVFlYTJhdXBLQ3U3YkpuTE5mMWV2dmpTQzJJMFA3ci1aUF9pWTNFMzhiYXVPbDJGVzFxRTNSLVBCMHdtQVMyT1IxRVlRaEZ0b1JTQ2dkaE5pY2xydFpnNklvT3dya3RDQWZOUkc4ZlJuZl9EbjZFdkxYeVkxRGhBd2FtVFkwcw?oc=5",
+  "date": "2026-11-28T13:12:38.000Z",
+  "publisher": "Dealroom",
+  "source": "portco:payroll-inc",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "payroll-inc"
+ },
+ {
+  "id": "b376a0357329",
+  "firm": "warburg-pincus",
+  "title": "Tesla, Inc. $TSLA Stock Sold by Redwood Investment Management LLC",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTFhPMjJibXhnRnZ0ZGY5THlFZUFzTnhIaDg0OVFVRDZwTm5Qak8yeVI2WXNSX0lDUGlTS0V0TFhfRy1adEpRVHRWRTB1bmhnbmdERDJlOFFiaU1Ld1NkbTdxN2hseGRWNDZlc3NpVF9HY19CNGlPTDUxZXYxRUpjbjkxa29lQm9zV2N1aVRId0gtdFJCWEZIeHVPa1d1VnhRLWxtTzBoVzFaMmgzdndxQk0yenRlRnpMcjlPdC1VME0?oc=5",
+  "date": "2026-11-28T11:47:25.000Z",
+  "publisher": "MarketBeat",
+  "source": "portco:redwood-software",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "redwood-software"
+ },
+ {
+  "id": "06231bcc4ddb",
+  "firm": "partners-group",
+  "title": "Enhanced body depictions, BrownDust 2 raises PC version content intensity",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uTE02WnFCSHVNc1RaRXQ0Z1otQkVyOXhTbFhKU0FhMUJpQ1FWeEJkZ0ZSWjB3TUdoX2syZDNWV290WDZjUWZnVHVDQkRPSkdhT2N1RFJkTzVKLVFB?oc=5",
+  "date": "2026-11-28T07:12:16.000Z",
+  "publisher": "게임메카",
+  "source": "portco:version-1",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "version-1"
+ },
+ {
+  "id": "76af83515fda",
+  "firm": "ta-associates",
+  "title": "Democracy sausages warm up voters and raise vital funds across the Yarra Ranges",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaTZCNVBTSkg2WGRaZE1ZaUY5TGhGWDBjRDVpcTJ0V2xHeGlscEYtMm9iR21xQjRKZl9leUdLaUNkYUpsZFJKZ29QYzRYRmozOU94R2RaVVRJakd4VVdzcFppZUlHQ3V2ZG1YSXR3VEFqVXdWcEJQbDlINDVPSnRHRmQ1SU9CMko1LW01bl94bFFBMGRSZDdaUXI3NXZVM0RHYVlZR21DejVPc05PX3N2M3lWa2ZZaXFGcjV0T193dlpFT3hFVzFnUUhJeDhmUWV3bThB?oc=5",
+  "date": "2026-11-28T05:17:41.000Z",
+  "publisher": "Mount Evelyn Star Mail",
+  "source": "portco:yarra-capital-management",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "yarra-capital-management"
+ },
+ {
+  "id": "e67749fc08f3",
+  "firm": "partners-group",
+  "title": "Avatr T09 Production Version Debuts at Guangzhou Auto Show, Launch Planned for This Year",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQVlKNllKbG9NNVBYNUN3dW5QTElrTEwxWTdrejhuNTFFWkluOG1fVjJvSkFKUzAzdW5wcTRMcXhWdkY2Qkc5R0dfeUVvZl8tWmdXbERqRU9qd3g5WDRUU2FFNEJYbEJuZldua0NkZ2gxOXRDN09TN2JjUXVpQ0FOSE5Bd2tCR1FKWkJ6aTduZ0xobG10UFlVV3FHNVM2SmZ3dGhxSjZYTEJlS3FjaUtJZDNuOG41WmhYYmZQRkRlUjRKTmxRVDZSZ21FQVpwcGxaVTRtaEpxem9SUmNPSjcxZ19ncw?oc=5",
+  "date": "2026-11-28T05:03:31.000Z",
+  "publisher": "Gasgoo",
+  "source": "portco:version-1",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "version-1"
+ },
+ {
+  "id": "9ec26194b92d",
+  "firm": "macquarie-capital",
+  "title": "Japan’s Sakana AI Launches Defense, Intelligence Subsidiary in Bid to Fully Enter National Security Sector",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wRExxS09PMG9XUGMyWW42SXRON2F5czBrUTRJTXlGaGtZVlphdWJvbmQ5cGlRVk1ZeUhfbzdvV2stZXVEQnhpU2VoX09qQUZFN08wc0JPaHJNYTRNcXM1MGxudkRqcGM1bjZaM0NTWGlVNEpjanJ6WTRvakFsamc?oc=5",
+  "date": "2026-11-28T03:41:00.000Z",
+  "publisher": "The Japan News",
+  "source": "portco:sakana-ai",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "sakana-ai"
+ },
+ {
   "id": "2faccf406cfd",
   "firm": "peak-xv",
   "title": "Insider Selling: Cognizant Technology Solutions (NASDAQ:CTSH) CEO Sells $503,313.20 in Stock",
@@ -51242,18 +51700,6 @@
   "portco": "tata-technologies"
  },
  {
-  "id": "360b0f541886",
-  "firm": "warburg-pincus",
-  "title": "Redwood AI Corp. (CN:AIRX) Under Pressure as Investors Evaluate Commercial Execution",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVHpDc1Q1TWFocmFxWjlNNUZ3WF82eHIwSUs3RS14OGVrNjlLUFhGNE94bGtQbUZDMlFrOWJTaEF4Q2hQS19Ba3A0MXZmVUtZZ1RUU29KUWl5ZWFoclVURDRfYldVc2VFRS1fcFY2Z1lKU0FDY1JWcnRRQ2hDdllRRFlwWlBzd2RTTFZ4ZVNlM29YamNZRnpKZm9PZ19FSWE1cURpVkZVYkFUZXBIR282V2hwU3pONlphekZVV21iZlY2YzFxZVhn?oc=5",
-  "date": "2026-11-24T12:50:00.000Z",
-  "publisher": "kalkine.ca",
-  "source": "portco:redwood-software",
-  "official": false,
-  "firstSeen": "2026-11-24T23:37:10Z",
-  "portco": "redwood-software"
- },
- {
   "id": "26c1f4cb664f",
   "firm": "warburg-pincus",
   "title": "StarHub to Merge with M1, Acquire Circles.Life Singapore",
@@ -51444,18 +51890,6 @@
   "official": false,
   "firstSeen": "2026-11-24T23:37:10Z",
   "portco": "circles-life"
- },
- {
-  "id": "527e5e65cf99",
-  "firm": "ta-associates",
-  "title": "How would ReadyTech (ASX:RDY) use the proceeds of its managed payroll sale?",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUzVUV1BRSnBubGg2ZlUwWjRxT0tmQWdfU1BIczNLRVUtUU04RUkyV3FlSkp0QWRUQ2FicFczb25XcC0tWk1VR3NHaTkxSENFdWhpcHA4cUk5UlRhNG5BY0dmcWpINkcyZE82dVQ4R3gxT29HRlJtSE02QWRmd1JndF9lU2c5T21sZWZhQlhBaUg5M29VdzRJWjhvZGJBTVMtUVh5X00tV29mNi1oamRz?oc=5",
-  "date": "2026-11-24T03:24:00.000Z",
-  "publisher": "Kalkine",
-  "source": "portco:payroll-inc",
-  "official": false,
-  "firstSeen": "2026-11-24T23:37:10Z",
-  "portco": "payroll-inc"
  },
  {
   "id": "eda688635097",
@@ -51686,18 +52120,6 @@
   "portco": "vistra"
  },
  {
-  "id": "dadd047d3dc0",
-  "firm": "eqt",
-  "title": "1 Compelling Reason to Buy Vistra Stock Before November Ends",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdzYtcFktUE1tSHZqd0xhSkdhVnFBTHotdFFweGhxNUZCM2pNVUNWcmdVVGh1elBSRDJKbTJIR1FfVk5hRVZvOHhhU1RtUzNiTk9lalRyRHRwNXpwbGp4cVVLeXljSWZKdGpld1hjd2thbEtWZ2k0Wkg3WnI2dWR5a0pxc3hXWkdxcjQ5cmhCMzR2aUdVdloxSFBNUQ?oc=5",
-  "date": "2026-11-21T20:05:02.000Z",
-  "publisher": "Yahoo Finance",
-  "source": "portco:vistra",
-  "official": false,
-  "firstSeen": "2026-11-21T23:36:58Z",
-  "portco": "vistra"
- },
- {
   "id": "eeadfa9879d0",
   "firm": "macquarie-capital",
   "title": "Brennan Poole Thinks Kyle Larson Gets a Fourth Cup Title—but Isn’t Sold on Five",
@@ -51720,18 +52142,6 @@
   "official": false,
   "firstSeen": "2026-11-21T23:36:58Z",
   "portco": "airtel-money"
- },
- {
-  "id": "b4bee28d2314",
-  "firm": "partners-group",
-  "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc1JrNXptZWc4cU0tZ2IwVXlIUjgwaHE0Z1lKVFZ4T0NTYi1fVWdoYnVLTzFackVaMkZhbTJiMC1MU191MFBvVkF1WkZVc01UZGM5YnRtdUxqSVpaekpqNFZmZGg2RVFwM0dZeVJyNEZEX3Z1V0s2emhGdTNtZHlLWkI3VFk1XzFfcjlPU1lFckNEOHhfczZkZDlZMHhoOVJMMmVYX0g0cjVwQlZ5cFpxNXAya21Nb05aN1dqeW9yODU?oc=5",
-  "date": "2026-11-21T16:00:00.000Z",
-  "publisher": "TechCrunch",
-  "source": "portco:version-1",
-  "official": false,
-  "firstSeen": "2026-11-21T23:36:58Z",
-  "portco": "version-1"
  },
  {
   "id": "49ccdf549328",
@@ -52106,18 +52516,6 @@
   "portco": "fractal-analytics"
  },
  {
-  "id": "5d5ff57356c3",
-  "firm": "partners-group",
-  "title": "EPICLAND X9 Pure Electric Version Listed by MIIT, to Launch at Guangzhou Auto Show",
-  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPak1lc2Y3YllaQTUzYlNjVklmM0NWTTNZS0dLeG1IUEt3SXl3dWJHdGlaN0VkOEdCZ0NmRmo0T3JuTkNTaU1oRWtZWTJqd1VIcE90eHhFZUhNQ1ZPTlNqMFRqeWwyeC1QYXEwd2Y4dzRmSjYxYnBOTnBsSVhaV3ZFMnV1YkxDRnFBbThhVDFyRHpXR3VfOG5PaVdJdWpqSGc4SmVzMjVyRV81ODBIR1ZaZWlYOUN2LTFWNG1kb1hGS3BnczVIOG13MjBxOUlJNmRIdEdTSElONmE?oc=5",
-  "date": "2026-11-18T12:13:50.000Z",
-  "publisher": "Gasgoo",
-  "source": "portco:version-1",
-  "official": false,
-  "firstSeen": "2026-11-18T23:37:55Z",
-  "portco": "version-1"
- },
- {
   "id": "2c654aad3975",
   "firm": "ta-associates",
   "title": "MISA urges South Africans to walk 16km to raise awareness of GBV",
@@ -52140,6 +52538,18 @@
   "official": false,
   "firstSeen": "2026-11-18T23:37:55Z",
   "portco": "tessolve"
+ },
+ {
+  "id": "95aebec911ad",
+  "firm": "ta-associates",
+  "title": "BillDesk - 2026 Latest Shareholding & Valuation",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzJDX2p1SWhlOUZvR1VsRzJfdk5wT0FQVmEwY1NMMW81Y0tsVmlTclZYczdoUTRvSDZpT0p6Vk9LVUFMLUEtSVYtcFlvQi1BX1hhMHNQRGxvT3N3Y2x6eGNycXUtSFJKTXY2NWFOLWlUNmtrU2RXRU1lZU5fVTZ5bEp3dUxEOVdTTDNpc2Y4UkhwN0VHOC1Pc29FY0d4anVtR2JJczNYTEY?oc=5",
+  "date": "2026-11-18T08:00:00.000Z",
+  "publisher": "Tracxn",
+  "source": "portco:billdesk",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
+  "portco": "billdesk"
  },
  {
   "id": "243fe2aa9db4",
@@ -52211,6 +52621,18 @@
   "source": "portco:kakaobank",
   "official": false,
   "firstSeen": "2026-11-18T23:37:55Z",
+  "portco": "kakaobank"
+ },
+ {
+  "id": "434ba1fefcbc",
+  "firm": "tpg",
+  "title": "KakaoBank to take 15 percent stake in Mongolia's M Bank, becoming second-largest shareholder",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV25WWnVjR0ZSYzEwLXlZT2dUVmtfTGM5c1ozUlVXUTRYb3pCeVYzYmpmZnVEYmFNdklHaGk4VnE4dkY3Q190czVnbGZRTXJTQk5lMnc0Rm1INkNidkpFR2J5YVhuVFI2czYyWkpFbHkzTUpCRF9qVXo4cm1vQUlTSVZ4VUxNLXdwRnNmdHJtSktHTzZnbFBta1g5bU1iUXk4UmJmZEh2V1E0MW5fNDJFVEp6QW1VdFBpSjR4VFlhMjNwOWh5cGpR?oc=5",
+  "date": "2026-11-18T00:37:34.000Z",
+  "publisher": "디지털투데이",
+  "source": "portco:kakaobank",
+  "official": false,
+  "firstSeen": "2026-11-28T23:36:44Z",
   "portco": "kakaobank"
  },
  {
@@ -53150,18 +53572,6 @@
   "portco": "capillary-technologies"
  },
  {
-  "id": "6861c8eae300",
-  "firm": "tpg",
-  "title": "“International students can open an account in just five minutes”: KakaoBank’s Foreigners’ Account reaches 20,000 accounts in one month",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vTW04T3FjeHdvLTlkZV93Y1Q2RHg3RHlmOGMzSGRiUS1KRXdnQkxsbTVsQ3EzSGFmMGhDaUNvNUZ6ZWVCUFZ4dlBVYzhzVFZYWEhSUGxpV1g?oc=5",
-  "date": "2026-11-12T02:24:30.000Z",
-  "publisher": "파이낸셜뉴스",
-  "source": "portco:kakaobank",
-  "official": false,
-  "firstSeen": "2026-11-12T23:39:26.914Z",
-  "portco": "kakaobank"
- },
- {
   "id": "11775a798fd3",
   "firm": "warburg-pincus",
   "title": "Case Report Identifies Acquired Conjunctival Capillary Hemangioma with Coexisting Superficial Venous Dilatation",
@@ -53208,18 +53618,6 @@
   "official": false,
   "firstSeen": "2026-11-12T23:39:26.914Z",
   "portco": "latitude-financial"
- },
- {
-  "id": "37437983e303",
-  "firm": "ta-associates",
-  "title": "How Could the Yarra Capital Deal Strengthen Royal Bank’s (TSX:RY) Australian Presence?",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNR01xZWhtT05QUFhiOURyZzFIb256SjBUWU1YczhGMzl1MXNoMldVRGJ0bExVbVlMYTJ3WDlsYnVBLTdWR0RXSjI2SXRVMFd0MWlOVFc3SjVwUlRqNFFWWTJVaGwxUlpYc1gxbUwwY0JMVzVFVzZEb2RnY0tEX3dKdVhhZ0pkc1lJdVhIRExSbG84VXhVQzFHd2E3UElTc3VUcU1jUV8zblpQTF9TNlJ5TTZYeWpOdHR6d24wMGdwcExTNWtS?oc=5",
-  "date": "2026-11-11T23:35:00.000Z",
-  "publisher": "Kalkine Media",
-  "source": "portco:yarra-capital-management",
-  "official": false,
-  "firstSeen": "2026-11-12T23:39:26.914Z",
-  "portco": "yarra-capital-management"
  },
  {
   "id": "9deb10ba979f",
@@ -53544,18 +53942,6 @@
   "official": false,
   "firstSeen": "2026-11-11T23:39:17.546Z",
   "portco": "samsung-sds"
- },
- {
-  "id": "15eaf79afe2f",
-  "firm": "kkr",
-  "title": "Quote on the AMFI for November 2026 Nitin Agrawal, CEO, Mutual Funds, InCred Money",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNR1YxVlBkRTJUdlRWRHI1T1A1cm15Z1BNNVppQzNoT25CQXh4dWlhTmI2Wk1Bd2t2Y2FCRjcwZURrVDVKNlplTFVNQ0xQdXpBVFJ6cVRjRW1LUENmMmhSX0xmU3VVdmtRaGt2NlVMazZrdEhZb2wwdldLUXVfaFcyMUlKY2F6VlcwWUg4b2VFQ2pzcUhmcWE0SGx2YkFCUWowNmpJdFJ5WEI1N2dRTFpId3BlLXZ5QlBwbmh6ei05eXE2ZHJoNmV5VVpEeGdzZU4xV01F?oc=5",
-  "date": "2026-11-11T08:14:16.000Z",
-  "publisher": "Investment Guru India",
-  "source": "portco:incred",
-  "official": false,
-  "firstSeen": "2026-11-11T23:39:17.546Z",
-  "portco": "incred"
  },
  {
   "id": "956f89860592",
@@ -54228,18 +54614,6 @@
   "official": false,
   "firstSeen": "2026-11-23T23:36:45Z",
   "portco": "just-dial"
- },
- {
-  "id": "e6a6d7f59d46",
-  "firm": "macquarie-capital",
-  "title": "Sakana AI Targets Record Japanese IPO, Seeking to Top Mercari's 2018 Benchmark",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vc3RpeXdoU1BEWkRNbExhMk9YdFNMUFBfamJpSjRZaWlkZFMwRGFZMjhVU2FIeXZ1VFZDSXFpaFBpY2J5RERKZ2dxUGZycHNUWWJaWDE1Vi1ESkc0TUNfQWduNGtocVZWX3ZfVldyNm1HOHUy?oc=5",
-  "date": "2026-11-10T02:58:20.000Z",
-  "publisher": "Businesskorea",
-  "source": "portco:sakana-ai",
-  "official": false,
-  "firstSeen": "2026-11-10T23:39:37.245Z",
-  "portco": "sakana-ai"
  },
  {
   "id": "59e1b8a2ac09",
@@ -62100,18 +62474,6 @@
   "official": false,
   "firstSeen": "2026-11-08T23:39:13.278Z",
   "portco": "kredivo"
- },
- {
-  "id": "4951221ca2e8",
-  "firm": "ta-associates",
-  "title": "Energy One rejects 'opportunistic' $539m takeover bid from Norwegian software firm Volue",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSnlIYVFkYkJHaWxfOUxRU1lVc0p6SlhYa0xsampad3lBY1VQZU5RcGZKdV9oS1A3X01mbWcxV0l6eThmeXFpT0ctd3VDbzNhVXc3TkltVVNKRXMxcG1LQzc4Y0NqUTlVWGJ2SnBORHhsbi1xS1Z3V2RmXzMtazdTUWJfZ2RaTlpZYnk5c3NJRkRCUVNCOTh2aGtMZ1ZDdTNMWjFDMGM1OG9WV09ISUtGR0Q4WmJUa0x0UWtUQ3ZNMWp2RGV5VExnWW9saE5KSTRxQUVF0gHfAUFVX3lxTE5UT3k4QmlIZXp2djd5MS16dUMtanJFR2d1dFhqSFlTUmNkZE0tWENuRUJrdUtiZ0VwT0sxWFlyRE5BbmN3Uk9SbS1jMlJ1eEM4SGZPOHlLeDFGb3ZueVlpc3g3UDNpTFBkajJNVmNWYnBWVlYzZk5fSHhfMmJkQUU3X1lvYXJHRWZ2a0p3OHRmRm5HX2l6d0FtdnU2cjlZU3lMX2ZzNjF4UjVxY1QtTHRmalMwYWNWSExpVjQxbVB6V01DUUpCaWMzVGxZNmtHaHV6OVpGNnlqMkRxX0E4c2c?oc=5",
-  "date": "2026-07-30T07:00:00.000Z",
-  "publisher": "Business News Australia",
-  "source": "portco:volue",
-  "official": false,
-  "firstSeen": "2026-10-26T23:37:51.028Z",
-  "portco": "volue"
  },
  {
   "id": "8239af8e3e43",

@@ -11523,11 +11523,17 @@
     "publisher": "Peak XV Partners portfolio page",
     "title": "Digit Insurance on Peak XV Partners' portfolio page (partnered 2022)",
     "url": "https://www.peakxv.com/companies/digit-insurance"
+   },
+   {
+    "date": "2026-06-05T00:00:00.000Z",
+    "publisher": "Entrepreneur India",
+    "title": "Peak XV Offloads Go Digit Shares Worth INR 100 Cr on NSE",
+    "url": "https://india.entrepreneur.com/?p=96941"
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "Entrepreneur India, 5 Jun 2026: Peak XV sold Go Digit shares worth ~INR 100 crore on the NSE (partial sale).",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
