@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T23:36:44Z",
+ "at": "2026-11-29T23:36:53Z",
  "from": "2020-06",
  "to": "2026-11",
  "months": [
@@ -82,8 +82,8 @@
   "2026-10",
   "2026-11"
  ],
- "archived": 15951,
- "candidates": 311,
+ "archived": 16004,
+ "candidates": 312,
  "fromSignals": 31,
  "boltons": [
   {
@@ -1582,7 +1582,7 @@
    "fromSignal": true
   },
   {
-   "n": 2,
+   "n": 3,
    "date": "2025-01-06",
    "month": "2025-01",
    "firm": "ta-associates",
