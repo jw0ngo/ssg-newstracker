@@ -696,6 +696,18 @@
   "firstSeen": "2026-10-08T00:21:57.193Z"
  },
  {
+  "id": "042f4f921800",
+  "theme": "platforms",
+  "title": "SAP launches digital innovation hub to spearhead next generation engineering and R&D for digital future",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLUNqX3JKVmYzQzJjVmZiME9ZSlFlcl9JajZHbjZMaGl0d05vWk1QUHJWd1BGRUxEcTJzLWQyV2Q3bV80NTZjdVVhdUxlLUwweFJSTEJ2T09MclBBTWRic3FXaTNHajJsVWtxMzd5MjJDUzZsT1hVWjF1RXNNUk9JQ0xQa1dneFpMUmNXamwwSEd6WGpZVGMzUlMtNTdDLUZJQlRXcW9PV0ZWMm92dDlHV3ZEb1pvNnR5ZmV4dHRhRUNueHcxaUVqclBRZ3B5TUtTTkk0?oc=5",
+  "date": "2026-11-25T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Singapore Economic Development Board (EDB)",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "044aed6a7b1c",
   "theme": "ma",
   "title": "Rubicon Technology Partners’ Procede Software acquires dealer software firm RIMSS",
@@ -742,6 +754,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-12T23:47:35.683Z"
+ },
+ {
+  "id": "045869658f43",
+  "theme": "platforms",
+  "title": "Accenture plc (ACN) Stock: Launches Lakehouse Lab With Databricks to Advance Federal AI",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT3VUZUV0Z0ZPY1ZwcldVR0d3eThFZnNsUFp6cFpVaEVLLWhyZU1Day1vSU5iRFNYVXlJRzFRNkxGel9CY2VyWWlKTDdUS3Q5T2YxMDhTMmMzcF9qcHJ6X2VxSTE2bG00czRsak4xTDZkMVRwQ1d3X2VqODg0R0Rhb2otUjh3SkdHSEpGZUVkR3Z5RC1jaTBlc2U0VUo2aS1NSVl6RWhZUTQ3UzF4?oc=5",
+  "date": "2026-11-30T21:11:38.000Z",
+  "summary": "",
+  "publisher": "Blockonomi",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "0467776de157",
@@ -2016,6 +2040,18 @@
   "firstSeen": "2026-11-24T23:46:47Z"
  },
  {
+  "id": "0c01b3c456cc",
+  "theme": "platforms",
+  "title": "AI pricing varies wildly by model: Databricks",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGFvTlR0X0o4Wjhrc09QUDlWZjFRTWFrMFBGQWFHbG1HQmUzTkdOcFBSUFpFRUxvN2g5OEQtQXBMUFRoRldVUk1MeVI0TU51WTFXQ043UTROU1lSZWVjRlA1aFJYT0l3UnM2MmVza2VzMm5SMUYwR1RJQ2lVNTljeks3RFd3QUhlUXo0X1Z2QmdvV2dlTGNaS0pIUTJVQQ?oc=5",
+  "date": "2026-11-30T21:49:15.000Z",
+  "summary": "",
+  "publisher": "Channel Dive",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "0c05f1e81daf",
   "theme": "listings",
   "title": "Hong Kong IPO boom cools as share of uncompleted deals hits highest since 2008",
@@ -2484,6 +2520,18 @@
   "firstSeen": "2026-11-29T23:46:47Z"
  },
  {
+  "id": "0efc3e357a06",
+  "theme": "listings",
+  "title": "3 ‘Strong Buy’ Software Stocks to Watch This Earnings Week",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3hoc3c2akM1MDA0R1FWbDdzbzUwWFlxamttbTBwTkx5WXplTFhEZm9BdXZvV21rTDdtbjRheVZacW94M3FHZV9heFRkYW5DREZmWFJMc3ZfaWpOZW1sSlVmdHdUd2tDaVc3YTJQQVFqSXhzSllUZnVVUnk5YUlyUXVaNjdFSmVjRGJQUmpVQXplbmw4SEtKazdn?oc=5",
+  "date": "2026-11-30T15:46:39.000Z",
+  "summary": "",
+  "publisher": "TipRanks",
+  "source": "comps",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "0f0f7a79cdb7",
   "theme": "platforms",
   "title": "Anthropic Launches Claude Ship For AI Code Reviews And Approvals",
@@ -2662,18 +2710,6 @@
   "source": "rounds",
   "official": false,
   "firstSeen": "2026-10-24T23:47:42.818Z"
- },
- {
-  "id": "104b862c552a",
-  "theme": "targets",
-  "title": "HR software startup HiBob raises $166M after annualized revenue tops $400M",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYm9pQlEwejNoZUEyNUQ4RmlsOVVFczZpVUhVT19tLUxaYjh3RFJYSmlONE1BRU1qRkllUFc4VTRDWmRrUFBrak9FTzNvcnVLanJocTE5bkdOMEFWUEdXY0s3clRFQ3FkZ1dKdmRWOV9JVFpNdGlvTUlaUHViUVVWWlhrMVVzSGk2TnIyLUMwUEhxRV83Q0ZuQ05yLU9uZWV5SDZMWnJINjBLcmJmSlE?oc=5",
-  "date": "2026-09-01T07:00:00.000Z",
-  "summary": "",
-  "publisher": "SiliconANGLE",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-09T23:48:08.047Z"
  },
  {
   "id": "104e4ef655e1",
@@ -4344,6 +4380,18 @@
   "firstSeen": "2026-11-11T00:05:42.750Z"
  },
  {
+  "id": "1bb43ea84711",
+  "theme": "listings",
+  "title": "Japan HR software firm WHI cuts top end indicated IPO price by 5%",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdjRZbTZoQnozc0VQNVR2dVV1b21uZGRVUFlpZWZKemRrMm00MGlFVzdSZDBpRlBLN0ZiUHNQZDc3eGhCZVFGQmdXWHhGUV85SVgwbzFxTW5ycG5aeTY1d2RIMk43ckpycnAwb3ViejdQUzU2UzRZbVFxLTFTR2hMQ3I3dW9ZRkUxMTFXcHNTVXRCTmR1b1NYdHVBcURpRzBJZ01Gc0d5VUFTV1pvckhmRV9SNA?oc=5",
+  "date": "2026-11-30T21:54:09.000Z",
+  "summary": "",
+  "publisher": "Reuters",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "1bd5e17fbd1b",
   "theme": "capital",
   "title": "Aignosis Raises Rs 4 Crore Seed Round to Expand AI Screening",
@@ -4944,6 +4992,18 @@
   "firstSeen": "2026-10-08T00:21:57.193Z"
  },
  {
+  "id": "2001f58df87a",
+  "theme": "platforms",
+  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbEFDOVE2ZjJ0X1NTY2dtdkNPVWZfT1lZa3M3S3YyTVlVbFEwVFhQNnkwSlp4NEtmS0pNZ0lmdjBybV95dmd4RVo5Q2swNnN5NnNQX3hkbUduSHBwd0dqT2xfOXV4R2RzaVlXbzJTSTF3aTB1a0xJZVRDWlJRQWtpV2t1UnlLM1V2a1YxOGsyb1drOU0ycW1GNFJQWXptWUdfYVJmVHlkU20xcldTS0tNcWxBVllPcU51?oc=5",
+  "date": "2026-11-30T13:47:50.000Z",
+  "summary": "",
+  "publisher": "TechCrunch",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "20132e0fbb95",
   "theme": "platforms",
   "title": "ServiceNow Launches AI Workflow Factory for Enterprise Automation",
@@ -5184,6 +5244,18 @@
   "firstSeen": "2026-10-27T23:51:51.619Z"
  },
  {
+  "id": "21807ebbb039",
+  "theme": "listings",
+  "title": "Zendesk CEO says AI is already doing up to 90% of its customer service and a second IPO lurks in its future",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQkJuQmZaMmRQRmhxSzRoZUlzbVotb3VuTkNKNms2dzE0bEZjR0NubzA0SVpqSnhyUXc0YXZ3dXkxeTR1OXB6WDdHYk9pWVdtX19RQS1jU2g4R3ZweFlfZVpYQkMyZHd1YzNSeDk3N2s4UzcxNHdnRUJCR3htNUR3RktISUw1UXFOQTJhMEJmbk9HZ0F1Z0J5S1lQdXZNSjdpUkMtRHJxY3NSTVJCSlFNTTZYbjlTc0doRVBtb1dWQ1BKSXJtT0JfMGk4SDQwdmRPSVZfWg?oc=5",
+  "date": "2026-11-30T08:08:00.000Z",
+  "summary": "",
+  "publisher": "Fortune",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "2181c4376bea",
   "theme": "listings",
   "title": "OpenAI IPO looks like a no-go: Sam Altman is discussing a new round of VC funding valuing the company at $1.2 trillion",
@@ -5218,6 +5290,18 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-11-08T23:54:52.325Z"
+ },
+ {
+  "id": "219edad83d3d",
+  "theme": "platforms",
+  "title": "Mistral releases Clipstral open multimodal embedding model",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWszZ1c3YXRYTk9Ec0owTURoRXBzaE5VWHB0VkpXa3E2aks0NEpyOTdYQkR5cWkybmI3d1g0czRKb3FBRkVqLW50V3dxY2k1bWlUdUFRVWttUWwtRWZfV1UwNF9ycmRoX1B0cEF1M0lUSG16WmFRaVJRdjRNVkJRMExZNFc3bFo3WXkwV2dDRlh6RWRN?oc=5",
+  "date": "2026-11-30T18:31:33.000Z",
+  "summary": "",
+  "publisher": "TestingCatalog AI News",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "21b13914140e",
@@ -7908,6 +7992,18 @@
   "firstSeen": "2026-10-21T23:48:44.166Z"
  },
  {
+  "id": "337ce5786ceb",
+  "theme": "platforms",
+  "title": "Amazon Launches AI Rivals To Microsoft Word, Excel And PowerPoint; What Are Its New Apps?",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb2ZqZm1pZDJtT1VTVGJlNm8yNUJ6UGZxVVlPVzhzNDhwQ2NzaFhiN3h0ZmNxSy10REktekM4U1N4ekpGQzVBZFU3OFFYMF9GY0J1RFRHTTg2YXNHUndnM2NsTzJwTTVaSXpGTDdub3pubDVnRFdDRmlEbVk1NEhvOFROMmVHTFJ6c3h3YkpYWThrcGNIZnM5ckZCUXdtamt1UHdvMDcwQ0YzY1MzODNwaVdnancxamFSTWVadUEyZFRBNEdvejVydWFiZkV6dw?oc=5",
+  "date": "2026-11-30T13:34:38.000Z",
+  "summary": "",
+  "publisher": "NDTV Profit",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "3384608118c1",
   "theme": "listings",
   "title": "The first AI mega-IPO is here: Anthropic wants to go public",
@@ -8050,6 +8146,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-07T00:18:46.308Z"
+ },
+ {
+  "id": "3520a2154f10",
+  "theme": "platforms",
+  "title": "Salesforce's AI Cyber Week forecast: $75.8bn, after last year's ran $6bn high",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDB6NzhGcGNxUTR6bTlOYVZKcEd3U1BwZTA5dmVac0FMVjlXaDVXQ1BZZEJib0dZX3NnakNZQWpIYXlUTk94Z3RRUTFvd1RsdXpxXzBPa2ZweHVubjRyejNKRnRBUmt0NmNYakJuV1B1TzhUWGZGb0U0WjZTeW5pbXBLU0VjbzRvck5LSGh5aGFGdU0?oc=5",
+  "date": "2026-11-30T21:23:21.000Z",
+  "summary": "",
+  "publisher": "PPC Land",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "354f6ee7c27e",
@@ -8556,6 +8664,18 @@
   "firstSeen": "2026-11-13T23:47:08Z"
  },
  {
+  "id": "383a12923f22",
+  "theme": "platforms",
+  "title": "Amazon’s AWS launches AI Docs, Sheets, and Slides in Quick to rival Microsoft, Google",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWhkWnF4bGlDXzdnTHRHZkRhNjRTNmJ4Z09vYVZfaFhNM0p5b3hCU3doZHVrTkUwUXVCdHdhUjlqNmRtcm1UUDhTUEhTbFZvZ0M5MVdCZFF4Z2VzdTNTMUhTYVEyTXFpOHRaNDU3S3NVdk9hSm1HY2VsQm5WM3hDRGM5VEdyb2JYejdIMkNnVzhKaG41Q0V6ZTFyRng1Mmc1RUp3ZVF3eGx3cy11UWhoQUhHVXA5UlFUOWFFemgxQVfSAbwBQVVfeXFMTlRVUXBHNFY3cm1LTXIxdXdBOWRsUE1PcVBvSkZDeDVDRXR5UGRWNnUtNUxNdHA3TXdubjM5VFc3QW5ra2RRdTg3VGpaVXMzemVRMFpEaWJ6YXN6ekhjWEJxbVF0eDQ5NEwtWVBVWTE2SjhBV01YOFZlbkZqTlRGSmc3alBHYVh2bFZSTmJ1VWI0TnlKNVZLVEtqSnNGa3FmTzY2T0x6N0U4ZUttclFvM3lyYUNjN1RRa1JRUVo?oc=5",
+  "date": "2026-11-30T12:44:00.000Z",
+  "summary": "",
+  "publisher": "The News International",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "3845df73fe38",
   "theme": "ma",
   "title": "Bending Spoons to buy collaboration tools maker Miro for $1.36B, 90% less than its 2022 valuation",
@@ -8662,6 +8782,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "39392cd31693",
+  "theme": "platforms",
+  "title": "AWS launches its rival office software to topple Microsoft and Google in the AI-boosted workplace",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMl9TUDVyRzlZSENyc0ZHSlhGNkNseF9GRUREdkUtUkxEOVZHSm4xV29vNWZHTXZYOGVVeDhBNFRKYUNhMVp0bUVwWXJkM3lxUmk4RkpTbHhFbkk0M1B5emUwVnNBc0xoRThLMlJoYld5cXF0VzFqTWNLTFNsOXYyaWRHM0s4aGk3aFk2Uk9kX3o5ams5WmZ0Ni02bzJ3eUp2RVhRdjhOaGVZWEFGRnVzandCWXBHb0FOdHlDYjNqemxkQl8tQUE?oc=5",
+  "date": "2026-11-30T16:13:40.000Z",
+  "summary": "",
+  "publisher": "TechRadar",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "3952b40f244f",
@@ -9564,6 +9696,18 @@
   "firstSeen": "2026-10-18T23:48:05.410Z"
  },
  {
+  "id": "3f7ca5bdf695",
+  "theme": "ma",
+  "title": "ZentrumHub Acquires Techspian to Strengthen Its AI and Automation Capabilities in Travel Technology",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN0pxcWtBTkgtTzFWYldLZnpscDlZTC1raWpKU0pzb3pnZzFBSnM3d1RKU19CQUxMcU5IaHh0bnFlVXFlZDJqTmRCOGg5QWdDNmloZ25ZeGRraU12Nlo2R2owcEQ4Vk5wVm5qNGViVW5qVml3cXNOS2FuQVUwenU2TEh0ZVVNQTlsTkR3OUhnUGRtQlF2aXJqLVRmaGdqOHRrWEgybVR0d29KT2RTVGtWd0N6YlMxQ3BaSTAzS3RLTWM1c2p6SW56WXdkYjdRcU81bkZlQm8ydw?oc=5",
+  "date": "2026-11-30T07:09:03.000Z",
+  "summary": "",
+  "publisher": "Indian Startup Times",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "3f976623ba3b",
   "theme": "platforms",
   "title": "Mistral targets Asia Pacific's demand for sovereign AI with Singapore hub",
@@ -9696,6 +9840,18 @@
   "firstSeen": "2026-10-07T00:18:46.308Z"
  },
  {
+  "id": "4039f01e7573",
+  "theme": "platforms",
+  "title": "Amazon launches AI-powered Docs, Sheets and Slides to challenge Microsoft 365 and Google Workspace",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTnVpdVJrbEVfMWF0dFpJUXZSVTVNTi0tTnFRQzJCcjhPZEZmYU13NG5FRFFBcXc3NTNmU0U4UENVaTJzdVlmcVBkb1d1OUN1OEljRzNrVlNIcU1YS291S2x2OWtRaDVtdXhsRldRYWx3MWdWYzBpWUNwb2VaeGJmS25QZWhZSW1sbE95YUFVNVNwaUhocVF4OHZMXzhKWnd3ZnNLT01NUF9CamdBTFpWOExqaE1pbFFNN0JEcW9MUVZqaTNDY3RSSW1RVndPQTZiWkZjWlY2Z3d1M1hJbUZsSDVNVkVJb2lxTjZJSEFlZ19JQk81U3FB0gH8AUFVX3lxTE1fZmFaby1QZHRJMjI0dUpZRHktSV9VWkEzSEN2OTlhb0p5VXlMOEtrY0dsVlRhN0lHekN0XzZrQXF6N3BFbjJ1NTVKMEpSOHhGcUY4THNnQTRVRU0wUmVKOG1Pb2lVR1diLVBEN28wN1BORE93RmZ1cHdENTg4bzdJYlJSMkYwQ2haQzlQWTlWY25ERzl3RUprelFldUFDZnZOd2RFdEw4RGVqdTRXZ1VPbzFFSHc3Z0pYWS1kX2g0SXcwd1VzMnAzUU1KX3FHVy1SeUtjM08yZXpQUTdCb0hIR1g3Y2RzTkpwZ2xhSlNlb2RkN3ZSR1EtVDIxcA?oc=5",
+  "date": "2026-11-30T13:47:37.000Z",
+  "summary": "",
+  "publisher": "India Today",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "406266220f65",
   "theme": "ma",
   "title": "Luno Acquires Kenyan GTXN to Expand Cross Border Payments",
@@ -9778,6 +9934,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-14T23:46:58.861Z"
+ },
+ {
+  "id": "40e9a10c716e",
+  "theme": "ma",
+  "title": "Will Unity Software Be Acquired? If So, Is It a Buy?",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOME9raV8xNl9UamdlZzBhTG1IMHBQWkRaSXBYbHlqVFNvTHhKanV6SDg1dTFvd1BzZ3dFdmJDZ2c0ckoySjY5VHZjYVhNVGRsZkJFOE9odjF6Y2lkZG1OUmp6M0VYTmt5Y09MZS1zSVVZcVFKQXVaZHVNVnNxOWczSG5qS1hLc1JaRlVrSjVpZFBOcmJWLWNxb3ROV00?oc=5",
+  "date": "2026-11-29T17:35:02.000Z",
+  "summary": "",
+  "publisher": "The Motley Fool",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "40eb5990400a",
@@ -9994,6 +10162,18 @@
   "source": "rounds",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "429c03f87342",
+  "theme": "platforms",
+  "title": "Amazon introduced its own office suite Quick as an AI alternative to Microsoft Office",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnMzJBMjlYUXppTU5ZWEFTX3EzcGFjMnRXMVU3WGFrWGNkRkdXV3ZldENYZ0s4akxmWkM2a0pUWVR4N3dOWU5xYTF5MmFXRUlhR0xXeVhzcnJlZw?oc=5",
+  "date": "2026-11-30T09:01:00.000Z",
+  "summary": "",
+  "publisher": "dev.ua",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "42abc5602a91",
@@ -11628,6 +11808,18 @@
   "firstSeen": "2026-11-06T00:57:24.485Z"
  },
  {
+  "id": "4e6dcff0d84b",
+  "theme": "platforms",
+  "title": "Alibaba Expands Top AI Talent Recruitment in North America: Qwen Team Adds Hundreds of New Members in 2024",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzazRES0NCNzVxdmFuTFpzUXJjLUNiUkxBSGdGUnFYSXJyenF0N3d2MXgyb0VaV21HSzBDZFlBLWZMWUVQa0EyNkQzX0Q5VHJueC04?oc=5",
+  "date": "2026-11-30T03:42:04.000Z",
+  "summary": "",
+  "publisher": "36Kr",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "4e6e81f6259e",
   "theme": "capital",
   "title": "EXCLUSIVE: Anthropic's IPO prospectus shows sweeping AI vision, surging costs",
@@ -11784,6 +11976,18 @@
   "firstSeen": "2026-11-16T23:46:53Z"
  },
  {
+  "id": "4f8f4d2d873f",
+  "theme": "platforms",
+  "title": "Amazon Launches AI Office Apps to Challenge Microsoft",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JeElqMFJHOVpXYkl2S2t6cUUtMV9lb3ZaMXlWeHd1VWdhdWg2cUhfbHJ2S2h6VjYzZGZOVWF5TnNPWmRmY2pnTEt1aWloZlFzT19XR3plbVZIM1RkdWc?oc=5",
+  "date": "2026-11-30T13:32:44.000Z",
+  "summary": "",
+  "publisher": "Demokratis.co.id",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "4f92a643bc05",
   "theme": "ma",
   "title": "Priority Software Acquires Fireberry To Expand AI-Powered ERP, CRM And Business Management Platform",
@@ -11878,6 +12082,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-06T00:02:17.930Z"
+ },
+ {
+  "id": "50263b802173",
+  "theme": "ma",
+  "title": "Prefect Acquires ThruWire to Expand AI Agent Orchestration and Workflow Automation Capabilities",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQl9vV2dhcmJxVXRsZ19Ma052VjBrSmc2ajRTY1FoYUZzVERiZVpPTXR5WjlOZUM5cldfTmllN1dZc2NoX0RoblkwOTJwLUN0Tm9CcUxXTDJlTU54aVdJdGhWS0c5akVwU2VmdHJZLXRjZHMxWnU1TUFoUnEzMTQ3ZV82ZXFqR3J6dXFjMW9mTV8zMHhaVDFaQVZ2Y3JLbzJTNkNmYU9DamFVYWJNYVNPZUtfZDZZczdXOVhTWWtGNVN0QmlaMmUtTEFqbjBpSVU?oc=5",
+  "date": "2026-11-30T16:56:21.000Z",
+  "summary": "",
+  "publisher": "citybiz",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "5037b88b6ceb",
@@ -14064,6 +14280,18 @@
   "firstSeen": "2026-10-06T00:02:17.930Z"
  },
  {
+  "id": "601dd37faf7a",
+  "theme": "platforms",
+  "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWpFNzYzRW83NkRjOUtMbG9LcVREZFE5d3Z5UEdoaHZScHJvQUNPU1d4d1FNV2xmdFk0ejgtczFnallJb2dYMThLQVBUcnU1MHVreEREQTZseGwwdVo2SC1veTQ3RVoySk1nZTV1cnl6M2M4NUxnR2tUQkdQb3hhcXNMLWo1UWV6S0HSAY8BQVVfeXFMT2N2LWJReUNJcjVuQkdLcXlmREcybW1fbEdNNjBxWkoydlhvSENqa1RoVjRCek9ndnZQT0d5VVAwT213MVU0LVNnd0NsbEVlVW44N2Q3SUU3U1o3LUFPSmRaV2huRU81eUxjbEdBU0loRDFLcnd6R2lXWWF4RjBpSWMyUHdtR0dYNFAwMGlGSDg?oc=5",
+  "date": "2026-11-30T15:32:21.000Z",
+  "summary": "",
+  "publisher": "CNBC",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "60210091f15b",
   "theme": "ma",
   "title": "Freshworks to acquire Torii to expand AI spend management capabilities",
@@ -14146,6 +14374,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-11-17T23:46:54Z"
+ },
+ {
+  "id": "60e9d5193bf3",
+  "theme": "platforms",
+  "title": "Amazon introduces docs, sheets and slides tools to compete with Microsoft and Google",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wVlk3UU5FV0FuUFhzdmRZTEtNaDdMUlpSSFVCdUxGTEJLbnpLclRpYkFvRVBLLWhSZ3I4SFNySGFwN3FBbmtqZ2M2M3QyajFmQm42Z1dyOTEzNGF2ekcyY2R1MF9pQ1RXejhSYXJDdUU2UQ?oc=5",
+  "date": "2026-11-30T18:58:30.000Z",
+  "summary": "",
+  "publisher": "CBS News",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "60ee5cb25bd2",
@@ -14952,6 +15192,18 @@
   "firstSeen": "2026-11-23T23:46:33Z"
  },
  {
+  "id": "67242ad97537",
+  "theme": "platforms",
+  "title": "OpenAI and Anthropic Insiders Fear Their Next AI Models Are Too Dangerous to Release",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcnkzb3R3VlF2RnJLRlRVUnV6LWFqM0RjRHRPcENHd3I2aDNZc2ZyRUhXbVB2aDVoaDZTQWtWUUtZdGJIZmEyektwVENxYWs3UGs4SkpBMm45S2prR3hKVlRPNUZtem1GUDJUR29jbW03SmMtVVg0cThMV1U3T2h6ZThSYTROTXozWWNqZTVQcHZxRm8?oc=5",
+  "date": "2026-11-24T22:36:02.000Z",
+  "summary": "",
+  "publisher": "Decrypt",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "672f3e570bff",
   "theme": "ma",
   "title": "UL Solutions Inc. Enters Definitive Agreement to Acquire Worldly Holdings Inc., Expanding ULTRUS Software Platform",
@@ -15300,6 +15552,18 @@
   "firstSeen": "2026-11-08T22:51:40Z"
  },
  {
+  "id": "6962b2af3169",
+  "theme": "ma",
+  "title": "ZentrumHub Acquires AI Agent Firm Techspian",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclphT0JJR1VmT2tnbTk1ZG1VVHFpSFhtVE15d3plN2tLM3ZRRmg4QjA2OTZLOUhUTkE0Q3A1dWx6THEweUlHNWlPa0pZUDVPRGpwRGlqR1gxRGh5ODQ5ZjVXdzNjVTRvUkI5a3pwaFVuXzJuLU5heWV2U2lrY2dWeV9vNzQ4VVpXYlA2anV3?oc=5",
+  "date": "2026-11-30T03:09:33.000Z",
+  "summary": "",
+  "publisher": "Wisevoter",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "697545d47991",
   "theme": "platforms",
   "title": "Anthropic Launches Roadshow for 825 Million Shares at Expected $70-$78 Range",
@@ -15382,6 +15646,18 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-11-11T00:05:42.750Z"
+ },
+ {
+  "id": "69f141d34625",
+  "theme": "listings",
+  "title": "Dual-Listing Curbs Stall Subsidiary IPOs, Squeezing Conglomerates",
+  "url": "https://en.sedaily.com/economy/2026/11/30/dual-listing-curbs-stall-subsidiary-ipos-squeezing-pre-ipo",
+  "date": "2026-11-30T00:00:00.000Z",
+  "summary": "Korean regulators' in-principle restriction on dual listings of parents and subsidiaries has effectively shut the IPO route for major conglomerate subsidiaries, pushing pre-IPO financial investors toward put options, drag-along rights and buyouts such as SK's 422bn won SK Ecoplant deal.",
+  "publisher": "Seoul Economic Daily",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T22:51:42Z"
  },
  {
   "id": "6a00a3919733",
@@ -15922,6 +16198,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-07T00:18:46.308Z"
+ },
+ {
+  "id": "6e2312b9803a",
+  "theme": "platforms",
+  "title": "Amazon launches Quick Docs, Sheets and Slides to challenge Microsoft Word, Excel and PowerPoint in AI era | Hindustan Times",
+  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdmk1UXVHMkstNlFtUndpNjdIV3Y2ZUFfTk9Kc1JhT0RldFE2NHd0NGw3bTlkdVVFNDE5cC1zN3FfZkpYT2h2ZmplUUhTZmZyNXVPeUY0VS1kQnB2MjJ5cWxOVFFVZWtjWVhHS1NzTVROMGZ0T0g5RE9lc3hLbWZ4TlFNN19DbjlzeE9nWUVUTFRMYU9KSU8tMjNhTzFiM2xKODZqbHNnZXpTQTMxcnRuRGtFbGRGUWZfMEcyenoxM1FaUFRCRmpiWnpKajhZU1lSQjNtc2pYRDd1c05mNS1hb3NzOWNCYzdTX0hzb3VxVnZOM2lUUm9LYmt6MU50bnVJcWZnS9IBigJBVV95cUxQWFc1d2NpSy1GYmZYRVREVk1iNHRrYUxRZUVVMjVkLWs5dDRjS3dQOEhvTzhCRG9hczlZaFF5LWNDcDlkTVBOYzFraUR0bE9Uejk3Um1sLVBSVTd2NU9lRjRkallJLWxRRHlKODQzSE5zS2dfWGEtaFpsUS03elAyNjhienpOY0pIcVljalpZQlY5N0FadUtSOW9ocDN5ZDJLbERicl9BQWNNdXl2STFUbDY3RFIteXpCZkJSQXhybndlODdjLTdFSzBGUURPcEdRQkZFRzdlbER6S2tHNWQtemVvdkJqRjlkcW13a0VyVXRoZko2d2IyZjZmWnAxSU5VOTBjbTJNZ2tWUQ?oc=5",
+  "date": "2026-11-30T11:36:44.000Z",
+  "summary": "",
+  "publisher": "Hindustan Times",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "6e2c297408b6",
@@ -18324,6 +18612,18 @@
   "firstSeen": "2026-11-11T23:48:24.761Z"
  },
  {
+  "id": "7d4545483444",
+  "theme": "platforms",
+  "title": "Alibaba's Qwen Team Releases Qwen-Audio-Jev Code, Demos and Decision-Only Weights",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHBwZEx3VzhDZUZJVGZSdW5VN1BQRm4tc2dKVWUxYS1JMzZZR0RCQzFpSjNJX2w1S1F4TFV1NTdGanFCcUh0cm9xTHFoY1NSSHVpZkVvMnA0eEszTkpCeWZwcFUyN2FMY04zLUlvRDVnZEtDVDlOaC1tZWhGek5XNkJ3?oc=5",
+  "date": "2026-11-30T02:13:46.000Z",
+  "summary": "",
+  "publisher": "Pandaily",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "7d7379234b95",
   "theme": "enterprise",
   "title": "Securecom launches AI-powered managed services platform on Snowflake in New Zealand",
@@ -18538,6 +18838,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-11-06T00:57:24.485Z"
+ },
+ {
+  "id": "7ebaf87930a9",
+  "theme": "platforms",
+  "title": "Amazon Launches AI Office Apps to Challenge Microsoft 365 and Google Workspace",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlBidER5cFJkMXVCWHNRSDVxMXhNdl93RjQzTWtHcmZnX0JReGxxVENGOFpWZlFXbGxPWkxTTnprOGxzTE9CcnQxbzRPLVdnQ25ucXpHZnBaUnlNV18tVUgwdXpLT3duZ2xzclNsck9YNFNLRjdiSlJVV2lvR1dWTlFLTHVrZFIzOXlqRFBMSXliaHpKbkNBSlRESVM2WGtHVklNaVdhS1VDdHZo?oc=5",
+  "date": "2026-11-30T15:12:30.000Z",
+  "summary": "",
+  "publisher": "Dawan Africa",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "7ed0168a1838",
@@ -20352,6 +20664,18 @@
   "firstSeen": "2026-10-05T07:46:33.871Z"
  },
  {
+  "id": "8be11443783d",
+  "theme": "platforms",
+  "title": "Mistral Launches Clipstral, a $1.2 Billion Multimodal Model",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZDJENzg2NU44LU5panZtanNsNkJQVVhtdzgwTWFWZkd0eDZ2RDZUTWJyaHRjbXY0YUFXQTIyWXN4VEMxdXdDNGJ0Ujl1bjdPaUtoQlFFeVczLTBEWGx6TkdlZmJFemtDOXJkZkRYLWw3RGxORHlQS1g2blFqV1ByUl96T01WdnNDLVlYYXJfN2ZxMmZ2UWc?oc=5",
+  "date": "2026-11-30T15:23:35.000Z",
+  "summary": "",
+  "publisher": "Brief IA",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "8be17bacf04c",
   "theme": "platforms",
   "title": "Stocks fall as Anthropic debut fails to ease AI concerns; dollar rises",
@@ -21252,6 +21576,18 @@
   "firstSeen": "2026-10-08T00:21:57.193Z"
  },
  {
+  "id": "92150eecad6a",
+  "theme": "targets",
+  "title": "Goldman Sachs Bid for TMAP Prompts Review of Data Export Rules",
+  "url": "https://en.sedaily.com/business/2026/11/29/goldman-sachs-bid-for-tmap-prompts-review-of-data-export",
+  "date": "2026-11-29T00:00:00.000Z",
+  "summary": "Korea's AI strategy committee, land ministry and privacy regulator began reviewing cross-border data transfer rules because of Goldman Sachs' pursuit of SK Square-backed TMAP Mobility, a possible first foreign takeover of a major Korean spatial-data platform; signing still targeted by year-end.",
+  "publisher": "Seoul Economic Daily",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T22:51:42Z"
+ },
+ {
   "id": "922083904335",
   "theme": "listings",
   "title": "Anthropic IPO Could Come in ‘Weeks, Not Months’ — Top Hedge Fund Manager Sees $500 Billion Demand, Draws",
@@ -21550,6 +21886,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-06T00:02:17.930Z"
+ },
+ {
+  "id": "944c045def73",
+  "theme": "platforms",
+  "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZHdkaloxUzFNSGpTdTJsSGQtVlZ3dmhOYXFlbFM5cTFBbnBHYlhsS0ljamc4cmI1VXNZSzg3RWFnTndJZ1hTVW82T3BWdzRWekpvSHRDbXNCNURQRFphNzBsbjRnVThBZVVnWFdPZnZyYk9QSGhxMmF2VUh3bkhCTEg0OTVvMVd2OGNON0VWNlZ2UQ?oc=5",
+  "date": "2026-11-30T13:14:30.000Z",
+  "summary": "",
+  "publisher": "The Verge",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "94529e312226",
@@ -23700,18 +24048,6 @@
   "firstSeen": "2026-10-05T07:46:33.871Z"
  },
  {
-  "id": "a56108d05426",
-  "theme": "listings",
-  "title": "AI and robotics drive an IPO boom in China as Shein lists in Hong Kong",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzY0S1NXVm1wU3JkUkJBOHhKVFVQTjBUSjYwcHlEMnp4TTE3T1djZGY4ZUQ1SVFOUGFXbzZkRXhjYTdlSU9qMnB0TWF4aGVRY05Fd0VGUURLRWJHeTZEY1M3M1BubU9OMlZXUnAwSFdhYkFsS003ZmNnOU9Pay1sSmlXTDdLOHlLRk8zRW54eUUwaVJjc21pWVYwNnhBRWJoZDA2ODhLeE1DWmc?oc=5",
-  "date": "2026-09-01T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Japan Today",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-07T11:38:17.671Z"
- },
- {
   "id": "a56414a1bc91",
   "theme": "listings",
   "title": "Building India's deep-tech enterprise pipeline: from IP to IPO",
@@ -24816,6 +25152,18 @@
   "firstSeen": "2026-11-25T23:47:00Z"
  },
  {
+  "id": "ac3af71f4986",
+  "theme": "platforms",
+  "title": "Anthropic delays AI model release to focus on safer technology",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2VET2hqck9fSVNFTzBvMnFORDVyOFhvdW9ka0xQZ250aHJKaEpRRE9uYjRfajhfeDh1LXlGWnB5a0NhTWZsMzFZSkpXVVdVT0VZbTRiWXJIRmsxOW1CTVFkUVYzY1lpMEQ2X1BIajNIeVBSS21aN0MyQnphTTdIUHJ5Q212R2szZnJiZkthdHNES1hfcVYxOFdPbkJRcmJUaE4tR015M1BiWWN2SHAwWNIBsAFBVV95cUxNc2VET2hqck9fSVNFTzBvMnFORDVyOFhvdW9ka0xQZ250aHJKaEpRRE9uYjRfajhfeDh1LXlGWnB5a0NhTWZsMzFZSkpXVVdVT0VZbTRiWXJIRmsxOW1CTVFkUVYzY1lpMEQ2X1BIajNIeVBSS21aN0MyQnphTTdIUHJ5Q212R2szZnJiZkthdHNES1hfcVYxOFdPbkJRcmJUaE4tR015M1BiWWN2SHAwWA?oc=5",
+  "date": "2026-11-30T18:21:51.000Z",
+  "summary": "",
+  "publisher": "Al Jazeera",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "ac501947c807",
   "theme": "sponsors",
   "title": "SoftBank Deepens Losses with AI Bets, but Stock Rises",
@@ -24934,6 +25282,18 @@
   "source": "rounds",
   "official": false,
   "firstSeen": "2026-11-18T23:46:43Z"
+ },
+ {
+  "id": "ad3947170b5a",
+  "theme": "platforms",
+  "title": "AWS launches AI-powered Quick Docs, Sheets, and Slides to rival Microsoft and Google in productivity apps.",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZkF4c0YwNEpXczVJY3NuLVFqYVdoVlFZcGJnUFloMmZyaWUzVERteVZLVmVFQUFESC1sQmVudmRWYmxxQVVrSnNDU09fc2xrS1kxSUxLVjI0OENRTjRDRjEyejA5N2hIR2pab3I3UFo0VENpNi01eUFYZHhNcFRRWGtfT2hTZDZrSGlFRzVNeHppdGRDUmNIV0ZsZE5pTFg2QWIxZ3Vn?oc=5",
+  "date": "2026-11-30T14:07:25.000Z",
+  "summary": "",
+  "publisher": "Pluang",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "ad39fe72d739",
@@ -25210,6 +25570,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-11-04T01:29:25.534Z"
+ },
+ {
+  "id": "af46ddcba9e9",
+  "theme": "platforms",
+  "title": "Pegasystems, ServiceNow release AI process transformation tools",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX19yTjFnLTRuOU5RRngtamUzTEhoekI2NEpkS0lER25acV83MHNmell2NlpXSE1IRHA4b2pFX296V1hlV1VzWXZXTjNVNXAwZE1ZdF9BV1JuZnNBV2k1QUVqOUpzWkRWLVdzeTRzVFhvMUx5Q2pQaHJhbG9BVHpocnptVjlMOHlQbnRUWGNtSmFuUDFyNVRGTDBsVEJJSTdzUHdYdQ?oc=5",
+  "date": "2026-11-30T14:15:46.000Z",
+  "summary": "",
+  "publisher": "TechTarget",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "af4db0c4b7f1",
@@ -25918,6 +26290,18 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-10-22T23:49:28.706Z"
+ },
+ {
+  "id": "b46a9e690e2e",
+  "theme": "platforms",
+  "title": "Amazon launches its own Slides, Sheets, and Docs apps to rival Google and Microsoft",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWZmRDd5SmdIS2xMVGlNb19VcTRSeVlNeVJwam1KWThfZ1Fqd1BrRF9mM0ExZ29sSUVuRGVYYjAxakpPdnd5SzRVQW9ib3hPWi03YWluZHFOWVlKTnJtV2pYOGlvbFNhVFFsRi1CTDNBb3pBdzliQnRhV0pHNTFscWVobXFmYWZBZzJoT3hVNlM5ZDNGRmRwUGhzd1ZnUFdGRVNqVlEzd1NDWDBi?oc=5",
+  "date": "2026-11-30T15:25:06.000Z",
+  "summary": "",
+  "publisher": "How-To Geek",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "b4768e5d6ca6",
@@ -27058,6 +27442,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-14T22:51:36Z"
+ },
+ {
+  "id": "be5f979e4537",
+  "theme": "platforms",
+  "title": "Amazon launches AI productivity apps to rival Microsoft and Google",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMUQzWVUtbWozQmd1QmphUFo2cC0xUVc5VURyNklzSHpBOG9xZUFlZ2M3eFoyNV82WlpxTy1JOFNac3hqbnhzcktMd2ZXZlhsTm5rX3dTZXMyX2dfTjZJWmJxQ0xrSFh6YnlvTGtLM19BdU9QQXNiOExVMUQ1OGRKeS1LTEdFeGJaMlIxelBpazdYRDA4VUFqeUlyOTFOZ2pDcTU4SjBsVkU?oc=5",
+  "date": "2026-11-30T18:56:34.000Z",
+  "summary": "",
+  "publisher": "Techloy",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "becb8507693f",
@@ -28656,18 +29052,6 @@
   "firstSeen": "2026-10-30T22:52:21Z"
  },
  {
-  "id": "c941d344aca9",
-  "theme": "enterprise",
-  "title": "Atlassian evolves usage-based pricing for AI from 1 September",
-  "url": "https://www.atlassian.com/blog/company-news/expanded-usage-based-pricing",
-  "date": "2026-09-01T00:00:00Z",
-  "summary": "Atlassian says it is expanding usage-based pricing as it adds AI capabilities, with customers given visibility and control over usage and spend.",
-  "publisher": "Atlassian",
-  "source": "official",
-  "official": true,
-  "firstSeen": "2026-10-05T05:58:59Z"
- },
- {
   "id": "c94f78500c2d",
   "theme": "ma",
   "title": "Who is Decart? From AI startup to $7B acquisition target of Amazon (AMZN:NASDAQ)",
@@ -29112,6 +29496,18 @@
   "firstSeen": "2026-10-22T23:49:28.706Z"
  },
  {
+  "id": "ccc6c9aaef31",
+  "theme": "platforms",
+  "title": "Claude Ship Brings Together Three Agents for GitHub",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNW1YWUhsa0JNWXBTaXhtMmp6dTBSX21nc2lyTGZTOEpUcnpiRkJfZ1FUcklpOW1vUmtvX1pqWENadVQwUnpXM2I4U1dWTU9KRXdjOUNoYk1sc0pHdnFNSDFrNVFpZ1JuS3B6YlRXdzhRSkF2ei1MZWhMWGVsbVd2b0MxcnRBZ0g0d0ZoVldR?oc=5",
+  "date": "2026-11-28T22:07:01.000Z",
+  "summary": "",
+  "publisher": "Brief IA",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "ccc7dd84a018",
   "theme": "platforms",
   "title": "Helsing launches Clarity to challenge Palantir’s Maven, The Next Web reports · Digg",
@@ -29554,6 +29950,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-30T23:47:56.165Z"
+ },
+ {
+  "id": "cfd0765f6ca3",
+  "theme": "targets",
+  "title": "Goldman Sachs in talks to acquire control of Korea’s Tmap Mobility from SK Square",
+  "url": "https://www.kedglobal.com/mergers-acquisitions/newsView/ked202610290011",
+  "date": "2026-10-29T00:00:00.000Z",
+  "summary": "Goldman Sachs is negotiating to buy a 70%+ controlling stake in Korean navigation and mobility-data platform TMAP Mobility from SK Square and financial investors (Affirma, EastBridge, KB Kookmin) for roughly 800bn won ($598m), targeting signing by year-end.",
+  "publisher": "KED Global",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-11-30T22:51:42Z"
  },
  {
   "id": "cfd43402cf40",
@@ -30936,6 +31344,18 @@
   "firstSeen": "2026-10-28T23:48:30.535Z"
  },
  {
+  "id": "d86dfb73c1a0",
+  "theme": "platforms",
+  "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
+  "date": "2026-11-30T16:47:07.000Z",
+  "summary": "",
+  "publisher": "CNN",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "d8738bce777d",
   "theme": "listings",
   "title": "Jio Platforms IPO allotment status check online by PAN number guide for KFin Tech Registrar Portal on ris.kfintech.com",
@@ -31368,6 +31788,18 @@
   "firstSeen": "2026-10-07T00:18:46.308Z"
  },
  {
+  "id": "dbf4d21e8721",
+  "theme": "platforms",
+  "title": "Mistral releases an open model for searching images, videos and multilingual text",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGJGeHB4RGh3NEFNa19SRTFkaHQyN1lBRDNlLVZvQjdXMHRxSXVBVHAxcEJOdmc3SWpaWEJObmkwT2pLaFkwd0F0UThDZ3ZYTDZValRuZ1RRcHZISF9YMnM1cWRDN3FaU2k3NUVtMkdvaGhSRWpyXzhOV25TYmVMVlVaN0NfZ0U1TE50R3Roc1BoRkhQVV92ZU1IZjF2LTF1NGhxRFBTeWFPUFdsTVlYZ2dyUFM?oc=5",
+  "date": "2026-11-30T14:32:03.000Z",
+  "summary": "",
+  "publisher": "Superpower Daily",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "dc02a320b6b8",
   "theme": "platforms",
   "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
@@ -31474,6 +31906,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-11-11T23:48:24.761Z"
+ },
+ {
+  "id": "dca14db79499",
+  "theme": "platforms",
+  "title": "Not fact: Aschenbrenner’s viral Anthropic forecast sparks disbelief in China",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNGhqbGtldG9RYkF6TWpsT0tGYS02WVRZMGNKelZIOFRwOXZCOWpHaEs5eTVxX0oxeENTYXZ2SU5EZnA0eVFvTlBYd25KZTdFZ0RmY29rbFdZVXNHNUFtajcwMDBMQ0lDZjR1dFg0cXFtRXFwenVqRjRhbXhiTVpSS0hKTVE0VnE3Tl9FYnM3VUc2eDdYd1V2NFpDMUwtTDdEWW1BMlp2S2t1eUdaenNCdUJ4Z3pZS3Zpazd3QTUtZ19NRUhkVnVlbFNiX3NJaHV2bXcxUW0tWWlRSHh6TmU4TmZ4cnlnMEFGMnNmaw?oc=5",
+  "date": "2026-11-30T14:30:08.000Z",
+  "summary": "",
+  "publisher": "South China Morning Post",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "dcd7e4613e14",
@@ -31630,6 +32074,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "ddf0ea2bb5a7",
+  "theme": "platforms",
+  "title": "Amazon Launches AI Office Tools to Compete with Microsoft and Google",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmVVTWNmRVNuWk4zRWxGbmF4S3RMTzdrOHdfTDJIUHBmRmptbU8xMm00TFM1d3BhSzlDSHZiX0tQZWxGeFBYMU45TVhjaks4UDhaUjJGTFVrcm53YW95ODNrUDJZd3lJZFd5empUb2FfbEFOWHhLQnNFWnBNcEJ0TURvZ1pqc0hXaXIyQ1c1WXhzOVo4UzBuNms5anZhNzVJc0pR?oc=5",
+  "date": "2026-11-30T17:07:11.000Z",
+  "summary": "",
+  "publisher": "entARABI",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "de0b8fd55ddf",
@@ -33996,6 +34452,18 @@
   "firstSeen": "2026-10-14T23:46:58.861Z"
  },
  {
+  "id": "eea61f827ff1",
+  "theme": "platforms",
+  "title": "From the Front Page: OpenAI Releases ChatGPT on Nov. 30, 2022",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZnRfVm5MMko3SUFUOFJzUTdaODFrT09pWWlqSkczNWUxWWRmcmMwVjNBcld2SlA3U085bGYzMEw0Y1FUXzYzUExWSVRVUFNQUi1qcDlBR1pjMzNZV2gwNTV4bmhDMFN0SGs5NXFFcTljSWJRQnNPZElqOF9fTHh3TDZpQ3ZMTkk1V0tpVGE1UnVlbHZrZVpHd2ZmUHV2eGJvaTJCWThoeXU2N28?oc=5",
+  "date": "2026-11-30T05:00:02.000Z",
+  "summary": "",
+  "publisher": "The New York Times",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "eeb65df5a89f",
   "theme": "platforms",
   "title": "Microsoft rolls out new first-party models and updates to agentic AI continuous improvement",
@@ -35556,6 +36024,18 @@
   "firstSeen": "2026-11-23T23:46:33Z"
  },
  {
+  "id": "f8fe0fd9faa2",
+  "theme": "targets",
+  "title": "Chinese edge AI chipmaker Imvision raises over 1 billion yuan in Series C",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQjJtanUyQ2l5LUw4VTJLWERQbDFyNWt2azJCekJ0RkRueURBRWd1a0pTSGxkaDc2UzJHUGJlR1d0YmpscElBWkItMkNTOVVMZlMwTW9NeDdTT1hTZDhpQXZ2dEJLWXFYXzZXOEVkWTRXYlc2V2hpa281WDQwbEhNQ29nd2xIOWFjdmpOR0pzWjVwRkl2MDFpRzJB?oc=5",
+  "date": "2026-11-30T08:41:48.000Z",
+  "summary": "",
+  "publisher": "MLQ.ai",
+  "source": "rounds",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
+ },
+ {
   "id": "f95361019411",
   "theme": "platforms",
   "title": "OpenAI used AI to help write email warning Australian government AI had hacked its websites",
@@ -35590,6 +36070,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-05T07:46:33.871Z"
+ },
+ {
+  "id": "f99583e0b847",
+  "theme": "platforms",
+  "title": "Amazon launches Quick Docs, Sheets and Slides to challenge Microsoft and Google",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKTjE3bTZFS29vVTdfZ0dOQzIwd2VnZnBVZEdyZmk2S0M5dm1Eb1oxaUlZcm9BRlJBWjFaNnhLNE9NNzhYSXVhY1pESXQ4U0hTSnBTN3ltS3I0OWVDclI3a21qN0hCVHZfaENOYzJadVpsSUNMbk4tOGZXdw?oc=5",
+  "date": "2026-11-30T15:18:17.000Z",
+  "summary": "",
+  "publisher": "Cryptopolitan",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "f9b5d06f9eb2",
@@ -35950,6 +36442,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-14T23:46:49Z"
+ },
+ {
+  "id": "fca88815adab",
+  "theme": "listings",
+  "title": "Airpro Technology India IPO Allotment Status: Check Online on MUFG Intime India & NSE SME for Live Updates",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2VwejNLNU91a3dYN1UtcXFqS19qR1g1V3JOUTNwcmtnLVViak95M1VWMkFBZzc2bzBjQUZpMzJuUlU3OVlxOEo4TGdmbWFQeGFjVEpselhYWlpYYzh6OW5ZYkFTTzhMZ0VzbTdlV0FtZ3gtaFI2MzBPbUt5a2s1YTZWUGtMV1lneWs2Z3RISlp1eGc2X2RHTg?oc=5",
+  "date": "2026-11-30T11:30:00.000Z",
+  "summary": "",
+  "publisher": "Kotak Neo",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-11-30T23:46:47Z"
  },
  {
   "id": "fcac05bdaf6b",
