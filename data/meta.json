@@ -1,13 +1,13 @@
 {
  "pull": {
-  "at": "2026-11-29T23:36:53Z",
-  "added": 41
+  "at": "2026-11-30T23:36:55Z",
+  "added": 112
  },
- "prevPull": "2026-11-28T23:36:44Z",
+ "prevPull": "2026-11-29T23:36:53Z",
  "counts": {
-  "deals": 12759,
+  "deals": 12862,
   "targets": 37,
-  "portcos": 676
+  "portcos": 682
  },
  "window": 90
 }

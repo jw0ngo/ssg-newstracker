@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T23:36:53Z",
+ "at": "2026-11-30T23:36:55Z",
  "from": "2020-06",
  "to": "2026-11",
  "months": [
@@ -82,9 +82,9 @@
   "2026-10",
   "2026-11"
  ],
- "archived": 16004,
- "candidates": 312,
- "fromSignals": 31,
+ "archived": 16046,
+ "candidates": 314,
+ "fromSignals": 33,
  "boltons": [
   {
    "n": 1,
@@ -323,6 +323,18 @@
    "buyer": "VelocityEHS",
    "title": "Private equity-backed VelocityEHS buys Contractor Compliance",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmN5dFNiRnE4N2VxOWRHai1DMldkMTQ0OGpvYjRTT2hDclo3WEJVRW1waGhwOGJrdkJZUnhobkllVHd5eTBOSU1OYW5fU1BnMlZ3Qllfa0hXYXdmQ1VRcEtjYjdQVVFrNnVyeUxKT0lDZzlMMFVNTGNGZ01iTXZ5aERrMlZNd0lONDg5RzUxOTRHY1ctZ2NtRDVqN0JYSEVkS2lEYWRKNlJlTDdkTXd6SHFrRE4wZ29wSUlra0ZUaw?oc=5",
+   "publisher": "PEI Private Equity",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-11-05",
+   "month": "2026-11",
+   "firm": "ta-associates",
+   "portco": "aptean",
+   "buyer": "Aptean",
+   "title": "PE-backed Aptean to acquire software provider Logility Supply Chain Solutions",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcjJTX3k4RzlBNXZ0eXNzT3NDZ0k5Mk1yX0FfNFQ3VmJOc3dSWDBuV3RFNUh3ZHV1R3lNVmsyTEp6Ul9jeThjZmZ5QnpVamhqR2RKeW5yS0JhNEsyd1RnTGZMdU1TM255WFd0LWNWajRxWFVyTE9PUk83TWV0NlcybUVEQWdPOUwzT0E0cE0xWnNsMks4ZDhGYU5SRzNxLUxDSnpKTlZReTNkSjR2cTJUMUlpSlNCWG5JUlJXbWdB?oc=5",
    "publisher": "PEI Private Equity",
    "stage": "signed"
   },
@@ -909,6 +921,19 @@
   },
   {
    "n": 1,
+   "date": "2026-05-07",
+   "month": "2026-05",
+   "firm": "kkr",
+   "portco": "ascend-asia",
+   "buyer": "Ascend Asia Financial Services Group",
+   "title": "KKR-backed Singapore Ascend Asia Financial Services Group acquires 3 Singapore financial advisory firms",
+   "url": "https://www.caproasia.com/2026/05/07/744-billion-private-equity-kkr-backed-singapore-ascend-asia-financial-services-group-acquires-3-singapore-financial-advisory-firms-infinity-financial-advisory-sg-alliance-promiseland-financial-ad/",
+   "publisher": "Caproasia",
+   "stage": "signed",
+   "fromSignal": true
+  },
+  {
+   "n": 1,
    "date": "2026-04-30",
    "month": "2026-04",
    "firm": "partners-group",
@@ -1323,6 +1348,19 @@
   },
   {
    "n": 1,
+   "date": "2025-06-30",
+   "month": "2025-06",
+   "firm": "kkr",
+   "portco": "ascend-asia",
+   "buyer": "Ascend Asia Financial Services Group",
+   "title": "KKR launches financial advisory platform Ascend Asia, acquires finexis",
+   "url": "https://www.businesswire.com/news/home/20250630866461/en",
+   "publisher": "Business Wire",
+   "stage": "signed",
+   "fromSignal": true
+  },
+  {
+   "n": 1,
    "date": "2025-06-24",
    "month": "2025-06",
    "firm": "macquarie-capital",
@@ -1408,7 +1446,7 @@
    "stage": "signed"
   },
   {
-   "n": 4,
+   "n": 3,
    "date": "2025-04-28",
    "month": "2025-04",
    "firm": "warburg-pincus",
@@ -1465,6 +1503,18 @@
    "title": "TheGuarantors Acquires the Technology to Mitigate the Multi-Billion-Dollar Renters Insurance Coverage Gap",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkNZRXpXcExoR0JPb2FhVFRJXzZuTmJiUFI0aTNOV1dBU0xmR3NsX2dCeDRqMjF6dlFfMkVCc0RISjMzMzhzTUFPRWZ5cU9tTHAyeXVrdkRaQ1VjVnhQRFQybkdFTjJROEx5SGxlbzdWaURkZXVCem93YU1VeEJFZ0c2SHNHbUp1a0FlaW1fbmVrZlRsNHZUeENRNm1tSEVuaVltQ2NsekdhUQ?oc=5",
    "publisher": "Newswire",
+   "stage": "signed"
+  },
+  {
+   "n": 2,
+   "date": "2025-03-11",
+   "month": "2025-03",
+   "firm": "warburg-pincus",
+   "portco": "perfios",
+   "buyer": "Perfios",
+   "title": "Perfios Buys CreditNirvana To Bolster Its Debt Collection Process",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZUtWNF9lYnl2LWx6eXlkUDVGcnhORDhWaW85M0dMOUlBbF9ia2ZzS0hIUGtqTVR0WUoySHhnWkk1NksyTjFoRWR2WFlVY1hzaXBQcnoyZUFraXJqS1FvV0d2YnhIOWJqT05zcVNEQWZ4SEZpZ3N2ZDhoRjNldU1pQTV6UzhaUFJkTWZpOEpMZXBxQlE?oc=5",
+   "publisher": "Inc42",
    "stage": "signed"
   },
   {

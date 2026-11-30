@@ -837,6 +837,92 @@
   "firstSeen": "2026-10-06T00:58:19Z"
  },
  {
+  "id": "eqt-horizon-robotics",
+  "firm": "eqt",
+  "name": "Horizon Robotics",
+  "slug": "horizon-robotics",
+  "industry": "ai",
+  "industryLabel": "AI chips & autonomous-driving software (HKEX-listed)",
+  "hq": "Beijing, China",
+  "geos": [
+   "China"
+  ],
+  "apac": true,
+  "heldSince": "2021",
+  "stake": null,
+  "valuation": {
+   "amount": null,
+   "basis": null,
+   "url": null
+  },
+  "summary": "HKEX-listed Chinese autonomous-driving AI chip and software company held by BPEA Private Equity Fund VII since 2021; EQT has been selling down its stake.",
+  "signals": [
+   {
+    "date": "2026-09-02",
+    "publisher": "Caixin Global",
+    "title": "Horizon Robotics losses widen as R&D spending stays high",
+    "url": "https://www.caixinglobal.com/2026-09-02/horizon-robotics-losses-widen-as-rd-spending-stays-high-102481105.html"
+   },
+   {
+    "date": "2026-04-20",
+    "publisher": "EQT",
+    "title": "EQT raises Asia Pacific's largest private equity fund, closing BPEA IX (cites sell-downs in Horizon Robotics from BPEA VII)",
+    "url": "https://eqtgroup.com/news/eqt-raises-asia-pacifics-largest-private-equity-fund-closing-bpea-ix-at-usd-156-billion-in-total-commitments-2026-04-20"
+   }
+  ],
+  "exit": {
+   "note": "EQT BPEA IX close release, 20 Apr 2026: Asia exits included sell-downs in HK-listed Horizon Robotics from BPEA VII; size of residual stake not found.",
+   "status": "partial"
+  },
+  "firstSeen": "2026-11-30T22:05:35Z"
+ },
+ {
+  "id": "eqt-hrbrain",
+  "firm": "eqt",
+  "name": "HRBrain",
+  "slug": "hrbrain",
+  "industry": "hrtech",
+  "industryLabel": "HR / talent & performance-management SaaS",
+  "hq": "Tokyo, Japan",
+  "geos": [
+   "Japan"
+  ],
+  "apac": true,
+  "heldSince": "2023-11",
+  "stake": "majority",
+  "valuation": {
+   "amount": null,
+   "basis": null,
+   "url": null
+  },
+  "summary": "Tokyo HR software provider (performance evaluation and talent management) in which BPEA EQT Mid-Market Growth took a majority stake in Nov 2023; named as a current Japan mid-market holding in EQT's Jan 2026 MAMEZO release.",
+  "signals": [
+   {
+    "date": "2026-01-23",
+    "publisher": "EQT",
+    "title": "EQT to Launch USD 371 million Tender Offer for MAMEZO (names CareNet and HRBrain as Japan mid-market portfolio)",
+    "url": "https://eqtgroup.com/news/eqt-to-launch-usd-371-million-tender-offer-for-mamezo-2026-01-23"
+   },
+   {
+    "date": "2023-11-28",
+    "publisher": "Japan Times",
+    "title": "EQT buys Japan HR software startup",
+    "url": "https://japantimes.co.jp/business/2023/11/28/companies/eqt-buys-japan-hr-software-startup"
+   },
+   {
+    "date": "2023-11-27",
+    "publisher": "Bloomberg",
+    "title": "EQT Bets on Japanese HR Software Startup to Boost Returns",
+    "url": "https://www.bloomberg.com/news/articles/2023-11-27/eqt-bets-on-japanese-hr-software-startup-to-boost-returns"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-11-30T22:05:35Z"
+ },
+ {
   "id": "eqt-ifs",
   "firm": "eqt",
   "name": "IFS",
@@ -1031,6 +1117,52 @@
    "status": "none"
   },
   "firstSeen": "2026-10-26T11:44:27Z"
+ },
+ {
+  "id": "eqt-niwas-housing-finance",
+  "firm": "eqt",
+  "name": "Niwas Housing Finance (ex-IndoStar Home Finance)",
+  "slug": "niwas-housing-finance",
+  "industry": "fintech",
+  "industryLabel": "affordable housing-finance lender (HFC)",
+  "hq": "Mumbai, India",
+  "geos": [
+   "India"
+  ],
+  "apac": true,
+  "heldSince": "2025-07",
+  "stake": "100%",
+  "valuation": {
+   "amount": "INR 17.5bn (~US$210m) acquisition price plus INR 5bn growth capital",
+   "basis": "announced acquisition price, Sep 2024",
+   "url": "https://eqtgroup.com/news/eqt-to-acquire-indostar-home-finance-an-indian-affordable-housing-finance-company-for-inr-175-billion-usd-210-million-and-invest-inr-5-billion-to-support-further-growth-2024-09-19"
+  },
+  "summary": "Indian affordable home-loan and LAP lender carved out of IndoStar Capital; BPEA EQT Mid-Market Growth completed a 100% acquisition in Jul 2025 and renamed it Niwas.",
+  "signals": [
+   {
+    "date": "2025-07-17",
+    "publisher": "EQT",
+    "title": "EQT Completes Acquisition of Niwas Housing Finance",
+    "url": "https://eqtgroup.com/news/eqt-completes-acquisition-of-niwas-housing-finance-2025-07-17"
+   },
+   {
+    "date": "2025-07-17",
+    "publisher": "DealStreetAsia",
+    "title": "EQT completes acquisition of India's Niwas Housing Finance, commits $58m",
+    "url": "https://media.dealstreetasia.com/stories/eqt-completes-acquisition-of-indias-niwas-housing-finance-commits-58m-449691"
+   },
+   {
+    "date": "2024-09-19",
+    "publisher": "EQT",
+    "title": "EQT to acquire IndoStar Home Finance for INR 17.5 billion (USD 210 million)",
+    "url": "https://eqtgroup.com/news/eqt-to-acquire-indostar-home-finance-an-indian-affordable-housing-finance-company-for-inr-175-billion-usd-210-million-and-invest-inr-5-billion-to-support-further-growth-2024-09-19"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-11-30T22:05:35Z"
  },
  {
   "id": "eqt-orikan",
@@ -1918,7 +2050,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2015-04",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -2088,7 +2220,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2020",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -2353,7 +2485,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2013-12",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -2455,7 +2587,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-01",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -2557,7 +2689,7 @@
    "Thailand"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2017-08",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -2839,7 +2971,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2017-03",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3043,7 +3175,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3247,7 +3379,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3569,7 +3701,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2019-10",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3603,7 +3735,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2015-12",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -5618,6 +5750,46 @@
    "status": "none"
   },
   "firstSeen": "2026-11-02T08:06:25Z"
+ },
+ {
+  "id": "kkr-ascend-asia",
+  "firm": "kkr",
+  "name": "Ascend Asia Financial Services Group",
+  "slug": "ascend-asia",
+  "industry": "fintech",
+  "industryLabel": "Financial-advisory distribution platform (finexis and other Singapore FA firms; wealth/asset management)",
+  "hq": "Singapore, Singapore",
+  "geos": [
+   "Singapore"
+  ],
+  "apac": true,
+  "heldSince": "2025-06",
+  "stake": "control (platform built by KKR Asian Fund IV)",
+  "valuation": {
+   "amount": null,
+   "basis": null,
+   "url": null
+  },
+  "summary": "KKR-built Singapore financial-advisory consolidation platform that acquired finexis in 2025 and three more FA firms in May 2026, giving it 2,000+ financial consultants.",
+  "signals": [
+   {
+    "date": "2026-05-07",
+    "publisher": "Caproasia",
+    "title": "KKR-backed Singapore Ascend Asia Financial Services Group acquires 3 Singapore financial advisory firms",
+    "url": "https://www.caproasia.com/2026/05/07/744-billion-private-equity-kkr-backed-singapore-ascend-asia-financial-services-group-acquires-3-singapore-financial-advisory-firms-infinity-financial-advisory-sg-alliance-promiseland-financial-ad/"
+   },
+   {
+    "date": "2025-06-30",
+    "publisher": "Business Wire",
+    "title": "KKR launches financial advisory platform Ascend Asia, acquires finexis",
+    "url": "https://www.businesswire.com/news/home/20250630866461/en"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-11-30T22:05:35Z"
  },
  {
   "id": "kkr-barracuda-networks",
@@ -7814,7 +7986,7 @@
    "Asia-Pacific"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2025-07",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -7877,7 +8049,7 @@
    "Australia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2022-05",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -7904,7 +8076,7 @@
    "Thailand"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -7972,7 +8144,7 @@
    "Malaysia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2025-05",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8057,8 +8229,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: TechCrunch, 23 Jul 2024: Grab acquired Chope (SG/ID/TH businesses; HK/China excluded)",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -8074,7 +8246,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2022-03",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8572,7 +8744,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2026-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8606,7 +8778,7 @@
    "Philippines"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2022-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8708,7 +8880,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8742,7 +8914,7 @@
    "Bangladesh"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2018-04",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8823,7 +8995,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2020-04",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8908,8 +9080,8 @@
    }
   ],
   "exit": {
-   "note": "Openspace Ventures portfolio page, 2026-11-05: shown as listed (ASX: WSP)",
-   "status": "listed"
+   "note": "SOLD: MarketScreener, 28 Feb 2024: Soprano Design completed acquisition of remaining 85% of Whispir (compulsory acquisition; ASX:WSP delisted) - roster 'listed' is stale",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -9056,6 +9228,46 @@
    "status": "none"
   },
   "firstSeen": "2026-11-05T00:46:13Z"
+ },
+ {
+  "id": "partners-group-infinity-fincorp",
+  "firm": "partners-group",
+  "name": "Infinity Fincorp Solutions",
+  "slug": "infinity-fincorp",
+  "industry": "fintech",
+  "industryLabel": "MSME-focused NBFC / small-business lender",
+  "hq": "India",
+  "geos": [
+   "India"
+  ],
+  "apac": true,
+  "heldSince": "2025-11",
+  "stake": "significant majority (direct)",
+  "valuation": {
+   "amount": "INR 19.5bn (~US$230m) investment",
+   "basis": "deal size for majority stake incl. ~US$70m primary; not an EV",
+   "url": "https://india.entrepreneur.com/news-and-trends/partners-group-acquires-majority-stake-in-infinity-fincorp/494443"
+  },
+  "summary": "Indian MSME-lending NBFC in which Partners Group acquired a significant majority stake via an INR 19.5bn primary+secondary deal (announced Jul 2025, completed Nov 2025), with Jungle Ventures remaining invested.",
+  "signals": [
+   {
+    "date": "2025-11-05",
+    "publisher": "Entrepreneur India",
+    "title": "Partners Group Acquires Majority Stake in Infinity Fincorp Solutions, Jungle Ventures Deepens Funding Commitment",
+    "url": "https://india.entrepreneur.com/news-and-trends/partners-group-acquires-majority-stake-in-infinity-fincorp/499205"
+   },
+   {
+    "date": "2025-07-10",
+    "publisher": "The Week (PTI)",
+    "title": "Partners Group to acquire majority stake in Infinity Fincorp for Rs 1,950 cr",
+    "url": "https://www.theweek.in/wire-updates/business/2025/07/10/dcm103-biz-partners-group-infinity.html"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-11-30T22:05:35Z"
  },
  {
   "id": "partners-group-neara",
@@ -12677,7 +12889,7 @@
    "India"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2026-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -14315,7 +14527,7 @@
    "India"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-07",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -14706,8 +14918,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: Inc42 (citing Mint), May 2025: Peak XV fully exited Porter via secondary in Series F, ~INR 1,200 cr payout",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -15692,8 +15904,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: HIT Consultant, 2 May 2018: EXL agreed to acquire SCIO Health Analytics for US$240m; closed 2 Jul 2018",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -16474,8 +16686,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "Inc42, Jun 2026: Peak XV sold ~43.6 lakh shares (~INR 66.2 cr) in Turtlemint IPO OFS; listed on NSE/BSE 29 Jun 2026; residual stake held",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -16542,8 +16754,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: TechCrunch, 1 Sep 2026: upGrad completed all-stock acquisition of Unacademy (~US$206m); Peak XV now holds upGrad paper, not Unacademy",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -17168,7 +17380,7 @@
    }
   ],
   "exit": {
-   "note": "Bloomberg-sourced report (Private Equity Wire, date not visible in results): TA working with an adviser on sale of its majority stake at ~US$1bn; may not result in a deal.",
+   "note": "Bloomberg, 2025-05-12: TA weighing sale of majority stake at ~US$1bn valuation; CB Insights-carried report, 2026-03-16: sale process on pause",
    "status": "rumoured"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
@@ -18106,7 +18318,7 @@
    "Australia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -19673,8 +19885,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "The Star, 16 Sep 2026: Grab signed definitive agreements to buy 60% of AIG's Atome Financial for US$1.49bn cash (incl. US$260m primary), with remaining 40% to be bought ~2 years after close at US$2bn-4.5bn valuation band; closing expected by Q3 2027.",
+   "status": "process"
   },
   "firstSeen": "2026-10-05T10:37:52Z"
  },
@@ -20390,6 +20602,54 @@
    "status": "none"
   },
   "firstSeen": "2026-10-26T11:44:27Z"
+ },
+ {
+  "id": "warburg-pincus-oona-insurance",
+  "firm": "warburg-pincus",
+  "name": "Oona Insurance",
+  "slug": "oona-insurance",
+  "industry": "fintech",
+  "industryLabel": "Digital-first general insurer (insurtech) across Southeast Asia",
+  "hq": "Indonesia and Philippines",
+  "geos": [
+   "Indonesia",
+   "Philippines",
+   "Southeast Asia"
+  ],
+  "apac": true,
+  "heldSince": "2022-10",
+  "stake": "Majority/controlling (Warburg-founded platform; US$350m equity commitment)",
+  "valuation": {
+   "amount": "several hundred million US dollars",
+   "basis": "Potential deal value cited in Bloomberg report on sale review, Mar 2026",
+   "url": "https://news.bloomberglaw.com/private-equity/warburg-pincus-is-said-to-explore-options-for-asian-insurer-oona"
+  },
+  "summary": "Warburg-founded digital general insurer (ABDA in Indonesia, OIIC in the Philippines) that Warburg has been reviewing for a possible sale with Citigroup since March 2026.",
+  "signals": [
+   {
+    "date": "2026-03-12",
+    "publisher": "Bloomberg",
+    "title": "Warburg Pincus Is Said to Explore Options for Asian Insurer Oona",
+    "url": "https://news.bloomberglaw.com/private-equity/warburg-pincus-is-said-to-explore-options-for-asian-insurer-oona"
+   },
+   {
+    "date": "2022-10-30",
+    "publisher": "Philstar",
+    "title": "Warburg Pincus sets up Oona Insurance for $350 million",
+    "url": "https://philstar.com/business/2022/10/30/2220185/warburg-pincus-sets-oona-insurance-350-million"
+   },
+   {
+    "date": "2022-10-25",
+    "publisher": "FinTech Global",
+    "title": "Warburg Pincus invests $350m to launch InsurTech Oona",
+    "url": "https://fintech.global/2022/10/25/warburg-pincus-invests-350m-to-launch-insurtech-oona/"
+   }
+  ],
+  "exit": {
+   "note": "Bloomberg, 12 Mar 2026: Warburg working with Citigroup on options incl. sale or strategic partnership after inbound interest; Aug 2026 Oona said it is pursuing SEA acquisitions after strong H1 (Insurance Business Asia) — no deal reported.",
+   "status": "rumoured"
+  },
+  "firstSeen": "2026-11-30T22:05:35Z"
  },
  {
   "id": "warburg-pincus-oxylabs",
@@ -21361,7 +21621,7 @@
    "New Zealand"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2024-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -21565,7 +21825,7 @@
    "New Zealand"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2026-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -22993,7 +23253,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2024-01",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -23163,7 +23423,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2018-12",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -23401,7 +23661,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2018-01",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -23537,7 +23797,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -24047,7 +24307,7 @@
    "Philippines"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2018-04",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -24455,7 +24715,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-11",
   "stake": "unknown",
   "valuation": {
    "amount": null,
