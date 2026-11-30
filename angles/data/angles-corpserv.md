@@ -1,5 +1,5 @@
-# SSG Angles · Corporate services · week of 23 November 2026
-_Published Wed 25 Nov 2026 · ten angles in company secretarial, fund administration, trustee and payroll services · from the roster, the targets and the week's stories_
+# SSG Angles · Corporate services · week of 30 November 2026
+_Published Mon 30 Nov 2026 · ten angles in company secretarial, fund administration, trustee and payroll services · from the roster, the targets and the week's stories_
 
 ## 1. Equity Trustees: confirmatory tech DD and a day-one plan while TPG bids against BGH
 Transform · TPG · Equity Trustees · Melbourne, Australia
@@ -8,13 +8,12 @@ Transform · TPG · Equity Trustees · Melbourne, Australia
 - **The pitch to TPG:** IT and cyber DD on the trustee and superannuation platforms now, turned into a first-year plan for registry, fund administration and client-reporting systems.
 - **Why SSG:** IT and Cyber DD for a regulated trustee, carried straight into post-deal transformation if the bid lands.
 
-## 2. BoardRoom: a Singapore corporate-services group in a live sale, for Vistra to bid on
-Buy-side · EQT (via Vistra) · BoardRoom · Singapore
-Industry: IT Services & Outsourcing
-- **The target:** BoardRoom provides corporate secretarial, share registry, accounting, tax and payroll services; 65 Equity Partners and Tower Capital Asia have owned it since a 2021 offer and are reported weighing a sale with Goldman Sachs at about US$1bn. [Bloomberg Tax, 5 Aug](https://news.bloombergtax.com/daily-tax-report-international/boardrooms-buyout-owners-said-to-tap-goldman-for-business-sale) [AVCJ, Aug 21](https://www.avcj.com/avcj/news/3024710/tower-capital-backs-usd230m-singapore-business-services-carve-out)
-- **Why it fits Vistra:** EQT is among the sponsors reported with preliminary interest, alongside Advent, CVC and TPG, and its Vistra is the natural home for a Singapore registry and secretarial book. [Private Equity Wire, Aug](https://www.privateequitywire.co.uk/?p=158892)
-- **The pitch to EQT:** buy-side tech DD on BoardRoom's registry and payroll platforms, and a synergy case for running them on Vistra's stack.
-- **Why SSG:** Product and Tech DD with a Carve-out and Integration view, in a process where a rival sponsor will bid without a platform to combine.
+## 2. Employment Hero: a platform integration plan for KKR while SEEK sells the rest of its stake
+Transform · KKR · Employment Hero · Sydney, Australia
+- **Why now:** SEEK Growth Fund launched a sale of its remaining stake in February, with the company citing A$300m of annual recurring revenue; no buyer has been named. [Employment Hero, Feb](https://employmenthero.com/blog/at-a300m-arr-ai-powered-employment-hero-enters-next-phase-as-seek-growth-fund-launches-stake-sale)
+- **The owner's position:** KKR bought a minority stake from SEEK in February 2025, and the company bought Canada's Humi a month earlier; a new shareholder will test how far the acquired payroll products are one platform. [Business Wire, 17 Feb 25](https://www.businesswire.com/news/home/20250217503570/en) [UNLEASH, 9 Jan 25](https://unleash.ai/emerging-tech/news/humi-to-be-acquired-by-employment-hero-in-69-5-million-deal)
+- **The pitch to KKR:** a product and architecture review of the HR and payroll platform across Australia, the UK, Canada and Southeast Asia, with a plan for the next market's payroll engine.
+- **Why SSG:** Product and Tech DD that doubles as the vendor fact base if KKR's own stake comes to market.
 
 ## 3. Acclime: one platform across fifty acquisitions for Warburg Pincus
 Transform · Warburg Pincus · Acclime · Hong Kong
@@ -34,7 +33,7 @@ Buy-side · Warburg Pincus (via Acclime) · Sleek · Singapore
 Buy-side · Warburg Pincus (via Acclime) · Linnovate · Singapore
 Industry: Fintech
 - **The target:** Linnovate administers private-markets funds on its own RAISE platform and reports more than US$140bn of assets; it is founder-led, with a US$40m commitment from SeaTown in 2024. No sale process is reported, so this is an approach, not an auction. [TechNode Global, 10 May 24](https://technode.global/2024/05/10/linnovate-partners-raises-40m-in-funding-led-by-seatown/) [Asset Servicing Times, Nov 25](https://assetservicingtimes.com/assetservicesnews/industryarticle.php?article_id=17396)
-- **Why it fits Acclime:** Acclime moved into fund administration with the trustee and fund-admin business Polar 993 in August; Linnovate brings scale and software in the same line. [Dentons, 5 Aug](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1c1QUxKakZ4ZDlhVnN0MHpyaHlBWFFmTTA5bDJ2cVhlYVRGYUMySkZoXzhRNzVFR2ZqZFkzckpKRmxxRW5DZ0RWUHJHWk5QLUNFNUIzdGh5WUFzMkpLOEswM2I1d1V6dzZIeUZueHRQRzhYYnY4dmt1WGg5eThmbGZQMV9tME02eC1aTWZPUW1OWGtxSTQ0RVFOYTZRcDJUYUhjXzg5ZDgzYldpbmZXWklfbGt3YUlFOFBOM2w2OW12a1NKVkI4OU1ibWYxb0d2RkxlcHFfNFpLa3V5?oc=5)
+- **Why it fits Acclime:** Acclime moved into fund administration with the trustee and fund-admin business Polar 993 in August; Linnovate brings scale and software in the same line. [Arnold Bloch Leibler, 3 Aug](https://news.google.com/rss/articles/CBMimwFBVV95cUxNUTdndkUzbUVYYzJ2aGJaT2oxb0xsTTZWNnJNV00yTjlKeXVSaW1ISGxNUm9FbnZJYlplemxiay1WZW1nTlprd3AweWlKcWJ3OHkyR3ZFOE1RaW9tQVRXbl8tcnl0eUpFSHZ5UmZLMDdCZmdUeXpVcW84OVJBc2ZGSTJhQWpNcVh3eTVhMERvZWxWU0RpVFZwUUhEYw?oc=5)
 - **The pitch to Warburg:** buy-side tech DD on RAISE: what is proprietary, how it scales, and whether it becomes Acclime's fund-services core.
 - **Why SSG:** Product and Tech DD on a platform-led services business.
 

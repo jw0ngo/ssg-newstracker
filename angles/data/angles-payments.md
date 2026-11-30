@@ -1,5 +1,5 @@
-# SSG Angles · Fintech, remittance & stablecoin · week of 23 November 2026
-_Published Wed 25 Nov 2026 · ten angles in cross-border payments, remittance and stablecoin rails · from the roster, the targets and the week's stories_
+# SSG Angles · Fintech, remittance & stablecoin · week of 30 November 2026
+_Published Mon 30 Nov 2026 · ten angles in cross-border payments, remittance and stablecoin rails · from the roster, the targets and the week's stories_
 
 ## 1. MoMo: vendor tech DD as Warburg Pincus sells into a contested stake sale
 Sell-side · Warburg Pincus · MoMo · Ho Chi Minh City, Vietnam
@@ -11,7 +11,7 @@ Sell-side · Warburg Pincus · MoMo · Ho Chi Minh City, Vietnam
 ## 2. Maya: exit-readiness for KKR as the IPO slips to 2027
 Sell-side · KKR · Maya · Manila, Philippines
 - **Why now:** Maya's listing is now seen as a 2027 event, in the Philippines and possibly the US, after PLDT and KKR spent this year negotiating the IPO terms. [Philstar, 29 Oct](https://www.philstar.com/business/2026/10/29/2566524/mayas-potential-listing-2027) [BusinessMirror, 10 Jun](https://businessmirror.com.ph/2026/06/10/pldt-in-talks-with-kkr-to-resolve-maya-ipo-issues/)
-- **The owner's position:** KKR has held since 2018 and hired Goldman in January 2025 to sell its stake; a trade sale is the alternative if the listing slips again. [Reuters via Interaksyon, 17 Jan 25](https://interaksyon.philstar.com/business/2025/01/17/290457/kkr-hires-goldman-for-selling-stake-in-philippine-fintech-maya-sources-say/)
+- **The owner's position:** KKR has held since 2018 and hired Goldman in January 2025 to sell its stake; a trade sale is the alternative if the listing slips again. Maya's deposits rose 68% to P95bn at end-September, per PLDT's nine-month report. [Bilyonaryo, 12 Nov](https://bilyonaryo.com/pldt-backed-maya-nears-p100b-in-deposits-loans-jump-58/) [Reuters via Interaksyon, 17 Jan 25](https://interaksyon.philstar.com/business/2025/01/17/290457/kkr-hires-goldman-for-selling-stake-in-philippine-fintech-maya-sources-say/)
 - **The pitch to KKR:** a vendor technology report on the wallet, the digital bank core and the credit models, written once for a prospectus and for a trade buyer.
 - **Why SSG:** Product and Tech DD on a wallet-plus-bank stack, which is what both an IPO investor and a strategic buyer test first.
 
@@ -70,7 +70,7 @@ Buy-side · Affinity Equity Partners (via M-DAQ Global) · Xweave · Singapore
 
 ## 10. iPiD: account validation for Banking Circle's APAC push
 Buy-side · EQT (via Banking Circle) · iPiD · Singapore
-- **The target:** iPiD runs a global bank-account validation and proxy-addressing service that cuts failed cross-border payments and fraud; Jungle Ventures has backed it since 2022. No sale process is reported, so this is an approach, not an auction. [Jungle Ventures portfolio, 5 Nov](https://www.jungle.vc/portfolio)
+- **The target:** iPiD validates bank accounts and proxy addresses to cut failed cross-border payments and fraud; Jungle Ventures has backed it since 2022, and it raised a US$16m Series A in September. No sale process is reported, so this is an approach, not an auction. [TNGlobal, 25 Sept](https://technode.global/2026/09/25/singapore-ipid-16m-series-a-foundation-capital/) [Jungle Ventures portfolio, 5 Nov](https://www.jungle.vc/portfolio)
 - **Why it fits Banking Circle:** its newest APAC product is a PayID feature for Australian payment providers, and payee validation across more schemes is the next step of the same service. [SMBtech, 11 Nov](https://news.google.com/rss/articles/CBMipwFBVV95cUxQcTE5ZGhROXhQZE0zQXJ6TWRHVlFPS0tzRVU5RTl2VmNXSVg1NzctV1V4T3VKc29TQnlvSWswclllZHNPZ21UQVdIZjllUGhlaFdJTmNxclhldW9Eck1uZDNPNDhzbVgwZWtXVTk1UFVocE9vbnZheVlkeWp1SFo2dkZVNmVLcEhBMjdNSy0xbzBnQ1VaZDBwTWU1NDFieW44UVpyVXozQQ?oc=5)
 - **The pitch to EQT:** a short tech DD on iPiD's scheme connections, data sources and resilience, and what it adds to Banking Circle's sale story.
 - **Why SSG:** Product and Tech DD in Singapore, where the target and its bank partners sit.
