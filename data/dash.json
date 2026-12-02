@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T23:36:36Z",
+ "at": "2026-12-02T23:37:02Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 16161,
- "candidates": 315,
+ "archived": 16265,
+ "candidates": 317,
  "fromSignals": 33,
  "boltons": [
   {
@@ -112,7 +112,7 @@
    "stage": "signed"
   },
   {
-   "n": 1,
+   "n": 2,
    "date": "2026-11-25",
    "month": "2026-11",
    "firm": "eqt",
@@ -385,6 +385,18 @@
    "title": "Veeam acquisition of N2WS enhances cloud protection",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUd4ZG9aNzhXcUJKaF80S3N6RVpoSElDV00zNEc0NWZkQzBNMm1TeXpxemVhblpUVGVoeTRPc3U2RDdld1cyWmtncUNYWGhNbHdXTGlRVmxub3lRbEtVNFlUUDdkVzY0RkFMV2VUWmRQSmlpajJyZ0FhY1V1X0czT3BKVzZCOWFDZHFBLW40RGJCWGRVRnc?oc=5",
    "publisher": "TechTarget",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-10-22",
+   "month": "2026-10",
+   "firm": "ta-associates",
+   "portco": "fisher-funds",
+   "buyer": "Fisher Funds",
+   "title": "Fisher Funds gets OIO approval to buy Kiwi Wealth",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWkJjcGhsa0FpNzBMMWdCbUdNYmlxSVRZTHlXVThfU1hISVR1NDBDOTllbnI0a0ZEczhQN1NWdmVSODdTbGZ5Y25FeEYwVG1tYWp5NTdXWEZpbk5xV2RIRVE2VHoxOWVaY3ZYYnZTb0puZ2gyeHJrU2dPUWV0d01reU5LaURydlVXTnItV2pHMWVQWkhiMkdpUUIwRWxVSWgwVldrSnBxSnRqMWo4alJTNTVRRGJhRkl1dk9Neg?oc=5",
+   "publisher": "BusinessDesk",
    "stage": "signed"
   },
   {
