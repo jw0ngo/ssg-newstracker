@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T23:37:02Z",
+ "at": "2026-12-03T23:36:37Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,10 +83,22 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 16265,
- "candidates": 317,
+ "archived": 16405,
+ "candidates": 320,
  "fromSignals": 33,
  "boltons": [
+  {
+   "n": 1,
+   "date": "2026-12-02",
+   "month": "2026-12",
+   "firm": "macquarie-capital",
+   "portco": "brennan",
+   "buyer": "Brennan",
+   "title": "Ballard Mining Director Paul Brennan Acquires 749,790 Performance Rights on 1 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc0ZMaHpLX1RtV0NzOFJEMGVBbi1tczl1OTN0ME5aSmdqdUNXVi14bjFuZW5iVEwwQS1VUzBnWlItYlVCX3o5c3FhR1dSZ2hhamZ1dGNxdkxhd21XUjF2c1U3cFBsa2M1c1E0WC11RnhJOVM4TFF3YkRwZ1o1QldER1laaXlINnFwVFFva0gtV3dJSGtQQThlZDlaVEhlUXg2d195eXhiOEQtWlAxWkNZSjhHNTJpbnBrLVhYdjJjejY3cFlzeWttb0xWa1M?oc=5",
+   "publisher": "Kalkine",
+   "stage": "signed"
+  },
   {
    "n": 1,
    "date": "2026-11-27",
@@ -109,6 +121,18 @@
    "title": "Vistra buys Cogentrix from Quantum in $4.7B gas-fleet deal",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdExJenhfSTZ5M0NsU3FNQjF1QjlUa3d2MldGQ3FQUkFrMFlQRHBvZXd1MXFNVGtNdzJ1ZEJLTVpCa3VUcGhMMnFsZkZzdGltdkMxRnZzRDVSek0wTl9jbGlhOVhEZjh4UmRDU2syWmxEUlNkRkotMkpZX3NwNkdEd3JpVnB1Z3k0UjVVbFJBQnVpQVBrMHc?oc=5",
    "publisher": "Dealroom",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "firm": "kkr",
+   "portco": "cotiviti",
+   "buyer": "Cotiviti",
+   "title": "PE-backed Cotiviti to acquire health tech firm Edifecs",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOblZybUN2b3NxYnpvZE1mRE4xUWZ6RGNHcjA5cDIxMXFvUFY4YW1FbWJtTFNUOVR6eV82Ri1IcndiVGIxY2ZtYk1fUHc3bVN6czZCRllSZW9DOVdpUERDbUUzTHMwUl84WmR1Rk04aFRNcVViMk5jNV9YTmx4VTBqQld4bUFtaFdGOTM3d2FHNFpWQnVQczhfUUl2eWVsT1U?oc=5",
+   "publisher": "PEI Private Equity",
    "stage": "signed"
   },
   {
@@ -396,6 +420,18 @@
    "buyer": "Fisher Funds",
    "title": "Fisher Funds gets OIO approval to buy Kiwi Wealth",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWkJjcGhsa0FpNzBMMWdCbUdNYmlxSVRZTHlXVThfU1hISVR1NDBDOTllbnI0a0ZEczhQN1NWdmVSODdTbGZ5Y25FeEYwVG1tYWp5NTdXWEZpbk5xV2RIRVE2VHoxOWVaY3ZYYnZTb0puZ2gyeHJrU2dPUWV0d01reU5LaURydlVXTnItV2pHMWVQWkhiMkdpUUIwRWxVSWgwVldrSnBxSnRqMWo4alJTNTVRRGJhRkl1dk9Neg?oc=5",
+   "publisher": "BusinessDesk",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-10-21",
+   "month": "2026-10",
+   "firm": "ta-associates",
+   "portco": "craigs-investment-partners",
+   "buyer": "Craigs Investment Partners",
+   "title": "Craigs acquires Polson Higgs Wealth Management",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeThySno4M1gwSGs1UUkyYVdaS3FaU3hmWmxZUXUxSWg3RjJaZE0tbWw3Vmlwd3ZZY2pFNUY3eHFXVGhfci1EcURBbEp6cHN3ZXNxUUt1OHNQZTVKaXFKLWlXeEVzb3RFWEdaMjJBNEZTcFRyQi1GMWV0aXh3ZndnQ09JcnpGVmE1a2N4eUIxTWRUZmpkSXkxWm83QVNKLWcyNjFGcDF4WnpXaW9EQUhn?oc=5",
    "publisher": "BusinessDesk",
    "stage": "signed"
   },
