@@ -1706,6 +1706,12 @@
   "summary": "Vilnius-based peer-to-peer marketplace for second-hand fashion and goods (2025 GMV EUR 10.8bn, revenue EUR 1.1bn). EQT Growth led the EUR 250m Series F in May 2021 at a EUR 3.5bn pre-money valuation and in April 2026 led an EUR 880m secondary at EUR 8bn, increasing its stake alongside new investors Teachers' Venture Growth, Schroders Capital and BlackRock funds.",
   "signals": [
    {
+    "date": "2026-12-04",
+    "publisher": "PE Insights",
+    "title": "EQT-backed Vinted eyes $17.3bn valuation in new funding talks",
+    "url": "https://peinsights.substack.com/p/eqt-backed-vinted-eyes-173bn-valuation"
+   },
+   {
     "date": "2026-04-27",
     "publisher": "Tech.eu",
     "title": "Vinted hits EUR 8B valuation as EQT leads EUR 880M secondary share sale",
@@ -6340,6 +6346,12 @@
   "summary": "Mumbai-based tech-led NBFC (InCred Financial Services) lending to consumers, students and SMEs; KKR became a major shareholder in 2022 when KKR India Financial Services merged into InCred. InCred Holdings filed its updated DRHP with SEBI on 6 May 2026 for a Rs 1,250 cr fresh issue plus an offer for sale in which KKR India Financial Investments is the largest seller (up to 4 crore shares).",
   "signals": [
    {
+    "date": "2026-12-03",
+    "publisher": "Business Standard",
+    "title": "KKR-backed InCred Holdings IPO to open on Dec 9; fresh issue cut to ₹750 cr",
+    "url": "https://business-standard.com/markets/ipo/kkr-backed-incred-holdings-ipo-to-open-on-dec-9-fresh-issue-cut-to-750-cr-126120300365_1.html"
+   },
+   {
     "date": "2026-05-08",
     "publisher": "Entrepreneur India",
     "title": "InCred Holdings Files UDRHP with SEBI for INR 1,250 Cr IPO",
@@ -6353,7 +6365,7 @@
    }
   ],
   "exit": {
-   "note": "IPO: SEBI approval Feb 2026, UDRHP filed 6 May 2026 with KKR selling up to 4 crore shares in the OFS; launch timing open (Outlook Business)",
+   "note": "Business Standard, 3 Dec 2026: IPO opens 9 Dec, fresh issue cut to Rs750 cr; KKR India trimming in OFS",
    "status": "process"
   },
   "firstSeen": "2026-10-26T11:44:27Z"

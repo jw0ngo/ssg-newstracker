@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T23:36:37Z",
+ "at": "2026-12-04T23:36:44Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 16405,
- "candidates": 320,
+ "archived": 16548,
+ "candidates": 324,
  "fromSignals": 33,
  "boltons": [
   {
@@ -265,6 +265,18 @@
    "title": "InCred Capital acquires Quintessentially India for uninclosed amount",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUxkVVBJSUFyWGZQUU9yWDczdVV5dURLMmtQRkhmWVVjOEdLTkthXzVPVmZURmZoNkxheDZQTDFEa3VtZzlFZmFBc1hUQllxdzhBRk15RENnSm1RT2JfTFVBTWdQOGpwWTh6b0FBTkhhUklEekVEb0hsQjRmR1ppMUdXcmFNRHk0Z1NRVlZVaXpEWUpIN2ZyNko5a2ZDVHVyX2FKekkyZDAwUjZzb3B4YUtRVdIBuAFBVV95cUxPVXdINlIza3pMdTlSQ25ZWDRkOGlnVWhYdDl3OEF0TXNJTlF5azY4RjZmUHFMdEwyUGRiRmtnaWxxRGI4TjRLX2hlY09DREQ2dmpFa3Z2VHFibU1GTVQtM0pXU2R6VTE1RjdqTDk0U2F6NWFXd1dpNWtpYms1cENhdkJpd28xTFhLdG5sSTc1RmZ3RjF6R3ZGbjJady10UEdRX2hJamZPclFiVnkxd085RUJuM1NmNUxw?oc=5",
    "publisher": "CNBC TV18",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-11-12",
+   "month": "2026-11",
+   "firm": "kkr",
+   "portco": "bytedance",
+   "buyer": "ByteDance",
+   "title": "ByteDance to Buy Back Shares at $400 Billion Valuation",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQkFZQV9HSXRYX1ZTZlAtRTh2X2pvTlBySEk0THVsbldEVTJSZkVNQml2amlHY1p3aW9RQTF5ZkFDSmc4c1o1V1VzNlM0eHg4MmdybUg2NHBhNE94YjVkUGtpOEtKUUJfa3J2cG1ZSG1iRFRyb1k3b29WanhUdXR6NFlGdWRHSUdMUEgtY1pjb3g?oc=5",
+   "publisher": "The Information",
    "stage": "signed"
   },
   {
@@ -1629,7 +1641,7 @@
    "stage": "signed"
   },
   {
-   "n": 3,
+   "n": 4,
    "date": "2025-02-10",
    "month": "2025-02",
    "firm": "kkr",
@@ -1681,7 +1693,7 @@
    "fromSignal": true
   },
   {
-   "n": 3,
+   "n": 4,
    "date": "2025-01-06",
    "month": "2025-01",
    "firm": "ta-associates",
@@ -1987,7 +1999,7 @@
    "fromSignal": true
   },
   {
-   "n": 1,
+   "n": 2,
    "date": "2023-12-12",
    "month": "2023-12",
    "firm": "tpg",
