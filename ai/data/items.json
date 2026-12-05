@@ -372,6 +372,18 @@
   "firstSeen": "2026-10-27T23:51:51.619Z"
  },
  {
+  "id": "01fb23e27dad",
+  "theme": "listings",
+  "title": "DocuSign Raises FY27 Guidance After Q3 Revenue Rises 9.6% to $897 Million",
+  "url": "https://www.panabee.com/news/docusign-earnings-q3-2027",
+  "date": "2026-12-03T00:00:00.000Z",
+  "summary": "E-signature and agreement-management software maker DocuSign beat Q3 FY27 estimates with $896.9m revenue (+9.6%) and $1.25 adj. EPS, raised FY revenue guidance to $3.513-3.515bn and ARR growth to 9-9.25%; IAM reached 17.4% of ARR.",
+  "publisher": "Panabee",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T22:51:33Z"
+ },
+ {
   "id": "021316fb57bc",
   "theme": "platforms",
   "title": "Microsoft Agent Framework Releases Poisoned With Credential Stealer",
@@ -1822,6 +1834,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-05T07:46:33.871Z"
+ },
+ {
+  "id": "09a295f0033d",
+  "theme": "targets",
+  "title": "Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzRXSEZPdVNCQ3pSZFZlQ1ZFRy15Znh0eEg2ZWllLUU4Um5CRFJhY2k4OF9tR3FwcGszUVBWclU1NmJmdWhPellrUDU1OVdmZl9SMnU1NzB6OUZoaWlVLTFERDBrZXNrWWVDTkMyd2RBaWVyUHhvZjFJZE5fV1FwNjhOdWNqUFpOTGQwX1VDVURMMzVfX2RDRGFwUzZNTGtQb3ktZVN0SVZZS0hx?oc=5",
+  "date": "2026-12-04T22:26:00.000Z",
+  "summary": "",
+  "publisher": "The Business Journals",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "09b8539a89c5",
@@ -9396,6 +9420,18 @@
   "firstSeen": "2026-10-12T23:47:35.683Z"
  },
  {
+  "id": "37c5d5f29f4b",
+  "theme": "platforms",
+  "title": "Salesforce Lifts Guidance, Logs Higher 3Q Revenue as AI Product Adoption Accelerates — Update",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlQ3aXk4ZTQ5RUtfaVR5WmNkLTNSWnZHaHVyU3FWeG5tcG0zendWQmZwTkdlZ0FaMlZBbVlsTzhzRXNnWVFSNzA1QWhwc1ZDd1NJN0tEM1V4N2RVcERpUXVtcmV5azEzRkV6WWdaYjV3cFRtdDhhT19sYTNvbjgxS1RvRDVQVHROS1BkUUU3OWhpWi16NTdUOThsdGREZDFQNTY1YkE5ZXFQbFpndzBSNDIzQUcya3RGc0F6M0YzUFQ5dklaeW1NS0szYmpVZ293TnRyVHA5YjhwQVdpVHRz?oc=5",
+  "date": "2026-12-02T21:32:00.000Z",
+  "summary": "",
+  "publisher": "Morningstar",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
+ },
+ {
   "id": "37d0d9e3e719",
   "theme": "capital",
   "title": "SiMa.AI Raises $150 Mn To Scale Physical AI Platform",
@@ -10486,6 +10522,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-09T00:18:26.262Z"
+ },
+ {
+  "id": "3ed44a551d5e",
+  "theme": "platforms",
+  "title": "Coforge launches platform to move AI agents into production",
+  "url": "https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production",
+  "date": "2026-12-02T00:00:00.000Z",
+  "summary": "Indian IT services firm Coforge launched a Nuuron-powered Agent Development Lifecycle platform with seven governance-gated stages to take enterprise AI agents from pilot to production; it disclosed no customers or commercial terms.",
+  "publisher": "Analytics India Magazine",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T22:51:33Z"
  },
  {
   "id": "3ee0ac4c8770",
@@ -16464,6 +16512,18 @@
   "firstSeen": "2026-10-05T07:46:33.871Z"
  },
  {
+  "id": "64ae69d4983c",
+  "theme": "targets",
+  "title": "F5 agrees to buy AI agent security firm Zenity for about $700 million and raises its FY2027 revenue growth guidance to 9%-10%",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSk00Wm5FcHJZek02c3R6Z05kU3VidjBweHYydWIzenVCRGcyZW9RZVN5Y2RrQXpZZ0hpV1VMWDJYZVVjb21hOVdEbFJPbkpLZFNfYWlvZ1I2c1k4WmM5MlJ1QjBKdm9iLUVFcmh5a3I3VXR1RFZ3NnVnVG0wb2FzaXNDUmZIZmthbDVQZGRSWi04VTZGYk51eUMxNk5DNzNqUWJhd2t6X3Aya2lYMDRGTTRiZXVZQmRXeGRzNkxtZ0ZUcXhmTjJad0FtWUdmcG5BM3hxcUx4VEtacXhkdUxhVG0xMnFuQQ?oc=5",
+  "date": "2026-12-03T23:05:05.000Z",
+  "summary": "",
+  "publisher": "marketscreener.com",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
+ },
+ {
   "id": "64c13b3138a5",
   "theme": "platforms",
   "title": "Noma Expands Cloud Hosting to Australia and Singapore for Asia-Pacific Enterprises",
@@ -16510,6 +16570,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-09T23:48:08.047Z"
+ },
+ {
+  "id": "6525e0630b95",
+  "theme": "ma",
+  "title": "F5 to Acquire AI Agent Security Leader Zenity",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmV0Y2RBVHdkWjNOcXlVTmloYW12NVF5aXhjcTZaa3M5SDdLMVlULXdmTkhORzVCd3BIZ3hpN0w0a1VXLWJTWV9YXzA0MzNwaUFGOVFYYUpkT3pyY3BUamVOaVFJRUhZM0V5SC12SC03ejgzSEhOcVdmdXRoZnNud1RleFpCSTM1NnE5eDBxa1RWN19JU3RLRzdqOHJPcHZaaFFOcw?oc=5",
+  "date": "2026-12-03T23:00:00.000Z",
+  "summary": "",
+  "publisher": "Business Wire",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "65327ffed623",
@@ -17146,6 +17218,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-11-27T23:46:58Z"
+ },
+ {
+  "id": "69325b2086e3",
+  "theme": "sponsors",
+  "title": "Blackstone and Vista Equity Partners complete $8.4bn take-private buyout of work management platform Smartsheet",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV3VBUnQ1OWpyeXNUMnNoa2VaS0pkZlY3czIyajdjOFRUMHJWbDB0ck5qNnJUUFNuZ2I5WGpzaVZpRy12Tm1hSk8taEdMWUpFZjEtRjZRd3dXQ19ucDJGSlEzN0VObTFLVFI0dFlnQVc3bDY1ZEVTckd4b0Q4UFdXdW9HelFEc2hJUEo5cEpYUnBzcHJzSEw3RTBSb2lKcWluQXFINF9nWXA2MERXaHVkUEpMX25CUXRlTVJlcDFPNmcxTHA1cXROWnRZa29GYTJYQWRJMi1UaUQ2UDU3VEVhUTU1dTFDU3hiS3c?oc=5",
+  "date": "2026-11-06T15:42:36.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "pe",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "69356cdb13f3",
@@ -18864,6 +18948,18 @@
   "firstSeen": "2026-11-02T23:51:32Z"
  },
  {
+  "id": "7326d48c1474",
+  "theme": "ma",
+  "title": "F5 to acquire AI agent security specialist Zenity for $700M",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5",
+  "date": "2026-12-04T23:46:00.000Z",
+  "summary": "",
+  "publisher": "SiliconANGLE",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
+ },
+ {
   "id": "732bb46da68d",
   "theme": "listings",
   "title": "Ambani's Reliance Jio: businesses and investors of the IPO-bound firm",
@@ -19426,6 +19522,18 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-11-17T23:46:54Z"
+ },
+ {
+  "id": "767dd7467779",
+  "theme": "ma",
+  "title": "Access Group acquires fulfilment software business Despatch Company",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLV9aWnJzTTktWUwyOFFmSjBkUHJxQ3pmTTZsTVZDaFhUNVdDdDZPakpsdXlFbG5IaGNiRTMtekFZbmtsb3BLRHNNOUdnV1FUNTByX0ZkUDlOODNJTXBVZmhKWkJKaXVCQzV3LXgtNFhLMzA0UV9MVUZDM2plVEhqWm82alhMOU80d21GY1RXVE1GR050Nmo0VXJqa2F6WjFZZEllcmRVbzAxcEVzb3ppV3BMbFAyN0lSQ0NQdFZxUjfSAcABQVVfeXFMUFhyZkJ3LWdwaXJOYzFoeENaVUJ1VVlocTRIYWtVallxLWQ4Q2FhQWh4N2R6YkNKaTc1RkZxVHR2NnBNMjJ2RHptOFlMUW9yNHUxc1JZTUhwdXFoS29UbVdTakZOaExmU0RDa2F4aFotR01HWXl4T1hHVEpYaXR6OGNLakpIdnRrNHg4NWdRaGhpd19pREhoODdCMFVPbkl5Um5DVlZCYTVMLVdtZUpVdmF2SThUVjRnbG9FRjMwa01W?oc=5",
+  "date": "2026-12-03T17:24:04.000Z",
+  "summary": "",
+  "publisher": "Business Sale Report",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "769cc1495816",
@@ -22306,6 +22414,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-26T23:51:11.810Z"
+ },
+ {
+  "id": "87dd6997369d",
+  "theme": "targets",
+  "title": "Shinsegae Invests in Bezos-Backed Physical AI Startup Prometheus",
+  "url": "https://en.sedaily.com/business/2026/12/04/shinsegae-invests-in-bezos-backed-physical-ai-startup",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Korea's Shinsegae Group took an undisclosed stake in Jeff Bezos's physical-AI startup Project Prometheus via its US venture arm Pacific Alliance Ventures, adding to AI bets including Reflection AI and Thinking Machines Lab.",
+  "publisher": "Seoul Economic Daily",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T22:51:33Z"
  },
  {
   "id": "880aac5c675a",
@@ -27754,6 +27874,18 @@
   "source": "rounds",
   "official": false,
   "firstSeen": "2026-11-18T23:46:43Z"
+ },
+ {
+  "id": "ad2f773417fb",
+  "theme": "sponsors",
+  "title": "Vista to acquire software firm Model N in $1.25bn take-private deal",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlNkR1FtUktyb1FwUEtSZUVHM2o2dTdZSHFnUjRKYVBxMl9rRzZZTlJpTFllal9MTUFlSG52OG5zZll5el9pWXlMU0dpckllWUVJMU94aGNTWjJxY2RXcmQwblktX2ZKbzRtSi12bkhzc1lYUDZQTHdTbDhXTDVqMTlJRFluWFFtQ0E1MVBJMDF3c001Y3V4b0Y0MmNHMDhOVUxyNFo1LTRyb2FyREJZ?oc=5",
+  "date": "2026-10-28T15:10:36.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "pe",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "ad3947170b5a",
@@ -36996,6 +37128,18 @@
   "firstSeen": "2026-11-18T23:46:43Z"
  },
  {
+  "id": "e99f3f300a4f",
+  "theme": "targets",
+  "title": "Korean physical AI startup xup raises $1.22 million pre-Series A for facility maintenance robots",
+  "url": "https://dailyaibrief.com/news/xup-pre-series-a-facility-maintenance-robots-8d2KKzKO",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "South Korean physical-AI startup xup raised about 1.6bn won ($1.22m) in a pre-Series A round to develop facility-maintenance robots.",
+  "publisher": "AI Brief",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T22:51:33Z"
+ },
+ {
   "id": "e9be54f2d835",
   "theme": "capital",
   "title": "Moonshot AI Completes Pre-IPO Funding at $50 Billion Valuation, Reportedly Eyeing Hong Kong Listing in Q1 Next Year",
@@ -37546,6 +37690,18 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-11-17T23:46:54Z"
+ },
+ {
+  "id": "ed2b70ccf47b",
+  "theme": "platforms",
+  "title": "OpenAI Releases GitHub Repository for MCP Files",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjQ2VFRDWXpCXzZzWHpPQi1XdjdDQnJCWnJRQ0dIOGhSb0oxbXNSRGhvcW05NFJlbUtEX1cyYlhiZDIyajlhMS1WWlR3VkpfcnZXYl9Pb3dnVGJfRXpXbXRMYmx6SFJxdFYyOE5ROFhnZG40bkVwd3lGSmtRNzNPY1BSQ2hVTnVI?oc=5",
+  "date": "2026-12-04T19:04:55.000Z",
+  "summary": "",
+  "publisher": "Brief IA",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "ed2bd071876b",
@@ -38218,6 +38374,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-13T23:47:46.538Z"
+ },
+ {
+  "id": "f17ebc0cfc8e",
+  "theme": "listings",
+  "title": "Anthropic IPO: four ways the AI giant wants to disrupt science",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VeDg3X1V4RFBsRnplS2dHaUFlNzNpWFlZTWs1UE01d2U3Nl9XdF9uaEZrUk05X2tJVzJYV3dETlgxUS14a3UxdG1wVVdESGdzd3ZyUlhTS0U4TVV3X01z?oc=5",
+  "date": "2026-11-19T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Nature",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-05T23:46:31Z"
  },
  {
   "id": "f183df44f9f2",
@@ -40390,6 +40558,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "ff4fc6f2ff38",
+  "theme": "ma",
+  "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Samsung Electronics is in advanced talks to buy US data-centre cooling maker Modexus Solutions (formerly Modine) for about $15bn in cash, which would be the biggest overseas takeover by a South Korean company; an announcement could come as soon as next week.",
+  "publisher": "Bloomberg",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T22:51:33Z"
  },
  {
   "id": "ff588e5eef44",

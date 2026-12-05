@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Sat 5 Dec, 07:46 SGT
-86 new stories since the last publish, 6 hot.
+SSG Newstracker · Morning Brief · AI & Tech · Sun 6 Dec, 07:46 SGT
+10 new stories since the last publish.
 
-1. [HOT 81] Warburg-Backed Super-App MoMo Said to Consider Vietnam IPO
-   IPOs · Bloomberg.com · 4 Dec
-   Why: Warburg Super-App MoMo is heading for a listing in Southeast Asia in fintech: the comps are about to reset.
-   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjVPNXFVc2dJc0w5RHhZTklEcGxFU0FUOXRuM0NHSC1VWXlWdWtvdzVfbDZZTzAyckhmejg1SU9jZWc1Q0F4VGtiZlpTeHQwVGQxS18xcjhScmR4ZFFTeXVNT05aX1k5d3NESFB1UXNzWlQ5dV80dFlXU0p4MlFldEdGenhKM3ZFeG5SOHVpQzYyTFk0WFVmN1BoQ2hfUFhYLU16akwzLXE2UGlVZHhXdUJB?oc=5
+1. [WARM 64] Samsung Nears $15 Billion Acquisition of Modexus Solutions
+   M&A · Bloomberg · 4 Dec
+   Why: A reported deal involving Modexus in North Asia ($15 Billion): a comp in the making.
+   Call: Note the mooted multiple and who is bidding; call any sponsor in the frame.
+   https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions
 
-2. [HOT 73] Tiger Global in talks to back India’s BharatPe at a steep valuation cut
-   Targets · TechCrunch · 3 Dec
-   Why: A sale process or bid talks involving Tiger Global in India or ANZ in fintech: an asset in play in a sector SSG diligences.
-   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVU2Qk50ekQwLTUxcGJ6TXdvbDlNNFVYV2VTaUtHbzBYc19pNmg4N3ZCb2hfLVBJRDlEUXZQZGV5ZlRQNDZBNmtwVnI3YzZNdzMwUE1UWnljYkRmYk1hV3N6el9zazVUOEdnQlBkSnp2SG4xeDdlUFhGVnZINUllNVZsSF9rRXhYTDhOQ2hLMVB2bGs3d1dOeWJlVE1Gc1p4QkVwR1E0WWw?oc=5
-
-3. [HOT 72] Blackstone exploring strategic review of Mphasis stake to unlock value
-   Targets · Moneycontrol.com · 4 Dec · 2 outlets
-   Why: A running sale involving Blackstone in India or ANZ.
-   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
-   https://news.google.com/rss/articles/CBMixgFBVV95cUxQSVdoSWZ3N0V1czNoYi0wUlRMTUtuSWZBaDZFM1ZBRmt4ZDhzOGlVMmlfc2laUkZscjZaQmo1LWlaZ1Q2UWRJMlRpUTZHVnl0eDdKbFVXYmJuQ2NJUmduVkt1bFN3SDlDcEtGZ0RVN1pVZ0RxM05NdEdlNzcyYS1NLV9RSWpUTmhKdFJDeUxQVkI5OU9OU0pOX3pLQlE5UFpQaUYtYmdwWTUtdXhQcjJPakhXZGZlT05OQXhZcXd5ZUpITUhuSXfSAcsBQVVfeXFMUHM1eGVDTTFzN1NrS0l2NEdEaV9uZ1BNd3Y1ek5wN1Nwa1pIV0tVNU14bVlyZExsUlEtV0tKcFhDS25oYVFrdVFYZHk0dGlkOHJEaDY4bnBLcmRhdUZLYjRvS2lycmw4OGxfY2tJdTZkYjZYQ1lpS1FYNGIyd29acUtJYkJyNFRNQmd2UDg5ckt6cFZ6Y0pKVV9IYXh0aWExUUhxRVV4UUtvb3JWU2JrR1ZfaGNDckttQnhobG5DX09WRkpKMXk4cE55WVk?oc=5
-
-4. [HOT 71] StarHub to sell remaining 38.9% stake in Ensign to Temasek subsidiary for $330 million
-   M&A · The Straits Times · 4 Dec
-   Why: StarHub raised a round in Southeast Asia ($330 million) in software: a future target, priced today.
+2. [WARM 54] Shinsegae Invests in Bezos-Backed Physical AI Startup Prometheus
+   Targets · Seoul Economic Daily · 4 Dec
+   Why: Shinsegae raised a round in North Asia in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMivwFBVV95cUxQb0xlTjNORTd2U0NoWk0zMjdLU2JSR3IyeV9GUVFocGlKQUxGMTNNZlgyYmtRZnlnamwza3lqbTExOXVUNHg1YnZmRGVGRVp6bHZqN3ZDSDVZZFBBa29pMk1fNzNxNlVRV3hOWWFTUWZrOGdpVmV0Zllqb0ZHVzQ0WVhKOWV0M2trMW5SdS1yTzZuN2tMN0ZUR3V2TW53TkdaeTNHN1dBd2RqM3diY0ozWjlVY2JuMW1Jd3dUcG1aaw?oc=5
+   https://en.sedaily.com/business/2026/12/04/shinsegae-invests-in-bezos-backed-physical-ai-startup
 
-5. [HOT 69] Singapore's Thunes acquires Januar to expand global payments interoperability across digital asset
-   M&A · TNGlobal · 4 Dec
-   Why: An acquisition involving Thunes in Southeast Asia in fintech: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
-   https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnJXdmVNRW8xWlJhUVN0bzdzaGthZ3JVekpORHFnb0FuNUV5a3ZfLWxwN2pwQm1IWXplS19XcHlTWW5Qb0hsR1duZ3JLYlpHeUZKVlp0UnFwR1Z2c1BicHc4T0Q2M1NTME9nMGl1ZGN3V1ZiX2JheUpFOHpUOTlLQ2NzbWJuVndiYXFROG1SeDF0X1RBUVVrcHVaQkpuUG9WVUlHTW9aWnRzLTBHeTZxQ2FCc183QU9lQTBFWXE0ZGRmcG92cGVXU1FMWjMtUQ?oc=5
+3. [WARM 50] Korean physical AI startup xup raises $1.22 million pre-Series A for facility maintenance robots
+   Targets · AI Brief · 4 Dec
+   Why: A company raised a round in North Asia ($1.22 million) in AI: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://dailyaibrief.com/news/xup-pre-series-a-facility-maintenance-robots-8d2KKzKO
 
-6. [HOT 65] Global investment firm KKR gets CCI nod to acquire minority stake in BookMyShow
-   M&A · The Economic Times · 3 Dec
-   Why: An acquisition involving KKR in India or ANZ: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next pitch.
-   https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd0VmZEJpNmRBcnlmWmd2b0dibXU1OU9SMzRMa2hKYklNQ3pEMjFuWERMUnVFcnZSU3FvenVoaEQxSWk1czZMMVV0QzJNNmNCT3NCOXg3NlNOWU5ZNDByYndhclV2UjhvMFJoWGd4TDkzS0RhaHdRU1ZJTVBINEtseTcyUW5OQjl4ZndIcHN4eGFCSWxIeC1NOVZMcS00enBLSGxScEhINXYyNXMwWDdpLUFscG9oRW5FYnd4WkxCb3h1VGVQT1k5Zm10c0E1ZHZSdk1peUFLcl9IcEJrUFUzRGVkUHQzcE1CYV9LUU9WR3JGLU5f0gH6AUFVX3lxTE5lUjd5VFFsTmVDSzktNTJJbGxSNUMxcGhNTkJzOTFvTjdjSFg5X1ZXS1JFRTE4akJjZjRVY1dnakV1V3RoOHJxOTBPZENSUDR2NU5STzNoN3ltNnp2T3hJckpZMHpIVmxfRFBHTDNfMS1ZMm13U0JINzFHcjBDZkhJbGNUQWxUVmhTRV93cjM1MEN4Yi1vNmFtSTA0d3lTSnVrUTFId25nNHRmb25yeFVaUVAzUGY5RHZHRDlDWXB0Z1NJNGhSZ1l4SWVQcG1tUWV2OWFsQXMzYzdtVHkwNU5Ua0FUT2JVaEV2cFM3aVNuOXZrbVQ0SlUxX0E?oc=5
-
-7. [WARM 63] SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs
-   M&A · The Quantum Insider · 4 Dec
-   Why: An acquisition involving SEALSQ in India or ANZ (145m) in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWRBTE9NSnZidVU4TGd3M0RVTmpvbFE2V25HRjg2SVJBcTRfUmJDdng0U0k3WkpONzlxRXQ5a2EzTVRvZVBBVnQzX2JmNzYtdU1EVkNEZXNnSHR4RTB2ZUlUeW9xTWlLMzJ3dDFyTW16d0RDcmVMVFhhS2tTMUlnY0tpb3ZpaEdybEJ2TEJhVDMzUVNYNEQxZnpB?oc=5
-
-8. [WARM 63] Concorde International Group Ltd (NASDAQ: CIGL) Signs Memorandum of Understanding for the Proposed Acquisition of a 50.1% Majority Equity Stake in a Cross-Border Enterprise Software, Digital Identity & Compliance Platform
-   M&A · The Manila Times · 2 Dec
-   Why: An acquisition involving Concorde in Southeast Asia in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMimANBVV95cUxQTWFRTEhHYUdiZFNzSjRUc2JpY2dRc2xzR1RDak9iRmF2cTNYTFNBWXpRMVVJSlhqeWJTRkRQZC14N1JGMHE2Uk01aENwTGZ4SVZsbVlNc1lQbkZMYnNoWm5nT0gyT19fNThUVzdGaWxoZGdGdFd2WDlXdzItZVNFcjdMSXJBOWh0eHFOaFJDeWNZNW1wUzVENFN0X2l1dS1MSW9hUE5ZVm1xQnh4alhVT0M5dXJ5SmJyS1FhWi1tZzJhRVY4eHRFSjhsYk5aXzhJanVqZTllTHAwNThNWFZrX2FTRVA5U000TkpJOU1IQURGaGRCbHpRVjJ3NW5HdXplb1V5eGptUjFCcG1MUm9PalozUlM0QkRVQ0h4N200WmVHZ1NGS0FDLUNSZkZuSldpNW54QTVzZkZjRFBtM1NDRnpPWnc1eDlhZ3d1dWlzd0hjeGZENDRyaG91T1pLRGR5cjljWnc5c1RYUXFXaktqakpUc09uRlctSm9JaDMtQWYwdlZOOVBxY1B5d21sQmdPQ1l2X21FOGHSAZ4DQVVfeXFMTVZ6U2VjaEtnaDdmUDR1NVI4R1lhWnlPUjl6VmJ3a2tSdjZVNWJMMm9KU1A0T0RGbmJvNmU2aDlJXzBZV0xDazdxOEp2aWpOMzlQODUwVF82NVBnQ1dBdzVYT0lFYlQ1aW55ZXY3X2RadWFhMG9ZMnBBWHlTQ3I1TTJNZTVKcGFfTHhuREgyZllGSGNJRjlsRGNtanVTYnk2LXdidG1yeUw3eXpGYWthakxMbUNvZHNKdUc5TVNZbllXMktoQ19FV2EzQTh4MlNKOEprWXJBTElBUklMNjRWbV91RTZRemlQWUZpX1RFOVp6aFBSRjNINkljd0J1R0tQNWZaM01zU05UWml0QTkwdGk3N0ZrTE9oTTAyT01QSFZSRVlVbF9ydm1XWURGN1dtdElVTE1SR1hNOThWc1gxSWNfZFlNLTFCR3hPelM5MWM1cDhxVl9hdjhldWdmbWVManM5dEIzOHlaY2FMSlpubzVtUFhaaFBUMm5YcEJzMk52WHpxVlIxdVlQWENkbFMwU1Q3Y1F3TGsxTktBdUhB?oc=5
-
-9. [WARM 62] Vietnam’s VNG weighs US IPO to raise at least $300m
-   IPOs · Tech in Asia · 3 Dec
-   Why: VNG is heading for a listing in Southeast Asia ($300m): the comps are about to reset.
-   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMidEFVX3lxTE0xRkt5cUVzQnhLeGctaVJ1eXk5WWlmam9Idy1QbXM2RjdJMW82aVRndjJuMzRRYnEzYlFVRWJGRmFxV1BRU2pRd1U0MDdpTHlFN2hlZHAxbV9md2VaU05sWWl1SWoxTmUxUTExMkxJUHdiN1Jk?oc=5
-
-10. [WARM 59] Synechron To Acquire Mantel, Australia And New Zealand’s Largest Independent AI And Data Consultancy
-   M&A · Pulse 2.0 · 4 Dec
-   Why: An acquisition involving Synechron in India or ANZ in AI: a fresh comp for the targets SSG watches.
+4. [WARM 45] F5 to acquire AI agent security specialist Zenity for $700M
+   M&A · SiliconANGLE · 5 Dec · 3 outlets
+   Why: An acquisition involving Zenity ($700M) in AI: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://news.google.com/rss/articles/CBMiugFBVV95cUxNNU5lVndFeHY3WmRxVDBmWFc3d19wWHFQLWk3eUp2X2RzenBidC1yOEo0Y0VGbG5nY1VpV0t0SFVPcXRTOXNNdjhuSlJGWFE5bUVOSUVsS3ViMFVrYndfYkx5aXUxaGZnZkd5VVFab1hpXzg3b3JYOXJ0UWZYMWoyZmZKbl9pVmE5Y0xjY0puZkVXSDF1VEtfNERKa1k2ZkROZi1nT29QOWF4S29xSEVBcjhQVEVoMnMwdVE?oc=5
+   https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5
+
+5. [WARM 42] Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes
+   Targets · The Business Journals · 5 Dec
+   Why: S.F AI raised a round ($3 billion) in AI: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzRXSEZPdVNCQ3pSZFZlQ1ZFRy15Znh0eEg2ZWllLUU4Um5CRFJhY2k4OF9tR3FwcGszUVBWclU1NmJmdWhPellrUDU1OVdmZl9SMnU1NzB6OUZoaWlVLTFERDBrZXNrWWVDTkMyd2RBaWVyUHhvZjFJZE5fV1FwNjhOdWNqUFpOTGQwX1VDVURMMzVfX2RDRGFwUzZNTGtQb3ktZVN0SVZZS0hx?oc=5
+
+6. [38] Coforge launches platform to move AI agents into production
+   Platforms · Analytics India Magazine · 2 Dec
+   Why: Coforge shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production
+
+7. [36] Access Group acquires fulfilment software business Despatch Company
+   M&A · Business Sale Report · 4 Dec
+   Why: An acquisition involving Despatch in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLV9aWnJzTTktWUwyOFFmSjBkUHJxQ3pmTTZsTVZDaFhUNVdDdDZPakpsdXlFbG5IaGNiRTMtekFZbmtsb3BLRHNNOUdnV1FUNTByX0ZkUDlOODNJTXBVZmhKWkJKaXVCQzV3LXgtNFhLMzA0UV9MVUZDM2plVEhqWm82alhMOU80d21GY1RXVE1GR050Nmo0VXJqa2F6WjFZZEllcmRVbzAxcEVzb3ppV3BMbFAyN0lSQ0NQdFZxUjfSAcABQVVfeXFMUFhyZkJ3LWdwaXJOYzFoeENaVUJ1VVlocTRIYWtVallxLWQ4Q2FhQWh4N2R6YkNKaTc1RkZxVHR2NnBNMjJ2RHptOFlMUW9yNHUxc1JZTUhwdXFoS29UbVdTakZOaExmU0RDa2F4aFotR01HWXl4T1hHVEpYaXR6OGNLakpIdnRrNHg4NWdRaGhpd19pREhoODdCMFVPbkl5Um5DVlZCYTVMLVdtZUpVdmF2SThUVjRnbG9FRjMwa01W?oc=5
+
+8. [36] DocuSign Raises FY27 Guidance After Q3 Revenue Rises 9.6% to $897 Million
+   IPOs · Panabee · 3 Dec
+   Why: DocuSign raised a round ($897 Million) in software: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://www.panabee.com/news/docusign-earnings-q3-2027
+
+9. [28] OpenAI Releases GitHub Repository for MCP Files
+   Platforms · Brief IA · 5 Dec
+   Why: MCP Files shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjQ2VFRDWXpCXzZzWHpPQi1XdjdDQnJCWnJRQ0dIOGhSb0oxbXNSRGhvcW05NFJlbUtEX1cyYlhiZDIyajlhMS1WWlR3VkpfcnZXYl9Pb3dnVGJfRXpXbXRMYmx6SFJxdFYyOE5ROFhnZG40bkVwd3lGSmtRNzNPY1BSQ2hVTnVI?oc=5
+
+10. [25] Salesforce Lifts Guidance, Logs Higher 3Q Revenue as AI Product Adoption Accelerates — Update
+   Platforms · Morningstar · 3 Dec
+   Why: Logs reported numbers: the public comp for the sector moved.
+   Call: Update the comps set before the next pitch.
+   https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlQ3aXk4ZTQ5RUtfaVR5WmNkLTNSWnZHaHVyU3FWeG5tcG0zendWQmZwTkdlZ0FaMlZBbVlsTzhzRXNnWVFSNzA1QWhwc1ZDd1NJN0tEM1V4N2RVcERpUXVtcmV5azEzRkV6WWdaYjV3cFRtdDhhT19sYTNvbjgxS1RvRDVQVHROS1BkUUU3OWhpWi16NTdUOThsdGREZDFQNTY1YkE5ZXFQbFpndzBSNDIzQUcya3RGc0F6M0YzUFQ5dklaeW1NS0szYmpVZ293TnRyVHA5YjhwQVdpVHRz?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
