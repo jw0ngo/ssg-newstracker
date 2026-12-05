@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T23:36:44Z",
+ "at": "2026-12-05T23:36:36Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 16548,
- "candidates": 324,
+ "archived": 16680,
+ "candidates": 325,
  "fromSignals": 33,
  "boltons": [
   {
@@ -421,6 +421,18 @@
    "title": "Veeam acquisition of N2WS enhances cloud protection",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOUd4ZG9aNzhXcUJKaF80S3N6RVpoSElDV00zNEc0NWZkQzBNMm1TeXpxemVhblpUVGVoeTRPc3U2RDdld1cyWmtncUNYWGhNbHdXTGlRVmxub3lRbEtVNFlUUDdkVzY0RkFMV2VUWmRQSmlpajJyZ0FhY1V1X0czT3BKVzZCOWFDZHFBLW40RGJCWGRVRnc?oc=5",
    "publisher": "TechTarget",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-10-23",
+   "month": "2026-10",
+   "firm": "ta-associates",
+   "portco": "fisher-funds",
+   "buyer": "Fisher Funds",
+   "title": "Fisher Funds buys Aon’s Kiwisaver scheme",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMzlYc2hSeEU1bGNZRkY3d1J6eFJxSVZBWWM2cGlKb3cyLUh1YTdyekZaLXJqQVhuZVNWdVc2OWFqT3I3SGN5UVc0QUdxWU1JNE02d3luZEJldXNzVnpUNTd3M1dHaHUxbmp3cGNua1RFYXdnM2J1OE85TXlnNU90REw5Zjd0TDJWc3F5bFJpN3NpeUFidFZ0MENxT0lXRElUV0pIazZ4SFo4ZHkzdzY3Yk8xUjc4emtYNXdFag?oc=5",
+   "publisher": "BusinessDesk",
    "stage": "signed"
   },
   {

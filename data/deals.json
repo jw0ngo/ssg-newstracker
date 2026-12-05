@@ -2012,18 +2012,6 @@
   "firstSeen": "2026-11-13T23:36:45Z"
  },
  {
-  "id": "0957fca3e14a",
-  "firm": "warburg-pincus",
-  "title": "Australian Shares Flat; Ingenia Communities Rejects Unsolicited Warburg Pincus Takeover Proposal",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmFFSVRIbHNoOWhHU0dtQ284d29lWjM4OEFQRDlHdjZqOEtHbDdtcFFUWmxBMktHOXpwdnlkWkcteEFYM25EUEt1RkFDSWpOVS1jWENRbUl4VDFLVTdjVTMwU29RRnZVMkdHU21RZ0FYYmtDNTR6UWJZOE5wYzRZTUk1RVRFY0U3ZE0wUXlwUlNOSk5EcGc?oc=5",
-  "date": "2026-09-06T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Yahoo Finance Australia",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "095b8161dd55",
   "firm": "kkr",
   "title": "Thomson Reuters & KKR Complete Joint Venture For Global Print Business",
@@ -2191,6 +2179,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-13T23:36:45Z"
+ },
+ {
+  "id": "0a080494f3c6",
+  "firm": "tpg",
+  "title": "TPG entities sell $589 million stake in LifeStance Health By Investing.com",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0NCT0pwRXlIRzZiWUM0ZTZPeEMzbk1waTZMTVlveGNBM3FIQVQ1TUFJdVJaTkdPNmlhOUczX2g3UDVqd3JWOEFvay14RlMtX1RwbEF4dzh0V3JkSUYyTlVfWm9TMXo5eHE0Rnl2WWtxTW9MRkNQY0pxTmxqUl8wY0xSeGhndDFQSTZyY1lIN1NRSExtSERlakRVY1pGdjBGc2hqNzRJSTJxNUZyMTZBN1oxR3Y0cGpQ?oc=5",
+  "date": "2026-12-05T10:10:15.000Z",
+  "summary": "",
+  "publisher": "Investing.com Australia",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "0a0adefff7a8",
@@ -4896,6 +4896,18 @@
   "portco": "avidxchange"
  },
  {
+  "id": "15e7000192b7",
+  "firm": "kkr",
+  "title": "Former India stars predict Rinku Singh and two other names as potential candidates for KKR captaincy in...",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSVVKcmdhWmZJV3ZFLW9VQlAtaVRzeG84NjBtMmY2WEFqYzN3aVdhdjViZG1mMHlHYXdvVDdwa3NKajh2Nm9Ma3FVMDRQZDlvTUtwdDVSTDNrSGVFQ3d5THZudHRTTmtPaDE4NHVCRXBqdDByODN1LWEyVkxwVkdrODJPaDFVMVBNTzU4QmtuWGJrdzNKakc0YTk4SHhnX3B6ekN3ZlRDdFFhWkVPVU1ZREtXQTJ5Uk5mRVE3VlA3OGFCdFhSZGE0dEFqRU9WUXFfNDh1ZGpBQ05JdE1tRGx3S1ZXS0NpckRSZDNkWWppVnJjc3poVTF2bEZnMk5XbTU0Z1g0b1hKQnJ1MWo5UnNv0gGUAkFVX3lxTFAySFlNVk41WF84U252UFQ1ZlplZjQzMGJxWGNzQTNrdnR0OVMwMkdKTVVGdmZlcVlxY3RReWlnSU44VUxITUZINWlZbG0tMXpiV1JMQ05QTXRMYW1BZ09vQzAwUjJaSWZlZlZPVDU3VGppY2YxVDJjTzhiZTNsTE5mT2ZQajBxQVV6WUg0RV9YTVZ2VzdFcllyX3B1MUR4UDNJd0t0bUNJZVFKS1pYcXF0RFlua2lpTmtTU1hGVUJJNDc1WVJwTW1GUUxTbzVobzZuN3c5VzcwOGsxMXZiMk1CYXZyQ1d2dllPaU9oeVRKSTd2UDdybG9rQnlBYU93TTVHakt0SzduSTlhclRpOFpQYU9XZw?oc=5",
+  "date": "2026-11-28T14:56:36.000Z",
+  "summary": "",
+  "publisher": "Moneycontrol.com",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "15e7537275d4",
   "firm": "eqt",
   "title": "EQT eyes $50bn India bet, Adani data centres in focus – report",
@@ -6626,6 +6638,18 @@
   "firstSeen": "2026-11-19T23:37:19Z"
  },
  {
+  "id": "1d8f0225ab94",
+  "firm": "warburg-pincus",
+  "title": "IDFC First Bank to raise Rs 7,500 crore through preferential issue of shares, warrants; Warburg, ADIA...",
+  "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOU1M4NXZqZjJJN0pZQUJUSlBodEtxUUZGTktzdlhiMmREV21HNDNkckxXSTZxaFZwcGFENEItcjAyYTFXa3NNQ3JDOGtPblhPU1RJMnNJZ0d3T0tZcXdxYjJYTndkUkV0MS1SckxUbE93T2lQZGZMYW5ndHFEc3Rvck1VWWxFYlREUFFtZ1k0VVc0SHNIYkpObGNCU05SU3hmTGpNS0RsRVo4MVBxRnN4bkY3NDFVTkcxUFJ2bFV2c3Q3dXMtX01FZmZYcUxBbjZkYVFMdUNXZ0ZMM0NsZ1F1SWx6M0JhRzNqX1Jhc084LVFnWWtNVlpSNzUwN0RLTURNeWFfd1QtaURpSVZuR3NUT0hWVURmdk1ERnRrSXEtU3RYMW1tdl9KeDFGT2NlUdIBswJBVV95cUxOS0xraElmcnpSUTRMVmc1a2QtQUFTcDJURzBfQVdvTU9xRV9MUHdvdV95OU1ubUVkaXZRV0tFaEd1QkRmWG5lUDFLcEM4R0xpN0hEVkNIQTZuWjBXRHRjLWVoR1dBNDEydkxZd04zOWZqaW5oUnZfdTI0dndITkItYjBkVk16Vk5oRHFBQVlQNE9NcmJBOVFpeE9MS2MtdWxNbnhxZUlIY1ZxOWZRQURfN05oeDhyM2FNdnotdWxpbEV1Vm5DeEthMmRPbWJkWVpEYkc3V2UyZWZSRzBCd210UXFXd2Z3UUlFMWFnMzl5T2R5UVc5VTU2eE9pNnZyc3pQRzZQVUV0T0xnMFN1NmlLME9Bc1NZQjBVTzNTeVZkQzUzUjgxOHpseXBlMDNiUEk5Nnpr?oc=5",
+  "date": "2026-12-04T04:06:03.000Z",
+  "summary": "",
+  "publisher": "Moneycontrol.com",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "1da6f9fcfaae",
   "firm": "kkr",
   "title": "KKR & Co. Inc. Reports Third Quarter 2026 Results",
@@ -7785,6 +7809,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-06T00:58:19.774Z"
+ },
+ {
+  "id": "22a1713b0e90",
+  "firm": "kkr",
+  "title": "Morgan Stanley Maintains KKR & Co(KKR.US) With Buy Rating, Maintains Target Price $140",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHlmc3ZoUnd1akY3dmpTTm55MHljbE4wZWlYZVdObk8xY0xoNDBrZ3VZLVhkVGNQYldOcTl4OGVtakU2OEhZSjQxWDRoRTF5SHZacUIxN1FWU2lnWENxTVFXSllGblFYMlJyNnR3THV0QkE1UlBYUFB1dUdoanNaZ3dOY21yYlM4cHBJQVFnZDFtNmVNd2lZOGxVTURqN25RRXdCWmZ2NEFSelU?oc=5",
+  "date": "2026-12-02T17:39:33.000Z",
+  "summary": "",
+  "publisher": "Moomoo",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "22a3df1d3e9e",
@@ -13255,6 +13291,18 @@
   "firstSeen": "2026-11-13T23:36:45Z"
  },
  {
+  "id": "3ad266880cc9",
+  "firm": "tpg",
+  "title": "TPG Completes First Investment Tranche in Arka Fincap",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbEFBV25UZDNqVkZaY29JMjV3SjBhNkNvS2RyWnBnYkRSQzVxVk9HUFphWGo1NVEzMk9SVzlsZTNVdElzNEh4UnRvNjNtendhMGFpNjlyX1BVX1FqamxvU0N4aVpQWDR5dkstalFabXJjZXhjUE91U2ZIY1llQUN2QVJGVXMxZThmX2ptaVJPZWR0dks3eVNLYkFuV0tsalBKY1BscDE0dDA?oc=5",
+  "date": "2026-12-03T13:23:51.000Z",
+  "summary": "",
+  "publisher": "TipRanks",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "3ad538703ae9",
   "firm": "eqt",
   "title": "QIAGEN N.V.: Conclusion of a Business Combination Agreement with EQT Private Equity; preliminary Q3 2026 results and suspension of full-year 2026 outlook",
@@ -13678,6 +13726,18 @@
   "firstSeen": "2026-10-23T23:38:28.943Z"
  },
  {
+  "id": "3caaa6a4183d",
+  "firm": "sequoia",
+  "title": "Sequoia’s Alfred Lin on the state of AI investing",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8teWxsV1c5eTNzdkctMkttY1IxTjNvYjVtcVl5eUlST2JHV3gzbUM4SEdaQ01mQV9TbkFBUERsNU9wRkNJRGd1NVRLVFNxOVFCLUhoTmh4b3ZXVFZsRlBCS3FUM3E?oc=5",
+  "date": "2026-12-04T17:58:38.000Z",
+  "summary": "",
+  "publisher": "Sources | Alex Heath",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "3cbe91878035",
   "firm": "kkr",
   "title": "KKR stock heads into results week after Kuwait investment talks",
@@ -13954,6 +14014,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-11T23:39:17.546Z"
+ },
+ {
+  "id": "3e29f9712b76",
+  "firm": "tpg",
+  "title": "TPG Rise Climate to take majority stake in Aurora Energy Research from CGE",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc0xVMkJBZktyQWZHV3dIWlRkcDlWQ2dpR20tWDhTdkQtdFQ2dmNiTUZWRUlHT3FBb1QtRjdBS2dLbTVlbGVsejJyLW9zZGlPS3dxanN6YXcxcHpEbk1DUEtzOTJwckVYbEJ2SzJDOGNfZDRxcS1tc3ctNGl1NGVsUWV6SkJGdWQ4UXE2WmZlcXJ5dkp0OC1xczRvY1AwSXJkckRLNHRjSFFGZ0ZaODVKcWJNNk15NHBkd1E?oc=5",
+  "date": "2026-11-07T00:47:36.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "3e30ab416cae",
@@ -14835,6 +14907,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-13T23:36:45Z"
+ },
+ {
+  "id": "4198e597e3d0",
+  "firm": "warburg-pincus",
+  "title": "AVID Matches Warburg Offer for Ingenia at $5.55",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkJLZEUtTVBnZ1pzZ1ZMc1JUeWJXWjl2d0NYUGJyeHAyMWNCSkx0US1LSE9UN2o2OFZ3NXBVZXA5YUJsREdGQ2VYNklWSFZBQmRoUVBKbWVuNUdEYmFmaHgwWHBSX3BwRThYbF9WZjdnd09DVDB4QUJyU3hSRm5aNm1B?oc=5",
+  "date": "2026-11-10T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Wisevoter",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "41a39651da77",
@@ -16691,6 +16775,19 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-02T23:38:36.994Z"
+ },
+ {
+  "id": "49e18d08d738",
+  "firm": "kkr",
+  "title": "Investing in ByteDance | How to Buy Pre-IPO Shares",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjdsME1QLVdncTBRYW9Odl84M0ZsVmVjbDZTTkxIUUYxNzQ3cmJUcXEwb3hpc0NNZ1JxWHowYXR5WVpONWJlVmxoUmphTUhTU3BqWGNfLUVpUjloYmlpOHN1eGk3NEptQlFsS2xMbkpULTRZdjdndnpyVFV0YXQ4Mg?oc=5",
+  "date": "2026-12-05T13:00:00.000Z",
+  "summary": "",
+  "publisher": "Securities.io",
+  "source": "portco:bytedance",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "bytedance"
  },
  {
   "id": "49e2665681d0",
@@ -19515,6 +19612,18 @@
   "firstSeen": "2026-10-05T00:18:25.007Z"
  },
  {
+  "id": "5624ae828ab6",
+  "firm": "kkr",
+  "title": "RBC Capital Sticks to Their Buy Rating for KKR & Co (KKR)",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZng2emczbUE2Vy1YWVhEWWlWNHNXaFlySEJmc1RlZGF5Z3FiRExSZjFVUVQwX1dsaUNZay1mNFAxdUNjd3dPS1RhRl9PMTBqd0hIOUdBQlNORGVZSGNPdlYwVGkwQ21wTWhFZm1HZ3MyVkxISTFzMGlBb1drRTZFdXpYWXBjNjVlTEs3aHJIdUJiV2dOUlRIVDl0em1qb294ZnpTX0lLX25peDQ0ODJXZGl1MVI1bFhMSkRYWmI0dU9UXzZ6czFBemhUaGJOYTVNMEU4TWhR?oc=5",
+  "date": "2026-12-01T08:00:00.000Z",
+  "summary": "",
+  "publisher": "The Globe and Mail",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "562673a5cb9b",
   "firm": "warburg-pincus",
   "title": "Is a Warburg Pincus Takeover of Ingenia (ASX:INA) Getting Closer?",
@@ -20713,6 +20822,18 @@
   "firstSeen": "2026-10-06T00:58:19.774Z"
  },
  {
+  "id": "5cbaaf22fa60",
+  "firm": "kkr",
+  "title": "A year after KKR release, Mustafizur Rahman missing from IPL auction list as 11 Bangladesh players register",
+  "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOTmZDQlVUel9xcHJBUVNIS016MnZZYjMyZ2pZZGhQVW9yai1BRGVHeGJGX09PRnpsRG14SWxTcDJUMER4WGVlWmpyN0dGa2s2MGZmSFctVG0wN0FCR1FNaTNNZzZXVE1jMGRqamdmWXNRdHNYZVVrSk4xdDl2T3U2QkktSkJGOGlLRzRtd2hsY2Z1Sm5JenF5ZVd0cWljQzRnUmRHM0p0QWJsUDN0YUpyMGJKTjlJaUV5LVZFWmJRcGdoRm9FYUM2b3kwdTFoOVpiLUFWYUlOQlFKSkFpdXdtYmxvQ3d3eXhHT21iZTREc0JiX2pMWXRDRUU4ZDc5Q2laWWROaldWYU5USXBFTEVJQUV3b1RzRWxIZEpYQUhfTFZ5N2VWTmc?oc=5",
+  "date": "2026-11-25T08:00:00.000Z",
+  "summary": "",
+  "publisher": "The Times of India",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "5cbc5493eb26",
   "firm": "eqt",
   "title": "Cleanaway Waste Management (ASX:CWY): FY26 Earnings, Cash Flow and EQT Proposal",
@@ -20951,6 +21072,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-04T23:36:53Z"
+ },
+ {
+  "id": "5e043bce3f59",
+  "firm": "kkr",
+  "title": "KKR promotes Julie McDonald to managing director",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbTlOT01aQ3dVTEJCcEVYRDVpcUdQMGtqa0g3NW42Yy1KSUJ1ZDBsZElBN0V6MGJVZjFrcm53eG9sZU1qRWlhdnZGazVNc3dYTzExSGE4VjhoRXVUQ1phcE5uOVY2bThPZjNjd29NNWFGNjVySWM3MVYzWkhoTk04WkhmbDF1cVRyWUl3VnUwc3ZHdnNuajcwYkxQLVJjLTFkNnB5UVBoYjZoNVN6dDcyQXdzeWh2a28?oc=5",
+  "date": "2026-12-04T18:42:14.000Z",
+  "summary": "",
+  "publisher": "Royal Gazette | Bermuda",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "5e0e6bd9c0b9",
@@ -23079,6 +23212,18 @@
   "firstSeen": "2026-10-22T23:38:43.493Z"
  },
  {
+  "id": "66dcf14dfdfc",
+  "firm": "tpg",
+  "title": "Arka Fincap signs Rs 525 crore investment deal with TPG’s The Rise Funds- Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLW9JWXZTWnBSV3lGYy1xQVlKZzU4SkpVS01iR1ZuUjB0RG9vYkV3N3ZwMnRpMFd1MG9oMmhZRndrMzV0NUUzUjFaWU9CNVZrRDlKc0dVMzkzR1NFTk9MOW9JVGNtSmlwU0FURTFXWDZGd0lYV3pXSnhrRHJxYWVoNmtxRVlSOXkyd3p1RVI3bWdGSUZGVjZWQXByNkplSHpKX2FGSDQyYW5PWllRNTcyaVI5RXM0M2c3elBF?oc=5",
+  "date": "2026-11-07T08:00:00.000Z",
+  "summary": "",
+  "publisher": "LinkedIn",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "66e10d33ab47",
   "firm": "kkr",
   "title": "KKR Strikes Deal to Buy Private-Capital Fund Administrator Gen II -- WSJ",
@@ -24504,6 +24649,18 @@
   "firstSeen": "2026-12-03T23:36:37Z"
  },
  {
+  "id": "6ce162758a3f",
+  "firm": "warburg-pincus",
+  "title": "Warburg Pincus Raises $5 Billion for Capital Solutions",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORk85ZHo1d21CLXUxOXRSbzc3QlMzZmxzOTFTTG1hY2dpNGNBaEQwdUdIVWU1ejhHLWhvSEl3d2ZEaXYyUTlJd1Jxa3JWTFRVSkxLc0NtQXM2S3dlMVc2b2o3Tzh0bHpfU0Iyb3pWS1lPalgtUDI3ZnAyblpTS1dXVmNzQV9kSko3dGxwZVJqZ0FyUDBreUE?oc=5",
+  "date": "2026-11-13T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Wisevoter",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "6ce7f069a5f4",
   "firm": "peak-xv",
   "title": "Peak XV, Lightspeed seek to back 6 Indian AI startups",
@@ -24732,6 +24889,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z"
+ },
+ {
+  "id": "6e25565120f2",
+  "firm": "tpg",
+  "title": "Kirloskar Oil Engines (NSE:KIRLOSENG) Board Approves TPG's Strategic Investment in Arka Fincap",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa1NJSUFaaGdtUGJ5VnFmRUZDZG54RzZDTzNXalRGRVgzV2tQQWNkbk1iZUlBbVpyLVBIdk1SQXB4aFJmMWtFelpDWTNLLTBRWTJrQk40ZzdEejdSb3R4c0pOOUxlbkJVTF94SlFiVHJnTk8ycFZ5Y0VzWVZJakZJb2ZXV0E3MTB0bmRZa3duZnRaSmVNMVNUUGJ1MVBzTk1OdTBJWENxM1VCV3p2VDhRT18xVzVZU0IweFp3eTE1Q0dXWVlaUGRsSS1ja3g2MnZWMnJr?oc=5",
+  "date": "2026-11-06T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Kalkine Media",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "6e37ef207829",
@@ -26544,6 +26713,19 @@
   "firstSeen": "2026-10-07T00:14:27.072Z"
  },
  {
+  "id": "76658a364cc4",
+  "firm": "partners-group",
+  "title": "Battery Ventures-backed Forterro buys Orgadata",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdktWRVlLSDFibVJvTWFJalZFR01Ga29EcHJpODFFTmhZVm9qT0t1c0tnNWZfWHVrWkdkSk9LSnd6dGJZSHNqd2NpS3k3V18yWGxqRnV0ZnhqVkpkUVdJcXo1NDZaSlU0cXNncmhVTktUeTgtVHV4N1JyM1kzaVozcm4wd1hQUkk2RFpMSTBlWEcwSFc5?oc=5",
+  "date": "2026-12-01T18:20:42.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "portco:forterro",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "forterro"
+ },
+ {
   "id": "767b5728a543",
   "firm": "kkr",
   "title": "KKR (KKR) Stock Looks Fully Valued On Its 41% Three Year Run",
@@ -26932,6 +27114,18 @@
   "firstSeen": "2026-12-03T23:36:37Z"
  },
  {
+  "id": "781924b3e558",
+  "firm": "tpg",
+  "title": "After TPG's last 42.5 million shares, what is LFST earning on each new clinician?",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNHBsX1JmMGcxVjB0cGt1d3RYa1F2UlluQ0pNaXM0TDVZUnd0ajNLQTFDOEZJcTlmUm9Nb0l3Y3ZmMDI2LUhCM3VfSm8wTDZGTmlmb2lBSHNkd2lwZGE0dUhNVHc5TVA5QlZrdkxIb21PWVdJTUlFZjhRdEctSVBLVDBrdmYxanlBYlE3YjJXUU5TTW9IaWd5aUg2RjcwSXA2Qjl4NQ?oc=5",
+  "date": "2026-12-05T05:14:32.000Z",
+  "summary": "",
+  "publisher": "Quantisnow",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "782835d435ec",
   "firm": "eqt",
   "title": "EQT Reaffirms Takeover Intent as Cleanaway Advances Due Diligence",
@@ -27158,6 +27352,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-27T23:37:11Z"
+ },
+ {
+  "id": "79362dc3ff39",
+  "firm": "warburg-pincus",
+  "title": "IDFC First Bank to raise $808-M led by ADIA, CPPIB, Warburg Pincus, Others",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ1h6SGdRejRLSWxGdG80VXFTMnk2LU9fUEVMRHBjTDN6SVBFYkVJOENvNlNaUzBpdkNOYk5JRlpJOWo5TTkyRFhRMU5OT2p4TnB5YmNPdWVpcDdjYW9PdmdkTEczZHlKcXkyVm5IcGdfX2RWcWQwdTdlUWgzMjlPdkRoNVRrYWR6MXQ0d2NEbDktOXoycFdpdTVyNVhTTERRMDhncm9KQmdxbjJXNm91R0FybWhsYjhyX010WE4xa1pTY282?oc=5",
+  "date": "2026-12-05T04:54:31.000Z",
+  "summary": "",
+  "publisher": "Venture Intelligence News",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "793fb50d4f4f",
@@ -29739,6 +29945,30 @@
   "firstSeen": "2026-10-26T23:37:51.028Z"
  },
  {
+  "id": "854d96b3ed49",
+  "firm": "partners-group",
+  "title": "Partners Group buys New Zealand ferry operator StraitNZ in ~NZ$1.2B exit",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamVEWlVyVnJreE9xNDIybFhtQ2VMRjZaeDRfd1JxOG1pTUVUYTJ2TEZjNlRYZ190NEljTmVQc3RiWW1yZWZRNm9XeWZOVWxQeFh1aFdhS002MHZCWW0xOVR1VUJVM0tiR3ktcnhfQncxSkZYMWloRXhlM0lkYXNCcUhGSFpybmxPckdJcEhfNFNyNjg5cGdfRFIzSEpuQXpTeGhEWUVqUzI?oc=5",
+  "date": "2026-11-22T23:41:24.000Z",
+  "summary": "",
+  "publisher": "Dealroom",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
+  "id": "854e238a11d2",
+  "firm": "sequoia",
+  "title": "Partnering with Ora: The Agentic Web",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Td0VNNkVOVElYdVRGVXVtazd4MWItTlF2THpucTNrdWhVVjM4b21BVEdnOW5EelJReTMwRER4RDRFU0xRTHJnTENUeGJPelBvQUhQaHRfSFdSYkNWY09uTDdib0xlUzZXdm9LUm40aEI1REo4?oc=5",
+  "date": "2026-12-02T00:00:00.000Z",
+  "summary": "",
+  "publisher": "Sequoia Capital",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "8572865c4ad6",
   "firm": "warburg-pincus",
   "title": "Form 4 Warburg Pincus Access Fund For: 1 October By Investing.com",
@@ -29893,6 +30123,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-20T23:38:29.105Z"
+ },
+ {
+  "id": "86960baca2db",
+  "firm": "tpg",
+  "title": "Roche, Planzer, TPG, Galaxus, Ochsner Sport… Switzerland ravaged as never before by massive data thefts",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUEpJbzF5WlJtWDA1V3VOLTRqWVNOa002M00yYk5scmRtTC04NFVSR3VfRUdfM3BPOTRHWDFhSjhZRTVkMHRLemNUQVdMdUlwb3FOLTRFRVpuNWFiMGJrSVowVlkwZHBpbEdnNUV6UVhMWkJnNnZwZXd1Y0ZfdGdfQTVGVU9mb3VXcmtUSHBRMUxfR2I3d3dZZDNnRGMwRTQ5V0RpQVVXYzVmeXBiRGV4SEtjZC02dzZJejZxbWxNbWdqMXZqV2pIZU1SUEtFSFU2VzY1NlNHUnRkMzFIU3BOQ3hacVVoTENPVkE?oc=5",
+  "date": "2026-12-04T19:51:46.000Z",
+  "summary": "",
+  "publisher": "Le Temps",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "86a6ee550cc3",
@@ -36848,18 +37090,6 @@
   "firstSeen": "2026-10-22T23:38:43.493Z"
  },
  {
-  "id": "a69c5b8be451",
-  "firm": "warburg-pincus",
-  "title": "Australia’s Ingenia Rejects $1.4 Billion Warburg Pincus Bid",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWk0R2d0TUM3cmhlWm1vTFp3eVNFSUh3NUFqVlN0TjRLVmhVWFVVMHpxZHNzNUdpV21zUDdhTXRPVG9Oakg4TkttLUViZmdMX3V6QTFsN0ZCcmEyeDdwNDJhYXFJVEpaT2lNWVF2UE9QZEhUYzEwZGhPSF8ydXcxcnJfZ29TTFc3M2NTRFIxY0NHYU5CN3Fvak4xNjQ2U2dCQkNhYlNJdExJeXk4eFE?oc=5",
-  "date": "2026-09-06T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Bloomberg.com",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "a6c0ffbc1e33",
   "firm": "kkr",
   "title": "KKR & Co. Inc. (KKR) Stock Forecast and Price Target 2026 $KKR",
@@ -38884,6 +39114,18 @@
   "firstSeen": "2026-11-28T23:36:44Z"
  },
  {
+  "id": "affa0a8c4156",
+  "firm": "kkr",
+  "title": "Shreyas Iyer ignored Gautam Gambhir’s instructions at KKR, backed his own decisions, reveals Ramandeep Singh",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTW1xaUloaEJpNDJJTzFRMnBMR2NsSjFmcWFWWko2eHFTaDVKZUJ4Sl9vOXVhYnd1d0F1ZXhpUFNOZ0dfQzlDWXFRYWJIZEVoeF83cjhyUndUREppc2tNM3pya3o4ZzlWcU5heWgzSXNSMHJ1UFFsWjJuRFJXT1NJc055UkwzYzE1WXZ5NkxuUUh5NnBUNXlzTlhjZjZpd2dzeGdHVHAwUHhNd2J2MVpiNVRSVDRaWW5tRkhFaGtlR3RWdGZNUlc4NXRNUHNyTFFya1o4UnRyWnVvZw?oc=5",
+  "date": "2026-12-05T09:22:49.000Z",
+  "summary": "",
+  "publisher": "Sports Tiger",
+  "source": "backed",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "b006a2a4596c",
   "firm": "kkr",
   "title": "RWE and KKR close £12 billion UK offshore wind joint venture",
@@ -39375,6 +39617,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-07T23:40:07.729Z"
+ },
+ {
+  "id": "b210feda397b",
+  "firm": "sequoia",
+  "title": "Sequoia's Alfred Lin: Venture Is a \"Futures Business,\" and the Bar for Greatness Has Risen 15x",
+  "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DWU9vYktRZDR1aDJpQ2VYa1BZY0ZOd0VraC03MkJrakhBV2RCN2xrRWFnd19jNHNnaGV1Q3Vycm1lcTkyYWpJNlpVU3JKdEtUS1VlQTcwUVdtSGs?oc=5",
+  "date": "2026-12-04T22:08:00.000Z",
+  "summary": "",
+  "publisher": "BigGo Finance",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "b2133fddb179",
@@ -42059,6 +42313,18 @@
   "portco": "colonial-first-state"
  },
  {
+  "id": "bf6533adf54f",
+  "firm": "warburg-pincus",
+  "title": "AZB & Partners Advises Warburg Pincus on IDFC FIRST Bank's ₹7,500 Crore Fundraise",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVElrYU9DU1dPdFZUSy1jb2hIbTc4X3B0SVNxeTF4Y1N4enJ5RUdfcEV5R19tWHQ5M1hUSHZIR2JXakVZbG5OSnZuWDM4V1AzeEdHREJEWF9jdExPUjdZNFdXTFpPRnI2ODh1cUZPaWh4RWdiQXl5R3VodXBVYnJOTlI2TVktXzczSl9MTlJzRWx5cHhkWVhONjBqek02VkJUQ211RkpWaTFEYlpKTl83RG9yR19VX0F1aDJjY3RZNA?oc=5",
+  "date": "2026-12-05T10:18:34.000Z",
+  "summary": "",
+  "publisher": "BW Legal World",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "bf6f4f4faefd",
   "firm": "kkr",
   "title": "Apollo Global Management, KKR Finalize $3.46 Billion Capital Deal With Bayer",
@@ -42345,6 +42611,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-29T23:38:50.968Z"
+ },
+ {
+  "id": "c15649c3ac3e",
+  "firm": "kkr",
+  "title": "Julie McDonald Earns Promotion At KKR",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92TExleEtFZVI3UU1hRmc3Mkl1cG55SHNlTVh1VHBFVmRySnZUZ0tBcjd5RFJSNlJDenpPdWpkVVpqWFd5RThvaWpDMTRERXlfSVlJaHVvR0w1bXRZc3MwQXRHamp5NDRaX1NMenFwaXo?oc=5",
+  "date": "2026-12-05T14:29:11.000Z",
+  "summary": "",
+  "publisher": "Bernews",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "c15f289e4986",
@@ -45726,6 +46004,18 @@
   "portco": "cloudera"
  },
  {
+  "id": "d0f99dab3491",
+  "firm": "warburg-pincus",
+  "title": "AZB & Partners Advises Warburg Pincus on IDFC FIRST Bank's Rs 7,500 Crore Fundraise",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeExRUmUxdWVsX2JaYVNZS2F0WjlXUFdVNTNpY1BLX0JVdjhWQ01rUHJaMFE2WlhGam1xdHhmbWdna3R3RmVFRk1WTzhpbTZfQWxFc1c0ODZpcGNDMjg0VjBsaERXTUVRQ3JPdXJ3akh3WFhYTFFUWlNJT0NPZ1hYOUg5eThJSzRJTXBYLTR4ekFYSnRaeXR6VVptMXN5WVdCLVU3c3M5YmtFWW5NN2xJbVNMZU9FV245d2NWVUVRMFpudjBNcHRvTVVMd01qV1A5S2lSOA?oc=5",
+  "date": "2026-12-05T15:00:42.000Z",
+  "summary": "",
+  "publisher": "TradingView",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "d10b6c477d69",
   "firm": "kkr",
   "title": "KKR vs PBKS, 12th Match, Indian Premier League 2026 - Squads",
@@ -46084,6 +46374,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-30T23:38:31.089Z"
+ },
+ {
+  "id": "d2a64f394912",
+  "firm": "eqt",
+  "title": "BROWN US EQT -A-USD (2548554.IR) Seasonal returns chart",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uN0pvZ0ZLTkE5OHBWcE9uZlBNRTBIbnhmTzRFVFd0dTc5eWhwTzk5UXZ3VkFOdVphMGVDLThjaERZVXVIZGpyLXFUWEJ3N2c2ZVU5Z2p1dkFhRW1RY1VvcWpjdWV0dkNwbnc?oc=5",
+  "date": "2026-12-04T06:58:05.000Z",
+  "summary": "",
+  "publisher": "Yahoo Finance UK",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "d2a987777c30",
@@ -51137,6 +51439,18 @@
   "firstSeen": "2026-10-30T23:38:31.089Z"
  },
  {
+  "id": "ead8ababb28a",
+  "firm": "kkr",
+  "title": "KKR-backed InCred Holdings to launch India IPO",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0xQU3Z0dXJVQ1RTblVCSHBNWWVLaVNfRWdlMF9KWGl5Z3RxY3UzY3lxV3lvckwzeThkYzZyRjVWUXJUOF9iQ2dGeWhKS0NZb2VYU0hmaklmc2J0X3hUU0QxcGFuWXVCbTlqeE9rSGJKWjBNV2xBYXl0RlhxdVBkRkU2YUUwTXBRY21mbkJTc3dNSmdSekNJT2poQW96VHhO?oc=5",
+  "date": "2026-12-03T13:20:19.000Z",
+  "summary": "",
+  "publisher": "Entrepreneur India",
+  "source": "backed",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
+ },
+ {
   "id": "eada1b2e4df7",
   "firm": "kkr",
   "title": "RWE tones down role in Uniper after joint bid with KKR",
@@ -51243,6 +51557,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-05T07:17:26.548Z"
+ },
+ {
+  "id": "eb5080510b37",
+  "firm": "eqt",
+  "title": "What Happens Next in EQT's Proposed Takeover of Cleanaway Waste Management (ASX:CWY)?",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSGFkZEhwd29pXzBVTW1oUm5ad2lZVmg1ekZiZ09tWUxvbkVSQ01kdDlBZTNaaWhOQkxVODFMaG9VMXVUczVkMjd4YmtFR0Z3UlhkaG8yWWNWV1dsYWxrXzhGZ2U2cG9vQTJOWks4XzFRVURyQXp4WXFlWWg5ZlMxNGV2ZWNwb0owWjA3a2RLeWNnX2pJLTRGUVNPMTRwM3o2VVA1b1RxcHNnT2ExMmFRMjZzbUJkcHZJSWZnbQ?oc=5",
+  "date": "2026-12-04T01:07:00.000Z",
+  "summary": "",
+  "publisher": "Kalkine",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z"
  },
  {
   "id": "eb54730f631e",
@@ -55735,6 +56061,90 @@
   "firstSeen": "2026-11-25T23:36:33Z"
  },
  {
+  "id": "b2985e62cc04",
+  "firm": "peak-xv",
+  "title": "Kedaara Capital invests in Mosaic Wellness; revenue rises 71 pc to Rs 1,259 crore in FY26",
+  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYlhFWGNjNFl4WXFaRWZVdl9CbkVmQmIySnVENElPMVdlVXFUZmdzcmZvUVZEaEdPREF0cUZyUENObl9fNlpqc1pYYXRMRFV0alpkZ0dnQXdRQXQxeFYwUDlzSlBrelF1ZXZoSFdMNHZpdXhXUlZvSGFaeU81SWljN1VRZUg0RVpGTEg1cjJ2MWxLTVNnWlBxeW45MXFhcWp3TWlCRmJyR2w1V042QTlTN3VHQkhxdThHTFJKNW5nTEp3cGpsSk1CcEhtLXpQVi1ZdjczYVE4OXA2VVFaRUthU0xiWW16XzJaX2Q4UUE4eFZaSDRrTzFj0gH8AUFVX3lxTE1SU3ZIUG1BUUZ6Q1pwcEVBSF8wZmVNQWVLRXRXbHEzbmJqcE45QlV2RW4yWGdrcGRxZGxjMHp1ekpmU2ZDczVUamZYSzN0cXNVZ0pHNDZyR2dUanUzRlV5R05iTW5sNVRQQzVBNUFnYkc1bjZOeGtUdEJJemhydHhISFl4a3N4QTdLYzl4RVFUWmduLUhIQjAxaXNKNE9XT2JYQjRHSDh5ek16bHRZT180RWJGQkVvWW9LV25PRkVub1JBS2x5dlY3NDQyNmJJeFpqb3pxeTZELWhGWmZHQ3MyLTJjYWdBNDdKbDR0MTVUQXphT1NVai1nRE9yQw?oc=5",
+  "date": "2026-12-05T11:14:17.000Z",
+  "publisher": "ET Retail",
+  "source": "portco:mosaic-wellness",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "mosaic-wellness"
+ },
+ {
+  "id": "4d80a48bf493",
+  "firm": "kkr",
+  "title": "All You Need to Know About InCred Holdings IPO",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSC1hNTVtaXl3Y05FTWpFN0xTclZ4UWtEbzY0V2lsWXpRSE94ank4Q0RCNjJWZnN2N1BHOWpyMURUTTI4T3lyQmdPa3NxMk9INUx3SGllUC1FOEVDQ083Rnc0SkZ6RzFXX0p1LS13M3ZaV2VtejloQ0Z3eWJxQnhfYmpraE5WM2M?oc=5",
+  "date": "2026-12-05T10:34:40.000Z",
+  "publisher": "HDFC Sky",
+  "source": "portco:incred",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "incred"
+ },
+ {
+  "id": "cf9434e83ea1",
+  "firm": "eqt",
+  "title": "‘Remember the name Tufail Mattoo?’: Owaisi hits back at Dr Farooq, raises 2010 Kashmir killings",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQTVwaGZTWkk5NUJ3Z2FZQ2YzU2o5WDJGNGVJcVJfUFlITGJyMENkV1BpZVluandIVGRpU3lRZ3NBTkxqaEUzazdvanRncm5SOG1aNFcwWER2Z1VOMXJvcUNCT1BSaGNXX2Nwb1dqOU5GbEpLTDFvY0g4ZF9uX2kwZTk2VDJrNk9aV01UVjlUODlfc2wyUHA1SE5OekYtOEJDTDBOR21RNzRDbEY0ZEpwdkxNRGdsZlFiRWtNSTZDbGdKUnlYeGhDazd3bljSAdIBQVVfeXFMT2hjb1JoTi1weUMtYkNkd0lwa0hscVlKbjdnbTJ2M2FWYmpKQUh5OHN6SVlpc0NFM3FEek1Fejd5MXRSRTBPQVNfTy11Q1pQeGNNMXFWVXF4UDN2d1o5bDRuQjFWMzlQN3gycjlva1d4b1otLTlYb2x4ZmJmMFJSd0U1RE1oOGdNTFJlSEMxSW1FSkdvQ2pPa1lLN0tYSHpJcXJkYUtmTmZwb3Rfc0xRckpINHkxME9IM1FfamlFREVqM3daWV9ZY1V1enNWdzJHZWNB?oc=5",
+  "date": "2026-12-05T09:17:35.000Z",
+  "publisher": "Free Press Kashmir",
+  "source": "portco:remember",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "remember"
+ },
+ {
+  "id": "53677cc20996",
+  "firm": "kkr",
+  "title": "IPOs Next Week: ₹4,333 Crore IPO Rush as InCred, Veritas Lead 11 New Issues After RBI Rate Hike",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXNqTEZIazVLdW9RNm9IQmlFWF9pR1puS01kc3ExdGRDQ0xnNktZMl9KTkl2NFpGTUlBOVltTWFFazJGcTJFZnQxZ3dwdzJiNTc1ZlJrUFJHQ0h0eG0yUFJYYi11ZllqQ2JSVV9vdDlpTFVhSWM1RGYyS0xLekZNQmRQdHk?oc=5",
+  "date": "2026-12-05T06:23:21.000Z",
+  "publisher": "NiftyTrader",
+  "source": "portco:incred",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "incred"
+ },
+ {
+  "id": "e6811b916041",
+  "firm": "peak-xv",
+  "title": "Kedaara Capital Buys Stake In Mosaic Wellness Through Secondary Deal",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS1dWNEZMNDBiRFN6QWxZRERheHYyekMtMUFsUUE1VVZHWDFfbEhCRjJwNFVhQkJUVXFDZHFyQ3VyZ1YtS0dwOXZxcWctcjRiNlR4dXA3NmZtdUJzblkxbXU3NjZldWlrOGNlVE1xMy1qN2p4bVhNejdVRzdPdThPY2hreEVCdXp5WFBmdjRmSGlLYW50VnU0?oc=5",
+  "date": "2026-12-05T06:03:16.000Z",
+  "publisher": "Inc42",
+  "source": "portco:mosaic-wellness",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "mosaic-wellness"
+ },
+ {
+  "id": "95ed77834bd0",
+  "firm": "peak-xv",
+  "title": "Kedaara Capital Picks Up Stake In Mosaic Wellness Through Secondary Deal",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUM3aFE3cXp5NnhadmItOTNhZXFwUWFCNU90emhzVnZLaWZPbDlXWkw3ajN6eFhfejJhQklzMUs0aDF2djdJc1lfS2FYV2xKVWl6Tkpyc3JGQy1hT0dGQ1RLdHVyREVzNHFrOVpycDdacFhrMmVZUjhVZm8yT3A4MWtsMlNScl94akFmZU9LdFl1LWVVNlluNklKVDFHbmI4NHFWWVdSREpLYmUtUWtRWUtqMA?oc=5",
+  "date": "2026-12-05T05:03:36.000Z",
+  "publisher": "BW Disrupt",
+  "source": "portco:mosaic-wellness",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "mosaic-wellness"
+ },
+ {
+  "id": "bbaa9412ab74",
+  "firm": "tpg",
+  "title": "Airtel Money To Join FTSE 100 Less Than Three Months After London Listing",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG9fRzNHekY1VTVtaWxTdGJKQjJid0FKa3FWNFY2czhaY2pOVHVXeU1lYlQ4QnBockNiWm5QaURtVnlGQkQ3bVQ2QWRrd0lOelBYN2oxX0l5d0lscHNOU2Q0S1BRQ2JOVGQ5SHJSTUFIMHpOYU9xa0RxNnJWVmlIMEF6VGwzSGh4djN1SW9FcjJTVDFCTEdoWWlnZHBEU3VWZWfSAaoBQVVfeXFMT3NhV0RpaXB6bTJkNTNBdGluTWFUZ2ZTR3JmZWphcVUxNzFDZDZPb0VieUk4OVFYT3MwQl9lT09Gbm5ldlQ2TlpDWkhjTV9rMUp3TExuM1RKSXl1NlhHYWdEZEdqeHpwc180Y3hoNHBScnlwZjhxY0dpX0hpMThzb3M4QzVIeXVicGZJUmdBak5lcXBBdzA3RjRLaUYxRWJ4MzR0TFpoSHJIakE?oc=5",
+  "date": "2026-12-05T01:45:17.000Z",
+  "publisher": "Trendsnafrica",
+  "source": "portco:airtel-money",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "airtel-money"
+ },
+ {
   "id": "7621c1901ae3",
   "firm": "ta-associates",
   "title": "Viridian Therapeutics (VRDN) legal chief Tousignant sells 624 shares at $38.46 each.",
@@ -55745,6 +56155,78 @@
   "official": false,
   "firstSeen": "2026-12-04T23:36:44Z",
   "portco": "viridian-financial-group"
+ },
+ {
+  "id": "16715df65268",
+  "firm": "kkr",
+  "title": "Jio Platforms Limited (JPL.NS) valuation measures and financial statistics",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9meUxGQldkR3F2OXhTWF9XVDFkbkZ4RzZNWER0aF93YlkzQzZxdGNldDUzekhreS1YYzlfT0V4VnJIbTBWZkdyR3k2c0VtOHNNa1BPVzBXLTRPc2pBNHlGbzljMUcyTlFI?oc=5",
+  "date": "2026-12-04T21:17:51.000Z",
+  "publisher": "Yahoo Finance UK",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "2e006e1b3388",
+  "firm": "tpg",
+  "title": "Jio Platforms Limited (JPL.NS) valuation measures and financial statistics",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9meUxGQldkR3F2OXhTWF9XVDFkbkZ4RzZNWER0aF93YlkzQzZxdGNldDUzekhreS1YYzlfT0V4VnJIbTBWZkdyR3k2c0VtOHNNa1BPVzBXLTRPc2pBNHlGbzljMUcyTlFI?oc=5",
+  "date": "2026-12-04T21:17:51.000Z",
+  "publisher": "Yahoo Finance UK",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "349d71a59bbe",
+  "firm": "tpg",
+  "title": "Fractal Analytics Ltd is Rated Sell",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzBSTHpjX01JYm9TNC1sWEFYbmpobTJGTHk3M2R1c1drNWI4eXA1bndiUFNTSXEwZ3Jqb2FrYk1lMm16MTkyMTZPNEpCb25ISHMyS1FfSDRJNG8zNHJUdk8tUVh1SFV3NnZoUkZ5cTEwa3ZKNGtULUlvdW41UWNZcFloTVN2NDNXUXh3alliQ2IyMjQzYmNVSWlLX2xZUQ?oc=5",
+  "date": "2026-12-04T20:58:20.000Z",
+  "publisher": "MarketsMojo",
+  "source": "portco:fractal-analytics",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "fractal-analytics"
+ },
+ {
+  "id": "8430665ee1c0",
+  "firm": "ta-associates",
+  "title": "Fractal Analytics Ltd is Rated Sell",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZzBSTHpjX01JYm9TNC1sWEFYbmpobTJGTHk3M2R1c1drNWI4eXA1bndiUFNTSXEwZ3Jqb2FrYk1lMm16MTkyMTZPNEpCb25ISHMyS1FfSDRJNG8zNHJUdk8tUVh1SFV3NnZoUkZ5cTEwa3ZKNGtULUlvdW41UWNZcFloTVN2NDNXUXh3alliQ2IyMjQzYmNVSWlLX2xZUQ?oc=5",
+  "date": "2026-12-04T20:58:20.000Z",
+  "publisher": "MarketsMojo",
+  "source": "portco:fractal-analytics",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "fractal-analytics"
+ },
+ {
+  "id": "3df2b51b625b",
+  "firm": "kkr",
+  "title": "Jio platforms lists at Rs 1,358, commands 21% premium over IPO price",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXY3S08zelFIcDhoNFZyeWVfaWx4bUlraGJ1aUtHNUVTczZxd1dNZHRZa2NFSFVGZWIwWVF1UmQ0TXdJSVE4U0NRUjhfelJMUy02R3djMG5SN01FZi1BVUsyRWNNdFlfakRKTjdtcndEa0V0eU1TMXU2eGFIcWtWN0pyQ0RkMmpSaE5PVTQ3Z0FFbWVTQkE?oc=5",
+  "date": "2026-12-04T18:33:02.000Z",
+  "publisher": "DD News",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "e2bb4ba22132",
+  "firm": "tpg",
+  "title": "Jio platforms lists at Rs 1,358, commands 21% premium over IPO price",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcXY3S08zelFIcDhoNFZyeWVfaWx4bUlraGJ1aUtHNUVTczZxd1dNZHRZa2NFSFVGZWIwWVF1UmQ0TXdJSVE4U0NRUjhfelJMUy02R3djMG5SN01FZi1BVUsyRWNNdFlfakRKTjdtcndEa0V0eU1TMXU2eGFIcWtWN0pyQ0RkMmpSaE5PVTQ3Z0FFbWVTQkE?oc=5",
+  "date": "2026-12-04T18:33:02.000Z",
+  "publisher": "DD News",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "jio-platforms"
  },
  {
   "id": "6168f47743e3",
@@ -55821,18 +56303,6 @@
  {
   "id": "2d7d7d45cb73",
   "firm": "tpg",
-  "title": "Jio Platforms Ltd. Gets 13 Buy Ratings After $3.1 Billion IPO",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR05ELWMxdUQwLTlaelJnU2YzMzMwdy1fZ0xONHdZMWRFVGwxT1RxV3IzUl9RT0dkcWtWWFVOTVlxREwxZXlYYlNWaHlXZU5NYV9xbGtIanFIX1RqV3hnd0JRWkd1R3E2X0hSYTcwbW9JSTlKQllLWnM5bDFBbXVreThrX2hzbnEtR0RDdG1oSjV0OTNhUXFweTBEaVBKLXd5aDA4OU8xVEI?oc=5",
-  "date": "2026-12-04T13:00:39.000Z",
-  "publisher": "Multibagg AI",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-04T23:36:44Z",
-  "portco": "jio-platforms"
- },
- {
-  "id": "62695e4f95b4",
-  "firm": "kkr",
   "title": "Jio Platforms Ltd. Gets 13 Buy Ratings After $3.1 Billion IPO",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR05ELWMxdUQwLTlaelJnU2YzMzMwdy1fZ0xONHdZMWRFVGwxT1RxV3IzUl9RT0dkcWtWWFVOTVlxREwxZXlYYlNWaHlXZU5NYV9xbGtIanFIX1RqV3hnd0JRWkd1R3E2X0hSYTcwbW9JSTlKQllLWnM5bDFBbXVreThrX2hzbnEtR0RDdG1oSjV0OTNhUXFweTBEaVBKLXd5aDA4OU8xVEI?oc=5",
   "date": "2026-12-04T13:00:39.000Z",
@@ -56011,42 +56481,6 @@
   "portco": "airtel-money"
  },
  {
-  "id": "627b5b81c0b5",
-  "firm": "kkr",
-  "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV3dFXzBQMkdveVJLNHo4SWVlWHJIY3R3UTBJMEZCcHFoakVZekZTQ2FESmtVU0IxYUplNzZxMXJDMzR5UlJOY296NDJfWG1PNUk2YVIwZ1ZfS0JqcWJ2eXRNV3pvWXpmTHc1bXBJRFdqVWVPRU5ocGVwZ1BaZzRqaE9LelNkaHBZc1R5Y3lYdWdQellzMzRqVjh6amVYNllucHIyTzNNWWdnRU83eHR4eENFTkdXc0x1MmtKMkI0RlN3M204V041YklHYWZyNUFFWHUzNFdBbGFUYTRmRkFIM2tDeTdaTlpPcG1DckQyZ0ptT0tocHVGVWtMNXUxc1VRZXdhOTFjUFPSAYgCQVVfeXFMT1d3RV8wUDJHb3lSSzR6OEllZVhySGN0d1EwSTBGQnBxaGpFWXpGU0NhREprVVNCMWFKZTc2cTFyQzM0eVJSTmNvejQyX1htTzVJNmFSMGdWX0tCanFidnl0TVd6b1l6Zkx3NW1wSURXalVlT0VOaHBlcGdQWmc0amhPS3pTZGhwWXNUeWN5WHVnUHpZczM0alY4emplWDZZbnByMk8zTVlnZ0VPN3h0eHhDRU5HV3NMdTJrSjJCNEZTdzNtOFdONWJJR2FmcjVBRVh1MzRXQWxhVGE0ZkZBSDNrQ3k3Wk5aT3BtQ3JEMmdKbU9LaHB1RlVrTDV1MXNVUWV3YTkxY1BT?oc=5",
-  "date": "2026-12-04T05:49:32.000Z",
-  "publisher": "ET Telecom",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-04T23:36:44Z",
-  "portco": "jio-platforms"
- },
- {
-  "id": "7acb47a6d396",
-  "firm": "tpg",
-  "title": "Goldman Sachs, JPMorgan and other Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPV3dFXzBQMkdveVJLNHo4SWVlWHJIY3R3UTBJMEZCcHFoakVZekZTQ2FESmtVU0IxYUplNzZxMXJDMzR5UlJOY296NDJfWG1PNUk2YVIwZ1ZfS0JqcWJ2eXRNV3pvWXpmTHc1bXBJRFdqVWVPRU5ocGVwZ1BaZzRqaE9LelNkaHBZc1R5Y3lYdWdQellzMzRqVjh6amVYNllucHIyTzNNWWdnRU83eHR4eENFTkdXc0x1MmtKMkI0RlN3M204V041YklHYWZyNUFFWHUzNFdBbGFUYTRmRkFIM2tDeTdaTlpPcG1DckQyZ0ptT0tocHVGVWtMNXUxc1VRZXdhOTFjUFPSAYgCQVVfeXFMT1d3RV8wUDJHb3lSSzR6OEllZVhySGN0d1EwSTBGQnBxaGpFWXpGU0NhREprVVNCMWFKZTc2cTFyQzM0eVJSTmNvejQyX1htTzVJNmFSMGdWX0tCanFidnl0TVd6b1l6Zkx3NW1wSURXalVlT0VOaHBlcGdQWmc0amhPS3pTZGhwWXNUeWN5WHVnUHpZczM0alY4emplWDZZbnByMk8zTVlnZ0VPN3h0eHhDRU5HV3NMdTJrSjJCNEZTdzNtOFdONWJJR2FmcjVBRVh1MzRXQWxhVGE0ZkZBSDNrQ3k3Wk5aT3BtQ3JEMmdKbU9LaHB1RlVrTDV1MXNVUWV3YTkxY1BT?oc=5",
-  "date": "2026-12-04T05:49:32.000Z",
-  "publisher": "ET Telecom",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-04T23:36:44Z",
-  "portco": "jio-platforms"
- },
- {
-  "id": "4abc3a1c0050",
-  "firm": "tpg",
-  "title": "Wall Street banks see more upside in Jio Platforms after its bumper IPO",
-  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGlZd1lTeGJIdUUybXlaTFFFVVBPRlN6R2NlYnNkaGFUMDAxajRYdXBZWXJxZXMwOW02VzJSNHZnZVFsUlJnaFlLcTYwZU9aYXozZ3RiX2lPbVJMN1lMMlk3ZVB4RS1YbERsd05SUFk2ZjU4QmVONjFucHVmdFdkU2x2M2RvbkFmN21GREx5V2x1NkhzZW5sZE5jVjFXbWhUM1NoZTFUWFExNmNneFJocEJFeHJTOVZyVjFpOXVBUkRSUkpaNnRKTGNfQTdZbEd0V1hXMHFyRktJdjZD0gHcAUFVX3lxTE5oaVl3WVN4Ykh1RTJteVpMUUVVUE9GU3pHY2Vic2RoYVQwMDFqNFh1cFlZcnFlczA5bTZXMlI0dmdlUWxSUmdoWUtxNjBlT1phejNndGJfaU9tUkw3WUwyWTdlUHhFLVhsRGx3TlJQWTZmNThCZU42MW5wdWZ0V2RTbHYzZG9uQWY3bUZETHlXbHU2SHNlbmxkTmNWMVdtaFQzU2hlMVRYUTE2Y2d4UmhwQkV4clM5VnJWMWk5dUFSRFJSSlo2dEpMY19BN1lsR3RXWFcwcXJGS0l2NkM?oc=5",
-  "date": "2026-12-04T05:48:53.000Z",
-  "publisher": "Business Standard",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-04T23:36:44Z",
-  "portco": "jio-platforms"
- },
- {
   "id": "0647b7f9b57d",
   "firm": "tpg",
   "title": "Airtel Money to join the FTSE 100 on December 21, two months after its London listing",
@@ -56167,6 +56601,18 @@
   "portco": "vinted"
  },
  {
+  "id": "0e1bc5ec9f39",
+  "firm": "ta-associates",
+  "title": "Galaxy Payroll Faces Nasdaq Minimum-Bid Warning",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbmhGQ3p5VFF3bWpLTGVwZWp5UFdNdWktV0gyal9aQWZadnJQWWdPTDRZRnp4YXc2cnRaQ3RLcWl6N1dvdlBoMzFaWVp2cURIUG9UaExBOEd4XzdNU1hadkZXR1kxWDNvcmIzZk5zRGMwRm1sWUdTRllvbmZvOVcxbHFhNA?oc=5",
+  "date": "2026-12-03T22:34:51.000Z",
+  "publisher": "Briefs Finance",
+  "source": "portco:payroll-inc",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "payroll-inc"
+ },
+ {
   "id": "0a6b123ba463",
   "firm": "eqt",
   "title": "Man Buys Jeans On Vinted, Opens Package Only To Discover Nasty Surprise",
@@ -56177,18 +56623,6 @@
   "official": false,
   "firstSeen": "2026-12-03T23:36:37Z",
   "portco": "vinted"
- },
- {
-  "id": "47e4fa0358c1",
-  "firm": "kkr",
-  "title": "Incred Holdings IPO Price Band Set At 123-130 Rupees Per Share - Newspaper Ad",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRW5tdi1VTzcwejZxTTFZWTk3RU9salNETTh6TVhTZnJYbkIwS2JKTXZOVUx6MGpIUmdmVTNsNXRqQVRLZ0loTE9PWU50LW5tYkwzX0lyNzNZekpicWtEdTNRdmwybWZJQk9KejFwUG9PdVR3cnNia013THFTQXNNMnRMaWc5Z0d2R0RuUzZpYnJYSFpaRjZvaWVCWklLM3VCck9QRVZCVUFFN2d1QlFGUFVMNU95RTdxdVBQS3htSWFRY1JCdW9jRElEalZ6c3VCaDBlWUNrVHFVNjBHSFE?oc=5",
-  "date": "2026-12-03T22:14:11.000Z",
-  "publisher": "TradingView",
-  "source": "portco:incred",
-  "official": false,
-  "firstSeen": "2026-12-03T23:36:37Z",
-  "portco": "incred"
  },
  {
   "id": "6129059c2298",
@@ -56249,18 +56683,6 @@
   "official": false,
   "firstSeen": "2026-12-03T23:36:37Z",
   "portco": "nord-security"
- },
- {
-  "id": "344f23dee261",
-  "firm": "kkr",
-  "title": "InCred Holdings IPO to open on December 9: Here's everything you need to know",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR1dCOEg0RHVFeWFlQ0hicXZ4cjAyZEEzZldWQVVFZ01nNjlMblp1a05tQ1NhaTRPZmhuM0oxOEF4dWU2NDFwQUdHZXNnUGxTYnIzVS1tMXJiR1pnbFNUMC1pTy1wMU1DakVXclFKbGwyUmItbVRvamZWdGhyNkVnUFVZUE1GdmRMWVFWa1lMNVBteGltdFYyZ0JXYUViTVR0X09ENmF0aXhQNUpjbl9zdFh0MnMyb3N1bGhkT0VYTlBna0xBS3JGOEMydzM4S180dU1oNU9EaG8yZlRnQjRuONIB5gFBVV95cUxPNEhSMl93Zmw0d19YaFRnOXR2ZHdqMEZXbjRaU2RJZVFOaEY5QjY2SEVpQTNnNl9PbVN6bHREdXZ1blBPVlVGQ04xVTByZEN2VHdPVHhxR05NelhLclNHT3RJcEY2bnQ4ZHo0MEhISEg0UWpacHB3emFhZi11dmc5UU5fZE96UzRndmVRTW5nTVBxUTE2eDJVRHA5T1UtNk1oUnhhek1NUUk1LUoxY2o5RGVxY3JSZGlIdFdRV1F0aXpCWGt2dUtOb2ZQYkZvYzVmaThpV2FNYkRUdjRLdUFQem1HLVItQQ?oc=5",
-  "date": "2026-12-03T14:03:58.000Z",
-  "publisher": "The Economic Times",
-  "source": "portco:incred",
-  "official": false,
-  "firstSeen": "2026-12-03T23:36:37Z",
-  "portco": "incred"
  },
  {
   "id": "3748f9453453",
@@ -56357,18 +56779,6 @@
   "official": false,
   "firstSeen": "2026-12-03T23:36:37Z",
   "portco": "betashares"
- },
- {
-  "id": "a221d90ae2fc",
-  "firm": "tpg",
-  "title": "Airtel Money to Join FTSE 100 within Three Months of London Listing",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOUVTR3RXc2s5bVpzcmxEakY3S0NNeFA5M255NlJObGYxdUdONGRFUVVwWDBmc1J2N01FSUVUYmROZGREdlJxVS1feDNJV2NEVVU4V1EwbW9QZHFNc2t3QzFqLTJVWEpjTnljS2pVWUpic0VIZzJOeXhSZ25ER2JNeHVfNTg1emNJZlZrdjNjb1ZmMGJE?oc=5",
-  "date": "2026-12-03T07:51:28.000Z",
-  "publisher": "Techeconomy",
-  "source": "portco:airtel-money",
-  "official": false,
-  "firstSeen": "2026-12-03T23:36:37Z",
-  "portco": "airtel-money"
  },
  {
   "id": "2f687c9220be",
@@ -56707,18 +57117,6 @@
   "portco": "insilico-medicine"
  },
  {
-  "id": "7c5efc6285f3",
-  "firm": "ta-associates",
-  "title": "ReadyTech (ASX:RDY) Shares Rise as Payroll Services Sale Sharpens Software Focus",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUUMwdkFPLThpSXFPWTN0bF9mTlZTRHFlc0RydkpMVTQ3RE9TMXJaekFQckRhWGhlY2FlTDNFaGlvVVhwOEViQUN1QUhJQzByTHBGN1ZYZU9JOWFJS0JKZmxZaVF1a0JqdGdvcVZkTVpTT0V0MzZ5MG9keHlseGU1d0tWQldWSUExX1FmRU1qT2NCQS12VG1idmRUZ3ZkNUVmcHQzNjRNS2hmeW5BcTlwM0xwYUFJdGM?oc=5",
-  "date": "2026-12-02T04:48:00.000Z",
-  "publisher": "Kalkine",
-  "source": "portco:payroll-inc",
-  "official": false,
-  "firstSeen": "2026-12-02T23:37:02Z",
-  "portco": "payroll-inc"
- },
- {
   "id": "d3924c5a57b6",
   "firm": "tpg",
   "title": "Kakao shares joint PoC results with nine startups, seeks commercialisation and investment links",
@@ -56825,6 +57223,18 @@
   "official": false,
   "firstSeen": "2026-12-01T23:36:36Z",
   "portco": "tata-technologies"
+ },
+ {
+  "id": "9fc65718e457",
+  "firm": "tpg",
+  "title": "Equity Trustees signs super trustee exit deal",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMF80aWhpZnE4MFVEY2dDR1VyV3R1SGM2ajRiWlo2cENHcFpLam9vdU5hQkxUbHh6WDBVRjVuNFo1ZzY2UEZTX21mWG5fN2NVbS00b3psQWE0aDZHQkh2UFJFQ0RocENBdEtpR1N4VUVlZVN4YmtJOVd4TmR5dVZUQWktb3dwUQ?oc=5",
+  "date": "2026-12-01T06:16:07.000Z",
+  "publisher": "InvestorDaily",
+  "source": "portco:equity-trustees",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "equity-trustees"
  },
  {
   "id": "aa2903d8f628",
@@ -57017,18 +57427,6 @@
   "official": false,
   "firstSeen": "2026-12-02T23:37:02Z",
   "portco": "betashares"
- },
- {
-  "id": "07e70b0aaad2",
-  "firm": "eqt",
-  "title": "Warren Buffett’s $10 Billion Mistake Is a Lesson Today’s AI Investors Should Remember",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTJvOWNTR2ZBZExraXdkbklRNW9GcVF6ZnNvMHBsa3ZKYk1jS0ptNm5halZkLV85ZTQ5Y3MtcTB1OFhsb3N1Z3duel9pX0d2SkV1dGpabkdodXJPaGdLTmZqYzVmR0YwdXhnTTZTWng4NFdULWI4akJuQmVPTjh0dzdKYk9VRlZJSnE2VndkQW1XM2t6VEJHeVVrSDJ2Znp2aE4tR1p1Yk5tUVpqbC1RMFQzZEVWTUtGNFlnZFVyeTNVQzZq?oc=5",
-  "date": "2026-11-30T12:12:00.000Z",
-  "publisher": "24/7 Wall St.",
-  "source": "portco:remember",
-  "official": false,
-  "firstSeen": "2026-11-30T23:36:55Z",
-  "portco": "remember"
  },
  {
   "id": "45a592d457bd",
@@ -57571,6 +57969,18 @@
   "portco": "circles"
  },
  {
+  "id": "8c8fe5e58de0",
+  "firm": "warburg-pincus",
+  "title": "StarHub to merge with M1 by mid-2027, set to acquire Circles.Life Singapore",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NeUlvMnVnQjZXR1BZYnBaVXR5cGI4SFZUWE04RF9LX0lNRHplSXZFRVpZNVRUWTdrNmRhWG5iRmJoMVZMMVJQaVZqZzVRdDNLZnB3R1VqVdIBXEFVX3lxTE5IT3pZUElYZUpaSWEtWmozcTFzd2NibFZCck1jUzB1OEN4cDA3UlZoZ280SFpkaDlJWHpGNW1KaU9qdXpOV3JvZkhNTkNQMXI3ekFtbHNNbkpreHZh?oc=5",
+  "date": "2026-11-24T08:38:00.000Z",
+  "publisher": "Must Share News",
+  "source": "portco:circles",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "circles"
+ },
+ {
   "id": "1b3bb2e5c848",
   "firm": "warburg-pincus",
   "title": "StarHub set to merge with M1 by mid-2027; will acquire Circles.Life in separate deal",
@@ -57605,18 +58015,6 @@
   "official": false,
   "firstSeen": "2026-11-24T23:37:10Z",
   "portco": "ags-health"
- },
- {
-  "id": "881f28ec6d61",
-  "firm": "warburg-pincus",
-  "title": "StarHub to merge with M1, exercises call option to acquire Circles.Life Singapore",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWWRZZFFRRlJXVUV0bGJXbmJ2MlNMbmRueVVNYlVKSVpTMWpCY2Zkb1JsSVFycnFiS2t1SU9zYmRLTTJCby1MRDQ5OG16a1FCUHQ5UWdNamJiaW1LY1llb1JkQ21YWnlOMTRBWnFIbkEyN2NmSXluR3dBUzVHR3E0S21MMHNSY2pkRlhOc2FfM3I1Y3lvdmQ0STdHVElHVTFFSXJ1dE5UQWlmeU5uSk5RRlM3WjFFNmM3?oc=5",
-  "date": "2026-11-24T05:54:27.000Z",
-  "publisher": "Frontier Enterprise",
-  "source": "portco:circles",
-  "official": false,
-  "firstSeen": "2026-11-24T23:37:10Z",
-  "portco": "circles"
  },
  {
   "id": "db34e0a7fd7d",
@@ -57991,18 +58389,6 @@
   "portco": "fractal-analytics"
  },
  {
-  "id": "c92865760234",
-  "firm": "tpg",
-  "title": "Fractal Analytics: The AI Opportunity Is Expanding; So Is the Investment Cost",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTM5TlV3OFpZMGFRbURwMmowZFZ2aFBKSUZnZTFDd3Y3TERkYmNtWjdiYkhNU0lPNFZCWEgtVFh4YVktSV9TcnB4Y3JZdzNySHdUQzhBb010OVNwYTJtQjNGVlhpbmt1cTd3YXdzaGlzMDNvM3djaVhIQlBnY3Z5RElEN0lTQnFIdzVuNzFweVotc3FFaThpalBPTTMxampDWkd0Z3pYSGtNU0YtZmdWclJSdnVpZE5WcjhB?oc=5",
-  "date": "2026-11-19T09:44:02.000Z",
-  "publisher": "Moneylife",
-  "source": "portco:fractal-analytics",
-  "official": false,
-  "firstSeen": "2026-11-19T23:37:19Z",
-  "portco": "fractal-analytics"
- },
- {
   "id": "9f6e3e214110",
   "firm": "peak-xv",
   "title": "Paytm, Pine Labs & MobiKwik Fall: Why Are Payment Gateway Stocks Facing Heavy Selling?",
@@ -58073,18 +58459,6 @@
   "official": false,
   "firstSeen": "2026-11-19T23:37:19Z",
   "portco": "craigs-investment-partners"
- },
- {
-  "id": "2cd4679186fc",
-  "firm": "ta-associates",
-  "title": "Fractal Analytics targets 20-25 startups in healthcare and AI amid acquisition surge",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDQ4dXhFcmh6NW00M1BOY3JmNl9TZkR6TW1VRlBrWVVHNm5oNFdmSVIxcGpucVVhYWFQLWRhRkREaThQak1YUFcwRnplVEV6Q0NvWmNqUXVPQ19hcmEzSkJ1Nmd4VWtqV1RiRGJHakp2TVlYaTlpdFJ6Nm9IbTBEdHEtckxLckZhbXFKX1FOZzZPWmRJdndTRnowd2xMV0d0dUYza3N6RFU4QTY3aDYtaA?oc=5",
-  "date": "2026-11-18T12:17:36.000Z",
-  "publisher": "Flipit Money",
-  "source": "portco:fractal-analytics",
-  "official": false,
-  "firstSeen": "2026-11-20T23:37:12Z",
-  "portco": "fractal-analytics"
  },
  {
   "id": "2c654aad3975",
@@ -61963,6 +62337,18 @@
   "portco": "premialab"
  },
  {
+  "id": "f9679097b809",
+  "firm": "peak-xv",
+  "title": "CCPA Fines Just Dial ₹10 Lakh for Listing Explosive Ammonium Nitrate",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMmtaSUNkT3djaWxzWjZuX2I5WU9OVFhqYnBBMk93dDM1bDdkX3BXT3VYc3FrajVsRmNSdUVWaTc5dkdXaVpzQUNtRGhDZkh4RnRLYng1SldxY0tQQVphWjZaNm9sVFRxTnVDRE5qd2Q2Y0FNWG9qWVI1dHp5c3JTWDJMWklMSmhhRkpXb2RvTnhEODcxZ2V6LXRSLWgxWlZrSHRJZTI3S0xyTk93OFFfQ215bTV1UFRYU3FZ0gHAAUFVX3lxTFBtejJtSFR0aUxkZlJsazFNckRDUTdXRGtGdk0weEFrNUdleXVoN21CWUc5ak1xYW40eVNnc0g3cnBCM1VnMVZtd082MGxjVVlEZGRtc3NhalF1Z05aaTF4SGRtZTFwSlpNU29YTTZDZEVsZ2d6UWRPZjhvUzNRR2JVZjlLOTBwdEFWN2RwRmNIOERaM2hNWnJKSzhVd1FpMnQ4WGZGSFdFV1JpcVVhRTNmdnFCMGJ0dTgxTWFZOS1aZA?oc=5",
+  "date": "2026-10-30T07:00:00.000Z",
+  "publisher": "Rediff MoneyWiz",
+  "source": "portco:just-dial",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "just-dial"
+ },
+ {
   "id": "fabf948e2dd8",
   "firm": "kkr",
   "title": "Butn extends MYOB invoice financing agreement to 2027",
@@ -62237,18 +62623,6 @@
   "official": false,
   "firstSeen": "2026-10-29T23:38:50.968Z",
   "portco": "infinx"
- },
- {
-  "id": "a54fbf007b98",
-  "firm": "peak-xv",
-  "title": "CCPA fines Just Dial Rs.10 lakh for listing sellers of explosive ammonium nitrate",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMjN2Q3RzMm5jaEdMdHJORG5jbk9hcG53Y01EdTMydkI0YTVSWWg3dHJTWmNFTWtvcFZiTWE2Zy1xZnJ5aUVIYmJBMGdXTkppR3llcGlkRFFUQkp4YnRFZ29YY2xfakRqYkkydmVwY2I2WjdILUxnTGs0eFNjQmYwQW5qZTVqN1VlaGgtbC1jS1oxV3lRaVBYRWNZWUx3VWJQWmxmRkpkQktkaGJVYWNFdGswOUFtQWdUaU8tRUduZnpRTmVlVG5iMndhZnhtcUloaU9WNw?oc=5",
-  "date": "2026-10-29T07:00:00.000Z",
-  "publisher": "TradingView",
-  "source": "portco:just-dial",
-  "official": false,
-  "firstSeen": "2026-11-23T23:36:45Z",
-  "portco": "just-dial"
  },
  {
   "id": "dba18953e54e",
@@ -63917,18 +64291,6 @@
   "official": false,
   "firstSeen": "2026-10-26T23:37:51.028Z",
   "portco": "infoblox"
- },
- {
-  "id": "b29b04f14c79",
-  "firm": "tpg",
-  "title": "Equity Trustees Transitions Loftus Peak Global Disruption Active ETF to External Market Making from 19 October 2026",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNLUcweXB2VHpBX0V0NVJKYmd5QnlpVWQ2UXh1OXJwNXNYX2J2WlNXRW1OM19qb09PcVJpTEhLdUhmelZIVWpEdDFJZkFTUkxFV0NHeTFJamxyb2tEQUQ5RGlTdGRJQnJjRUxSLTVDNm5tRS1PaVBBMmxCcHlYZEhYdHFHcXdmRmtrNXJ3blA3b1lzRUxIYzBMX0I0RDNRbnhHbnd1dnEzYzFtSjlvRzBjd2RnTlAxSGZ6cGxfeFc1NWNtRGFTeUhMeU5kamZGVVk1VENCWmdObldmVGNzVUstMWdBX2pSU3RaeWR0SU1n?oc=5",
-  "date": "2026-10-14T07:00:00.000Z",
-  "publisher": "Kalkine",
-  "source": "portco:equity-trustees",
-  "official": false,
-  "firstSeen": "2026-11-02T23:38:36.994Z",
-  "portco": "equity-trustees"
  },
  {
   "id": "cfee6d9a2791",
@@ -66427,18 +66789,6 @@
   "portco": "viatel-technology-group"
  },
  {
-  "id": "401a5a465536",
-  "firm": "peak-xv",
-  "title": "How Much Did Mosaic Wellness Raise? Funding & Key Investors",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLb3BxUlh0ck52a1hoeFhlcDVJRHpzaDRkd2VjZ2hHdlhiVFRsYldQVDVLaXJDaUI0UXdSeXlxRENFU2tFMU8taXl0ZVRNWDNNZVlQX1JkaWpDbjZWcTFLamdR?oc=5",
-  "date": "2026-09-02T07:00:00.000Z",
-  "publisher": "Clay",
-  "source": "portco:mosaic-wellness",
-  "official": false,
-  "firstSeen": "2026-11-05T23:37:14Z",
-  "portco": "mosaic-wellness"
- },
- {
   "id": "572a176c4ca2",
   "firm": "affinity-equity",
   "title": "ScotPac appoints new CEO",
@@ -67171,18 +67521,6 @@
   "portco": "10-minute-school"
  },
  {
-  "id": "29c5fb96d88a",
-  "firm": "warburg-pincus",
-  "title": "Infoblox Completes Kentik Acquisition to Bring Together Authoritative DNS, Asset Visibility and Real-Time Network Intelligence",
-  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnFtM19iNkJVbFYzT0NpSmFLdzBaNi1vRXQwTW9pR1JoUm1rOG03MHp6UmI0N2tQLVFnN3FYQ1RicGZhN3NwdERzR0xYQTNDQTA1M3BaOU13N0x4cllxazNwa0tIbkZXUGdwVGdlTlNUMWpqQjZKZ2JKZExrSkVRY0JHNVpiN19nWDEzVE40WlNROVgxQWtidmZaUHptU2VoMGRHTFBxOTBFYWM?oc=5",
-  "date": "2026-08-06T07:00:00.000Z",
-  "publisher": "Yahoo Finance",
-  "source": "portco:infoblox",
-  "official": false,
-  "firstSeen": "2026-10-26T23:37:51.028Z",
-  "portco": "infoblox"
- },
- {
   "id": "4f26bd898d3b",
   "firm": "peak-xv",
   "title": "Lighthouse Canton closes Rs 105 crore private credit investment in Emerald Leisures Limited",
@@ -67529,6 +67867,18 @@
   "official": false,
   "firstSeen": "2026-11-02T23:38:36.994Z",
   "portco": "m-daq"
+ },
+ {
+  "id": "c2f6eca5fbdd",
+  "firm": "brookfield",
+  "title": "Buy, Sell or Hold: JM Financial initiates coverage on IndoStar Capital Finance; Emkay maintains Accumulate",
+  "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNdFBjNHZwZVEtM2dJN3l4dUVkVHN0QkVtNnctZDkxNlRxSThGZ3hfNjM5a0IyRU14TW1Cd2ZXN0EyOTdJcl9lWUs5RTQ5a2NDQzVCSldlMGYzVm5EN3I1elVEMDhfOXBVbTN3dW9YX2E4bFRNYjk0dHFMY295VXVLVHFuQW5XWGJGcmVLNG9vVDZWTTJWc2FRMWl5bElqQnFFVUxaaGFZQXBYXzZPU1hJZXlrbV9NdmM2UXd6azVJdTA0UkN5QUIxNEMtaXJRTk1mN1JHY1VmaHowcmNtdUk2WVo2c0JrRE9lTHg4M041MENYdUdrQ3hNdVRwZzkwc2k3azhuR3FEeEcydW5NOVNOY0VGUDZLd9IBmwJBVV95cUxQTEQ2Ulp5UEhtMTZLUFlfdnNVaGpIb0tXTDFoSVJZbGlUMXNvN051bWdpeXUyZW1uZ18wMjNpUHhER3dQOE1yaV9zUHZ2TUpVMnVHS0h0OTE2LUNTazZXa0RILTJYRzh6UWZRbDBUTkhfNEFyazlfZTVxOEhIamhRSFdXSWs2NDFaMkpCQTVTeWpVUUdjQjh0RDF2VkdaQkM5YU1ONkhlTjZLUjlzUmpoWVFZT1VpTG9DSUp4dW03QXBIckRfLUg4MmtDWkhtNjdSUVA1Nzgwd2gtWDBTTlJFZFRlb3VDVmR1VGZWbVNZRndrT2lldXJCWXVDR3pFZ3lOOWNtajJGNTh5TDRSNWdFWWRBaHRBVUR1OGlB?oc=5",
+  "date": "2026-07-13T07:00:00.000Z",
+  "publisher": "The Economic Times",
+  "source": "portco:indostar-capital-finance",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "indostar-capital-finance"
  },
  {
   "id": "321af71378f2",
@@ -68575,18 +68925,6 @@
   "portco": "horizon-robotics"
  },
  {
-  "id": "ef068ba014aa",
-  "firm": "peak-xv",
-  "title": "Mosaic Wellness Raises Rs 200 Crore from 360 ONE Asset to Expand Consumer Health Platform",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXVGaXc1NjdTT2xtRnJIVk5iN0pzZlV1RHg0VHowaUIycWVuZ3ZJNERzUnBGYkMtTVhQTkFZbzcwZUsyeEZ0M29GY2gxNDdiU2hPbnlpNnVyTUwxd1FjTHRTUl9Ldy1yVVk4QU9iWmgyeHRiTHg1ZUhZM0g0dUFIanJPUGoyczlfSGF0ZHRGVEZ2NERGSmxuWGFkaW5DdTBSWFFDaGNXcWhNQzBFaWFYaGpZaTRaU2xIN2F6OGxWdmNGZWtJd2R0Q1lB?oc=5",
-  "date": "2026-03-14T07:00:00.000Z",
-  "publisher": "Indian Startup Times",
-  "source": "portco:mosaic-wellness",
-  "official": false,
-  "firstSeen": "2026-11-05T23:37:14Z",
-  "portco": "mosaic-wellness"
- },
- {
   "id": "16c0f35b9169",
   "firm": "openspace",
   "title": "Kredivo ramps up consumer lending push",
@@ -68597,18 +68935,6 @@
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z",
   "portco": "kredivo"
- },
- {
-  "id": "486c3757a1a7",
-  "firm": "peak-xv",
-  "title": "360 ONE Asset Invests INR 200 Cr in Mosaic Wellness; Spring Marketing Capital Partially Exits",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPR0F6Y0RuOG9zRnhJUVQ2Q0N4RmFYRldLdlhtWFBST194cDJTX19Pd09raGpwaGRnMlpVQW5Ka3gyd2hGd2RRY2YyRThwRDBJVWpNTnk0bmdXWElFYzFRTjhHZHVsZ1dZRDRNdDh5SlQwRXZxa09zRGxhZDMtdDdtLTBLV0lZSXNiVXdaOC1vRmtBSTkwSGlxUGhpRi1KY1FaN0MyLUxFVEJZYks5YzQzVFhhOTl2bmgteG9PaXhEWmMyV0hnMVE2UnE3ZXZ0Wi1uTUZZV0tMM0V6V29oTUE?oc=5",
-  "date": "2026-03-13T07:00:00.000Z",
-  "publisher": "Entrepreneur India",
-  "source": "portco:mosaic-wellness",
-  "official": false,
-  "firstSeen": "2026-11-05T23:37:14Z",
-  "portco": "mosaic-wellness"
  },
  {
   "id": "9e1188a75a44",
@@ -69029,6 +69355,18 @@
   "official": false,
   "firstSeen": "2026-10-09T23:37:40.680Z",
   "portco": "cardekho-sea"
+ },
+ {
+  "id": "92de9806abe7",
+  "firm": "eqt",
+  "title": "Horizon Robotics' (HKG:9660) Largest Shareholders Are Individual Investors With 52% Ownership, Institutions Own 24%",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUFdic1VLN1ZjejlvVGtQQ2xWUTVYOUl4YnNrZm5HYmpHeXdyX1czbXlTS0xaMEJWMnFQR0p5aFNZLUI5dUNFOHprODM2dGQ0VTJSSWFFeHhNRTctR3EwMWdrNFRfODBYVWNwRklKMGNrODIzX1VmY2Y3MUpZcVRqOXRNdUJJSy1PVkNBTnNNQTJ0R0lodnVtemNYX0xRd3FKMlVOM1UyVmFNSDFLdGpnRU5ta2NnWEdGT2c?oc=5",
+  "date": "2026-01-19T08:00:00.000Z",
+  "publisher": "Moomoo",
+  "source": "portco:horizon-robotics",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "horizon-robotics"
  },
  {
   "id": "5b1e1125dae9",
@@ -69463,18 +69801,6 @@
   "portco": "onfinance-ai"
  },
  {
-  "id": "350d64d5be78",
-  "firm": "eqt",
-  "title": "China's Horizon Robotics raises $821 million in Hong Kong top-up share placement",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTGQwWDFUZk1mUExPVzYwV1dYZ0lPMm4yci1RUUtoNUdIODRTZWRQbUxMVlgzVHhsX0lGSWttOUYxZUtUcUdZbmRpZ1JNM2o4NFo2MEw3ZkcwTFhLUWpMWjExR3N0VTZRdzY2a3U2YlVLaDhHdzJmWHVZVTFLdkgyQjgydEtHdkMyWUJjTGNRMnJJeGxPal9fVmd4bk9hbGFFb1lhOEp3WUxsdHpJTy1NblhWN2hKQ2xvV3pKMjFna3UyZFY0RWtnVFBB?oc=5",
-  "date": "2025-09-25T07:00:00.000Z",
-  "publisher": "Reuters",
-  "source": "portco:horizon-robotics",
-  "official": false,
-  "firstSeen": "2026-11-30T23:36:55Z",
-  "portco": "horizon-robotics"
- },
- {
   "id": "b8f37be91008",
   "firm": "peak-xv",
   "title": "FinTech firm OnFinance AI secures $4.2m Pre-Series A",
@@ -69641,18 +69967,6 @@
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z",
   "portco": "infinity-fincorp-solutions"
- },
- {
-  "id": "f0fa0ebaf419",
-  "firm": "brookfield",
-  "title": "IndoStar sells housing finance subsidiary to EQT for Rs 1,705.95 crore",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTXJ1bmdRVVJxb1FsemxvUERMYjVod2JaQXNjWUpzQVZZOGViVFVSV3N6V0lyU0sycDd5bnFBUnRRZGVmSnNRempQd0NCVmxkZGxUTGZlQ3lEbVlkTHBOVlFZbGltRm9KYlVqOG85MnR4YmtVSEFoUm9kMk1VTlEzc0Q5anh0SXNFYTFoNzVnNDlma0ZXODZIS3BHcnNYTm9XbEk5S3lzbDN2S1JEcmFZbFJ5eFpMMWdIMWkwanNwUGNOczVZSkczMWxzdDdSZ2lyVXBR0gHYAUFVX3lxTE9fSlhZeTZQTkpiTG52M0t0RV92cEphWkdQOU5fZ3dRUVhEVm8wc2tuRi1RLUFySXgzQnNkRWluOWtCMmVJTEh6cjhWTW84SWQ0UUQ3YmFCaVhuOWxpc2FzMHY5QjVXdjNfbXZxYjFlRi11dmpsa1ZsUUlqNHdzX1EyOTR3bjJyb2JBQlo2UkNwUFJBWFBFOGZWMDVVY3lGanJxM3RELWlLZTBwWi12OVVtUTlrNXh2SjJzV0NqUl91VUFHLUcySDNEczJGZUZ4dkdKUEp6S2hXZA?oc=5",
-  "date": "2025-07-18T07:00:00.000Z",
-  "publisher": "bfsi.economictimes.indiatimes.com",
-  "source": "portco:indostar-capital-finance",
-  "official": false,
-  "firstSeen": "2026-11-22T23:37:10Z",
-  "portco": "indostar-capital-finance"
  },
  {
   "id": "1b36156fca7b",
@@ -70001,6 +70315,18 @@
   "official": false,
   "firstSeen": "2026-11-21T23:36:58Z",
   "portco": "infina"
+ },
+ {
+  "id": "209b50889ea3",
+  "firm": "peak-xv",
+  "title": "ICYMI fintech funding round-up: Sokin, Cedar Money, Ambak, and more",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb09aLXRseHlMMnNIZnNCaUNuTnVtRXhNa2JFdDdLUlFMbkJ6Qm8wTnZ4N01ORndMeUt5Q0RmN0Q3T3R2RDlrOTZ3dUZibXdtQ0VsXzZNYkJkeENaYkxxVHBZd2tUS0Zqb1ZCU19KUFNwZ0FuTUdzWENNTXVmNlBXdU9LTTMwNkN6S1k3N1ZFdlVNSGF0SzVQbU9ULXdYSFQ0V3FqT0t5c1B5SnNqb3d3WmVXaG53WFV6ZWc?oc=5",
+  "date": "2025-03-26T12:50:39.000Z",
+  "publisher": "FinTech Futures",
+  "source": "portco:ambak",
+  "official": false,
+  "firstSeen": "2026-12-05T23:36:36Z",
+  "portco": "ambak"
  },
  {
   "id": "90fbae672aed",
