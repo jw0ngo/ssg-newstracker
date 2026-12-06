@@ -537,6 +537,12 @@
   "move": "Monitor for PE/infra approaches; prepare a NaaS architecture, churn and AI-interconnect workload DD framework.",
   "signals": [
    {
+    "date": "2026-11-30",
+    "publisher": "Business Wire",
+    "title": "Megaport To Acquire Aryaka Networks, Extending Its Platform Further Into The Enterprise Edge",
+    "url": "https://www.businesswire.com/news/home/20261130836356/en/Megaport-To-Acquire-Aryaka-Networks-Extending-Its-Platform-Further-Into-The-Enterprise-Edge"
+   },
+   {
     "date": "2026-10-01",
     "publisher": "Motley Fool Australia",
     "title": "How high does Macquarie think Megaport shares will go?",
@@ -565,13 +571,20 @@
   "hq": "Australia",
   "listed": "",
   "apac": true,
-  "live": true,
+  "live": false,
   "ownership": "pe",
   "owner": "Quadrant Private Equity",
   "ownerSince": "",
-  "why": "Quadrant-owned Australian home-care platform back on the block for a second time in 2026; direct comparable to Navis's Caring Group and a tech-enabled care-services asset where SSG's platform/rostering/compliance-tech diligence applies.",
+  "why": "ACQUIRED: Australian Unity completed its acquisition of myHomecare Group from Quadrant on 28 March 2024 (reported A$285m), so the 'second attempt to sell' process this entry was built on has already closed. Quadrant-owned Australian home-care platform back on the block for a second time in 2026; direct comparable to Navis's Caring Group and a tech-enabled care-services asset where SSG's platform/rostering/compliance-tech diligence applies.",
   "move": "Request Quadrant's process timetable via advisers; build a Caring Group vs myHomecare tech benchmark now (care-management system, workforce app, NDIS/Support-at-Home compliance).",
-  "signals": [],
+  "signals": [
+   {
+    "date": "2024-03-28",
+    "publisher": "Australian Unity",
+    "title": "Australian Unity Completes Acquisition of myHomecare Group",
+    "url": "https://www.australianunity.com.au/media-centre/news-and-media/au-completes-myhomecare-acquisition"
+   }
+  ],
   "firstSeen": "2026-10-06T00:58:19Z"
  },
  {
@@ -780,13 +793,19 @@
   "hq": "Sydney",
   "listed": "",
   "apac": true,
-  "live": false,
+  "live": true,
   "ownership": "pe",
   "owner": "Silver Lake",
   "ownerSince": "2020-01-31",
   "why": "Ticketing and live-entertainment marketplace, bought by Silver Lake for US$1.3bn. Lost the Melbourne Park contract to AXS in April and is cutting jobs; the company denies a sale but the market expects Silver Lake to bring in a strategic investor. Six years in, under pressure, is where a minority or full secondary gets done.",
   "move": "Watch. Any entrant would want a ticketing-platform and contract-retention read before pricing it.",
   "signals": [
+   {
+    "date": "2026-11-16",
+    "publisher": "VCPost",
+    "title": "Silver Lake Reportedly Explores Sale of Ticketek Owner TEG at A$1.5 Billion as Losses and Debt Mount",
+    "url": "https://www.vcpost.com/articles/130956/20261116/silver-lake-reportedly-explores-sale-ticketek-owner-teg-15-billion-losses-debt-mount.htm"
+   },
    {
     "date": "2026-07-02",
     "publisher": "People Matters",

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T23:36:36Z",
+ "at": "2026-12-06T23:36:29Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 16680,
- "candidates": 325,
+ "archived": 16735,
+ "candidates": 326,
  "fromSignals": 33,
  "boltons": [
   {
@@ -400,7 +400,7 @@
    "stage": "signed"
   },
   {
-   "n": 1,
+   "n": 2,
    "date": "2026-10-30",
    "month": "2026-10",
    "firm": "partners-group",

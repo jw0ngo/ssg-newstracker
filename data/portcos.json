@@ -6346,6 +6346,12 @@
   "summary": "Mumbai-based tech-led NBFC (InCred Financial Services) lending to consumers, students and SMEs; KKR became a major shareholder in 2022 when KKR India Financial Services merged into InCred. InCred Holdings filed its updated DRHP with SEBI on 6 May 2026 for a Rs 1,250 cr fresh issue plus an offer for sale in which KKR India Financial Investments is the largest seller (up to 4 crore shares).",
   "signals": [
    {
+    "date": "2026-12-04",
+    "publisher": "Business Standard",
+    "title": "InCred Holdings sets IPO band at ₹123-130; Veritas Finance at ₹333-351",
+    "url": "https://www.business-standard.com/amp/markets/ipo/incred-holdings-sets-ipo-band-at-123-130-veritas-finance-at-333-351-126120401137_1.html"
+   },
+   {
     "date": "2026-12-03",
     "publisher": "Business Standard",
     "title": "KKR-backed InCred Holdings IPO to open on Dec 9; fresh issue cut to ₹750 cr",
@@ -6365,7 +6371,7 @@
    }
   ],
   "exit": {
-   "note": "Business Standard, 3 Dec 2026: IPO opens 9 Dec, fresh issue cut to Rs750 cr; KKR India trimming in OFS",
+   "note": "Business Standard, 4 Dec 2026: IPO price band Rs123-130, bidding 9-11 Dec; issue cut to ~Rs1,494 cr; KKR India largest OFS seller.",
    "status": "process"
   },
   "firstSeen": "2026-10-26T11:44:27Z"
@@ -18407,6 +18413,12 @@
   "summary": "Airtel Africa's mobile-money arm (wallets, payments, lending) serving ~14 African markets, ~US$200bn annualised transaction value. TPG's Rise Fund invested US$200m in Mar 2021 at US$2.65bn; the unit priced a secondary-only London IPO in Oct 2026.",
   "signals": [
    {
+    "date": "2026-10-11",
+    "publisher": "Forbes",
+    "title": "Airtel Money’s $7 Billion London Listing Tests Whether Investors Will Pay For African Mobile Money",
+    "url": "https://www.forbes.com/sites/zennonkapron/2026/10/11/airtel-moneys-7-billion-london-listing-tests-whether-investors-will-pay-for-african-mobile-money/"
+   },
+   {
     "date": "2026-10-01",
     "publisher": "Nairametrics",
     "title": "Airtel Money sets IPO price at $1.96, values business at $5.3 billion",
@@ -18432,8 +18444,8 @@
    }
   ],
   "exit": {
-   "note": "LSE IPO priced 1 Oct 2026 at $1.96/share (US$5.3bn); offer is entirely secondary shares from existing minority holders (Airtel Africa not selling), giving TPG a liquidity route.",
-   "status": "process"
+   "note": "Forbes, 11 Oct 2026: listed on the LSE in Oct 2026 at ~US$7bn via a secondary-only offer that served as an exit route for 2021 investors incl. TPG; TPG's residual holding not confirmed.",
+   "status": "listed"
   },
   "firstSeen": "2026-10-05T10:37:52Z"
  },
@@ -20527,6 +20539,12 @@
   "summary": "M_Service's MoMo is Vietnam's leading e-wallet and super-app spanning payments, consumer lending, insurance, savings and merchant tools; profitable since 2024. Warburg led the 2019 Series C and 2021 Series D and holds ~26%; a 2026 sale of up to 50% could let Warburg exit.",
   "signals": [
    {
+    "date": "2026-12-04",
+    "publisher": "Bloomberg",
+    "title": "Warburg-Backed Super-App MoMo Said to Consider Vietnam IPO",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/warburg-backed-super-app-momo-is-said-to-consider-vietnam-ipo"
+   },
+   {
     "date": "2026-07-03",
     "publisher": "Reuters",
     "title": "Blackstone, CVC and MUFG among bidders for stake in Vietnam's MoMo, sources say",
@@ -20540,7 +20558,7 @@
    }
   ],
   "exit": {
-   "note": "Jul 2026: Morgan Stanley/Jefferies running sale of up to 50% stake (bidders Blackstone, CVC, MUFG; binding bids due Sep 2026); Warburg (~26%) and Goodwater could divest.",
+   "note": "Bloomberg, 4 Dec 2026: MoMo considering a domestic Vietnam IPO, has approached banks, listing possibly 2027; follows the Jul 2026 sale process for up to 50% (Blackstone, CVC, MUFG bidding).",
    "status": "process"
   },
   "firstSeen": "2026-10-05T10:37:52Z"
