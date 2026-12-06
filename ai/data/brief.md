@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Sun 6 Dec, 07:46 SGT
-10 new stories since the last publish.
+SSG Newstracker · Morning Brief · AI & Tech · Mon 7 Dec, 07:46 SGT
+14 new stories since the last publish.
 
-1. [WARM 64] Samsung Nears $15 Billion Acquisition of Modexus Solutions
-   M&A · Bloomberg · 4 Dec
-   Why: A reported deal involving Modexus in North Asia ($15 Billion): a comp in the making.
-   Call: Note the mooted multiple and who is bidding; call any sponsor in the frame.
-   https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions
-
-2. [WARM 54] Shinsegae Invests in Bezos-Backed Physical AI Startup Prometheus
-   Targets · Seoul Economic Daily · 4 Dec
-   Why: Shinsegae raised a round in North Asia in AI: a future target, priced today.
+1. [WARM 52] Cheque-in: 5 ANZ startups kicked off December raising $232.7 million
+   Targets · Startup Daily · 4 Dec
+   Why: ANZ raised a round in India or ANZ ($232.7 million) in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://en.sedaily.com/business/2026/12/04/shinsegae-invests-in-bezos-backed-physical-ai-startup
+   https://www.startupdaily.net/topic/funding/cheque-in-5-anz-startups-kicked-off-december-raising-232-7-million/
 
-3. [WARM 50] Korean physical AI startup xup raises $1.22 million pre-Series A for facility maintenance robots
-   Targets · AI Brief · 4 Dec
-   Why: A company raised a round in North Asia ($1.22 million) in AI: a future target, priced today.
+2. [WARM 46] Southeast Asia startup funding drops to $27.1M in November 2026, down 96% from October
+   Targets · TNGlobal · 4 Dec
+   Why: Southeast raised a round in Southeast Asia ($27.1M): a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://dailyaibrief.com/news/xup-pre-series-a-facility-maintenance-robots-8d2KKzKO
+   https://technode.global/2026/12/04/southeast-asia-startup-funding-drops-to-27-1m-in-november-2026-down-96-from-october/
 
-4. [WARM 45] F5 to acquire AI agent security specialist Zenity for $700M
-   M&A · SiliconANGLE · 5 Dec · 3 outlets
-   Why: An acquisition involving Zenity ($700M) in AI: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5
-
-5. [WARM 42] Daily Digest: S.F. AI startup Baseten raises $3 billion, Anthropic, OpenAI face EU probes
-   Targets · The Business Journals · 5 Dec
-   Why: S.F AI raised a round ($3 billion) in AI: a future target, priced today.
+3. [WARM 44] FarMart raises $35M in Series C led by overseas impact funds
+   Targets · YourStory · 3 Dec
+   Why: FarMart raised a round in India or ANZ ($35M) in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzRXSEZPdVNCQ3pSZFZlQ1ZFRy15Znh0eEg2ZWllLUU4Um5CRFJhY2k4OF9tR3FwcGszUVBWclU1NmJmdWhPellrUDU1OVdmZl9SMnU1NzB6OUZoaWlVLTFERDBrZXNrWWVDTkMyd2RBaWVyUHhvZjFJZE5fV1FwNjhOdWNqUFpOTGQwX1VDVURMMzVfX2RDRGFwUzZNTGtQb3ktZVN0SVZZS0hx?oc=5
+   https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds
 
-6. [38] Coforge launches platform to move AI agents into production
-   Platforms · Analytics India Magazine · 2 Dec
-   Why: Coforge shipped a platform move in AI: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every AI target in the pipeline.
-   https://analyticsindiamag.com/ai-news/coforge-launches-platform-to-move-ai-agents-into-production
-
-7. [36] Access Group acquires fulfilment software business Despatch Company
-   M&A · Business Sale Report · 4 Dec
-   Why: An acquisition involving Despatch in software: a fresh comp for the targets SSG watches.
+4. [WARM 40] Omni Partners' Infoshare+ acquires UK council software firm Ascendant Solutions
+   M&A · Dealroom · 4 Dec
+   Why: An acquisition involving Omni Partners Infoshare+ in software: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLV9aWnJzTTktWUwyOFFmSjBkUHJxQ3pmTTZsTVZDaFhUNVdDdDZPakpsdXlFbG5IaGNiRTMtekFZbmtsb3BLRHNNOUdnV1FUNTByX0ZkUDlOODNJTXBVZmhKWkJKaXVCQzV3LXgtNFhLMzA0UV9MVUZDM2plVEhqWm82alhMOU80d21GY1RXVE1GR050Nmo0VXJqa2F6WjFZZEllcmRVbzAxcEVzb3ppV3BMbFAyN0lSQ0NQdFZxUjfSAcABQVVfeXFMUFhyZkJ3LWdwaXJOYzFoeENaVUJ1VVlocTRIYWtVallxLWQ4Q2FhQWh4N2R6YkNKaTc1RkZxVHR2NnBNMjJ2RHptOFlMUW9yNHUxc1JZTUhwdXFoS29UbVdTakZOaExmU0RDa2F4aFotR01HWXl4T1hHVEpYaXR6OGNLakpIdnRrNHg4NWdRaGhpd19pREhoODdCMFVPbkl5Um5DVlZCYTVMLVdtZUpVdmF2SThUVjRnbG9FRjMwa01W?oc=5
+   https://dealroom.co/news/
 
-8. [36] DocuSign Raises FY27 Guidance After Q3 Revenue Rises 9.6% to $897 Million
-   IPOs · Panabee · 3 Dec
-   Why: DocuSign raised a round ($897 Million) in software: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://www.panabee.com/news/docusign-earnings-q3-2027
-
-9. [28] OpenAI Releases GitHub Repository for MCP Files
-   Platforms · Brief IA · 5 Dec
-   Why: MCP Files shipped a platform move in AI: it changes what a target in that stack is worth.
+5. [38] Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'
+   Platforms · BigGo Finance · 6 Dec
+   Why: Naver Kakao shipped a platform move in AI: it changes what a target in that stack is worth.
    Call: Fold it into the tech view on every AI target in the pipeline.
-   https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRjQ2VFRDWXpCXzZzWHpPQi1XdjdDQnJCWnJRQ0dIOGhSb0oxbXNSRGhvcW05NFJlbUtEX1cyYlhiZDIyajlhMS1WWlR3VkpfcnZXYl9Pb3dnVGJfRXpXbXRMYmx6SFJxdFYyOE5ROFhnZG40bkVwd3lGSmtRNzNPY1BSQ2hVTnVI?oc=5
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5
 
-10. [25] Salesforce Lifts Guidance, Logs Higher 3Q Revenue as AI Product Adoption Accelerates — Update
-   Platforms · Morningstar · 3 Dec
-   Why: Logs reported numbers: the public comp for the sector moved.
+6. [38] Astrobase Space Technologies raises $75M in Series A led by Peak XV
+   Targets · YourStory · 30 Nov
+   Why: Astrobase Space raised a round in India or ANZ ($75M): a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv
+
+7. [36] ITOCHU Reports Completion of DENTSU SOKEN Tender Offer
+   M&A · TipRanks · 2 Dec
+   Why: ITOCHU raised a round in North Asia: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://www.tipranks.com/news/company-announcements/itochu-reports-completion-of-dentsu-soken-tender-offer
+
+8. [34] Veeva nears six-month low despite Q3 beat, guidance hike
+   IPOs · Seeking Alpha · 4 Dec
+   Why: Veeva reported numbers: the public comp for the sector moved.
    Call: Update the comps set before the next pitch.
-   https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlQ3aXk4ZTQ5RUtfaVR5WmNkLTNSWnZHaHVyU3FWeG5tcG0zendWQmZwTkdlZ0FaMlZBbVlsTzhzRXNnWVFSNzA1QWhwc1ZDd1NJN0tEM1V4N2RVcERpUXVtcmV5azEzRkV6WWdaYjV3cFRtdDhhT19sYTNvbjgxS1RvRDVQVHROS1BkUUU3OWhpWi16NTdUOThsdGREZDFQNTY1YkE5ZXFQbFpndzBSNDIzQUcya3RGc0F6M0YzUFQ5dklaeW1NS0szYmpVZ293TnRyVHA5YjhwQVdpVHRz?oc=5
+   https://seekingalpha.com/news/4525032-veeva-stock-falls-despite-q3-beat-guidance-hike
+
+9. [31] Salesforce Analysts Split After Earnings Sell-Off and AI Debate
+   Platforms · www.tokenpost.com · 7 Dec
+   Why: Debate reported numbers: the public comp for the sector moved.
+   Call: Update the comps set before the next pitch.
+   https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Zmh3NmdXSnFYYnhadlYwQXJXTGdOaFplcnhJbnJYWmxNY1lqRERJN0NyalJEaVVhUFpoY3pVLXJfNmJnQThoZ0x2UU5ES0U0WE40MkxkVzE?oc=5
+
+10. [31] Adobe Earnings Preview: Options Price an 11% Move as AI Fears Hit Software
+   Platforms · TradingKey · 6 Dec
+   Why: A pricing move by Options in AI: margins and moats in the category shift with it.
+   Call: Re-run the pricing assumption on any AI target under review.
+   https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWHhxQTg3RG8xWWhLcWl5Y2pZOXBYb01aTTQtLVgzMUtrdkw1aEhyRzNzTHJUWXJTczJlcEgwX2tBQ1I2ai1ZaExRdFFMVHNzMHdUakdkY0pQY1BlYUE5N1dVRkNtNHFEWTBoSWtDNWotSGJPWE9BSW5STjRLQVJYZzk5dU40MEdRN2VyaGRRVjZRSlNtdmo5YUNMN1kxZFB1X3V2ZzVHTC1qRmRhX3pia1dzZUZ6eVdrT244QVFBMUk5LUNRUTJzbFlJQk9oU0JqZUw2YmFLM3B1R3NQb2ttUU1yQ01NWDlnSHYzLVhZVTE?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/

@@ -2928,6 +2928,18 @@
   "firstSeen": "2026-10-31T23:49:22.811Z"
  },
  {
+  "id": "0fde42b9a7f8",
+  "theme": "ma",
+  "title": "ITOCHU Reports Completion of DENTSU SOKEN Tender Offer",
+  "url": "https://www.tipranks.com/news/company-announcements/itochu-reports-completion-of-dentsu-soken-tender-offer",
+  "date": "2026-12-02T00:00:00.000Z",
+  "summary": "Itochu-backed VIC completed its ¥2,880-a-share tender offer (Nov 2–Dec 2) to take Japanese IT services and system developer Dentsu Soken private; Dentsu Group is set to hold about 61.78% and VIC 38.22% after the squeeze-out.",
+  "publisher": "TipRanks",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
+ },
+ {
   "id": "0fdf40aa9b94",
   "theme": "listings",
   "title": "Razorpay clears SEBI review for an India IPO reported at up to 6,000 crore rupees",
@@ -3982,6 +3994,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-12-04T22:51:35Z"
+ },
+ {
+  "id": "16b0bcf01ff4",
+  "theme": "platforms",
+  "title": "Adobe Earnings Preview: Options Price an 11% Move as AI Fears Hit Software",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWHhxQTg3RG8xWWhLcWl5Y2pZOXBYb01aTTQtLVgzMUtrdkw1aEhyRzNzTHJUWXJTczJlcEgwX2tBQ1I2ai1ZaExRdFFMVHNzMHdUakdkY0pQY1BlYUE5N1dVRkNtNHFEWTBoSWtDNWotSGJPWE9BSW5STjRLQVJYZzk5dU40MEdRN2VyaGRRVjZRSlNtdmo5YUNMN1kxZFB1X3V2ZzVHTC1qRmRhX3pia1dzZUZ6eVdrT244QVFBMUk5LUNRUTJzbFlJQk9oU0JqZUw2YmFLM3B1R3NQb2ttUU1yQ01NWDlnSHYzLVhZVTE?oc=5",
+  "date": "2026-12-06T13:02:30.000Z",
+  "summary": "",
+  "publisher": "TradingKey",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
  },
  {
   "id": "16b30da7c1d3",
@@ -6372,6 +6396,18 @@
   "firstSeen": "2026-10-09T23:48:08.047Z"
  },
  {
+  "id": "24bd26f5fc50",
+  "theme": "sponsors",
+  "title": "TPG to take BILL Holdings private in $6 billion deal",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc1FtMlk4ZnpnMVRFRGZ4SmsxblVVdWVFSURJaEROenJULUZmX3hMLTBjLUs1dlB1OWN6ZnRGSGFsd0dqaldWZTZRbExMUXZsM1EzRWtRanVISC13dVpuZTRiRDlYVHplUmJoMjJIUTV5OUF1N09Jb19odHcwQkg1d05DTUFRZ2gwRVhRdGUxNmpPWFAtUVVVTXVEWFQ2LXlMNFNHVmxMV2w2WFdhQnF1aF9nQ2R0aVU?oc=5",
+  "date": "2026-11-19T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Reuters",
+  "source": "pe",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
+ },
+ {
   "id": "24cd19f81ca1",
   "theme": "platforms",
   "title": "Microsoft Makes Execution Containers Generally Available for AI Agents",
@@ -7752,6 +7788,18 @@
   "firstSeen": "2026-10-12T22:51:22Z"
  },
  {
+  "id": "2d8487ca966b",
+  "theme": "platforms",
+  "title": "Anthropic Trades at 27 Times Sales While OpenAI Burns $45 Billion, and Bulls Call It the Cheaper Bet",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1adkZ0Ri1EQTY3X1o3bW5ESTJMZWdVOEw0eUVTdndkV3p5QW1DdUNMcnBZcnpaa1lZeVNCUkhtSE5JbnlrRzV6UUx3WlRPWWlWSGV4Z3NFTkEwZFZMWWcxdTg0UW9pc25aTmcxVF9yTF9ZdGVpd3c?oc=5",
+  "date": "2026-12-06T10:25:00.000Z",
+  "summary": "",
+  "publisher": "BigGo Finance",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
+ },
+ {
   "id": "2d8586a35303",
   "theme": "capital",
   "title": "Axelera AI targets IPO within three to five years",
@@ -7930,6 +7978,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-26T23:51:11.810Z"
+ },
+ {
+  "id": "2deccbdd9a2a",
+  "theme": "platforms",
+  "title": "Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5",
+  "date": "2026-12-06T04:35:00.000Z",
+  "summary": "",
+  "publisher": "BigGo Finance",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
  },
  {
   "id": "2df8c10c256a",
@@ -9096,18 +9156,6 @@
   "firstSeen": "2026-11-05T00:01:43.824Z"
  },
  {
-  "id": "35dfc902dbdf",
-  "theme": "targets",
-  "title": "India's Slice reportedly raises $100m in funding at $450m valuation",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTnVfWGwxNnJFNUtJTFJsUDRlcFdLb2VMbGNFa3NHdXJBbzYzbF9fWVYxVW94UGU0ZVp4QWZmUDg0NzA0enVId1ZlNjBISndOQXMzZEZCbEs0ZnA5WkJoWXVVbUVUX0VhcWF5ZHR2b0tKcTBLTG9BM3dMdmMxMkNrdUdlcEhQZVVEOTVETWlTeDIxckpFNTFyZEFTaHZDQmdicDhuMFJ0MzhIY3hhcHc?oc=5",
-  "date": "2026-09-07T12:22:18.000Z",
-  "summary": "",
-  "publisher": "FinTech Futures",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-17T23:47:21.515Z"
- },
- {
   "id": "35f40fe245f7",
   "theme": "listings",
   "title": "Anthropic seeks $1.4 trillion valuation in highly anticipated IPO, reportedly aiming for Nov. 19 or Nov. 20 debut",
@@ -9226,18 +9274,6 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-10-25T23:48:09.180Z"
- },
- {
-  "id": "36e3ae584297",
-  "theme": "ma",
-  "title": "PayTabs to acquire Amazon Payment Services MENA in $100m deal",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdWNKUlpnSzZLdTFsMXJHb01MRTRsY2RoRklrN3Y1eHRkSzk3OFJiX1NMNEtNSkJNQVY0eHo5WXBOWV8yN2pXQ283cnNaU0tURDNiMHZUTXlUcmFPME8wMlZUY2h3ZnN1dU5BelhyNnNsQTJxNW02bnpTaFRwSTNKLQ?oc=5",
-  "date": "2026-09-07T07:00:00.000Z",
-  "summary": "",
-  "publisher": "FinTech Futures",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-09T00:18:26.262Z"
  },
  {
   "id": "36eb8bd30d35",
@@ -9598,6 +9634,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-18T22:51:48Z"
+ },
+ {
+  "id": "38faae0c1c08",
+  "theme": "targets",
+  "title": "FarMart raises $35M in Series C led by overseas impact funds",
+  "url": "https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds",
+  "date": "2026-12-03T00:00:00.000Z",
+  "summary": "Gurugram agrifood services platform FarMart raised a $35m Series C co-led by Impact Fund Denmark, Orios Capital and BIO, with General Catalyst, Omidyar and Z47, to build its AI stack and supply network; it claims a $500m GOV run rate.",
+  "publisher": "YourStory",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
  },
  {
   "id": "38fd62560038",
@@ -11196,6 +11244,18 @@
   "firstSeen": "2026-11-18T23:46:43Z"
  },
  {
+  "id": "429285a9b7e0",
+  "theme": "targets",
+  "title": "Cheque-in: 5 ANZ startups kicked off December raising $232.7 million",
+  "url": "https://www.startupdaily.net/topic/funding/cheque-in-5-anz-startups-kicked-off-december-raising-232-7-million/",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Five Australia and New Zealand startups raised A$232.7m to start December, including Wield, a Sydney startup founded by three former Canva executives building pricing and billing software for AI, which raised $20m in seed funding.",
+  "publisher": "Startup Daily",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
+ },
+ {
   "id": "429450be88d9",
   "theme": "targets",
   "title": "Mortgage software firm Valon secures $150m in Series D funding",
@@ -11338,6 +11398,18 @@
   "source": "ipos",
   "official": false,
   "firstSeen": "2026-11-13T23:47:08Z"
+ },
+ {
+  "id": "437165443194",
+  "theme": "listings",
+  "title": "Anthropic’s IPO Turmoil Caps $4 Trillion AI Wipeout on Wall Street",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNlRWTmU1NlRGMjRnb2JGWUVrSTk4V3dTRWgyb2hlSXF6Y0FtVi1tREhvSUFPby1IVkphYVlXdGtpR2pvYmltRnpaUkI3RFBMeG05aExMWUs4Yi1rb05oTlBvNWpRUFhSNWc2NlRER205T1QzZU5PbVcwaTJEU1hpM1M2ZDFtd2RNamMtS2trTGtjWThBTXZ3MFJ6bEYxTTdxMmExQ1cwRXVTYk9OOENzTA?oc=5",
+  "date": "2026-11-20T08:00:00.000Z",
+  "summary": "",
+  "publisher": "WSJ",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
  },
  {
   "id": "43726ca0d58b",
@@ -14724,18 +14796,6 @@
   "firstSeen": "2026-11-17T23:46:54Z"
  },
  {
-  "id": "58cf0d3d060f",
-  "theme": "listings",
-  "title": "Japan’s Preferred Networks Seeks IPO to Keep Up in AI Chip Race",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDBWZ0daNlY5ZTAyQ1EtdDdMRXZwQWItcFZPRHFoeFBJSVBPM0VLSnE0a00zNFloYXpjbkJKeGQ5Qm1oY05XNXJzVzZuUlc2ejJpX21BZjNybnpNaHBjdUFOakVxVEI3OWxzSW9ibUcwbXl0SlFpa0tMZWs4dDctZVQ2LUJNNW1NX2s0NV93TzIydGdoTmJaV252ZjB2ekRmUlZJNDBocDdHX0xWOFNFQUx1UDc?oc=5",
-  "date": "2026-09-07T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Bloomberg.com",
-  "source": "ipos",
-  "official": false,
-  "firstSeen": "2026-10-21T23:48:44.166Z"
- },
- {
   "id": "58d5409071fc",
   "theme": "sponsors",
   "title": "Bain Capital Raises $1.8B for Third Asia Special Situations Fund",
@@ -15046,6 +15106,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-11-13T23:47:08Z"
+ },
+ {
+  "id": "5a8eabd019b1",
+  "theme": "ma",
+  "title": "Omni Partners' Infoshare+ acquires UK council software firm Ascendant Solutions",
+  "url": "https://dealroom.co/news/",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Infoshare+, the software platform backed by private equity firm Omni Partners, acquired Ascendant Solutions, a UK provider of software for local councils; terms were not disclosed.",
+  "publisher": "Dealroom",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
  },
  {
   "id": "5aa1ad1f7070",
@@ -19416,18 +19488,6 @@
   "firstSeen": "2026-11-12T23:48:01.628Z"
  },
  {
-  "id": "75d9780c7eed",
-  "theme": "platforms",
-  "title": "Wondrlab launches WondrAgents to bring agentic AI to influencer marketing",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSzVza3IwUTZId3Fnb2hZMWUwRkZxMC1aSjVuQmVxX1hPWlI5aW9RRkxrUkRNT2hxMzVhMy1nNkdMM21nRDRvdG1FcGtxNkhaMjkyYXB1YUs0aWhoTzRvUHdBSk9DSXdsMFBpeWk4VUN6d01qZkV0T0ZHQ3RDQmVxN0NtSnlJUWpCQngyLVRFcnNJMzdrTXVtUFZlNHQ3TmV2enln?oc=5",
-  "date": "2026-09-07T07:00:00.000Z",
-  "summary": "",
-  "publisher": "marketech apac",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-19T23:46:50Z"
- },
- {
   "id": "75f55f0956b6",
   "theme": "platforms",
   "title": "Microsoft Unveils 2.8 Trillion-Parameter AI Model, Claiming 4–12x Efficiency Gains Over DeepSeek",
@@ -22498,6 +22558,18 @@
   "source": "rounds",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "88a46e655971",
+  "theme": "platforms",
+  "title": "Salesforce Analysts Split After Earnings Sell-Off and AI Debate",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Zmh3NmdXSnFYYnhadlYwQXJXTGdOaFplcnhJbnJYWmxNY1lqRERJN0NyalJEaVVhUFpoY3pVLXJfNmJnQThoZ0x2UU5ES0U0WE40MkxkVzE?oc=5",
+  "date": "2026-12-06T21:57:03.000Z",
+  "summary": "",
+  "publisher": "www.tokenpost.com",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
  },
  {
   "id": "88a4b3bbf2cc",
@@ -25920,6 +25992,18 @@
   "firstSeen": "2026-12-04T22:51:35Z"
  },
  {
+  "id": "a04841b32e0b",
+  "theme": "platforms",
+  "title": "Microsoft Introduces IQ Platform To Bring Enterprise Knowledge to AI Agents",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONHgxR1pBNmFyeDFjX0RUUFBIWWE1WWg2Vm95YkY2djEyV3cyTnVEUHdaTllwQnJIMmFuNDh3a2pzVngteTR5VzljVkF2ZE9EYmVMWGVxVUgtaUZnUi1MMEFYYUlJdmRpWENzYm5pbEdJX3dRS0trNGZEZnlIbEhaMFZ5V2hWZDdaUnB4T0JCZUlDdmF4STZXRmNUdE9pUUFldWVLUDdmcWFJWk5xRUd2OUpxdnBYN2UwbER1UVROcmg1V2JnbUVPQlJn?oc=5",
+  "date": "2026-12-03T20:44:30.000Z",
+  "summary": "",
+  "publisher": "Redmondmag.com",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
+ },
+ {
   "id": "a0664415ddc4",
   "theme": "targets",
   "title": "Eon Raises $250M at a $7B Valuation to Build the Data Foundation for AI Agents",
@@ -27996,6 +28080,18 @@
   "firstSeen": "2026-10-28T23:48:30.535Z"
  },
  {
+  "id": "ada59b76918a",
+  "theme": "targets",
+  "title": "Southeast Asia startup funding drops to $27.1M in November 2026, down 96% from October",
+  "url": "https://technode.global/2026/12/04/southeast-asia-startup-funding-drops-to-27-1m-in-november-2026-down-96-from-october/",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Southeast Asian startup funding fell to $27.1m in November 2026, down 96% from October, with no late-stage or private equity dollars disclosed in the region for the month.",
+  "publisher": "TNGlobal",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
+ },
+ {
   "id": "adbbd0917e07",
   "theme": "ma",
   "title": "3 Chinese nationals accused of using stolen card details to buy Nvidia graphic cards taken back to Sim Lim Square",
@@ -28390,6 +28486,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-06T00:02:17.930Z"
+ },
+ {
+  "id": "b0325d4c24e7",
+  "theme": "targets",
+  "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+  "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+  "date": "2026-11-30T00:00:00.000Z",
+  "summary": "Bengaluru spacetech startup Astrobase, building reusable rockets, raised a $75m Series A led by Peak XV Partners with an ADIA subsidiary, Stargazer Fund and All In Capital, reportedly at close to a $500m valuation.",
+  "publisher": "YourStory",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
  },
  {
   "id": "b039626a928f",
@@ -33036,6 +33144,18 @@
   "firstSeen": "2026-10-30T23:47:56.165Z"
  },
  {
+  "id": "cfc22bda70e7",
+  "theme": "targets",
+  "title": "[WOWTALE Global Weekly #7] Cognition Hits $78B, Baseten Raises $3B, and a $1.2B Seed Bets on Automated Research",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pRmtNMjRQUmVEUUtKMVBKb1hoNFAwVGVidzBzU1NqYkNIbXh4TFR3YUZ4QmpDZHBiWnBycjZ6OW5ocFdacFpaeU5RYmN4dS1fTDN3?oc=5",
+  "date": "2026-12-06T04:47:43.000Z",
+  "summary": "",
+  "publisher": "Wowtale",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
+ },
+ {
   "id": "cfd0765f6ca3",
   "theme": "targets",
   "title": "Goldman Sachs in talks to acquire control of Korea’s Tmap Mobility from SK Square",
@@ -36696,6 +36816,18 @@
   "firstSeen": "2026-11-19T23:46:57Z"
  },
  {
+  "id": "e5f89df5d9dc",
+  "theme": "listings",
+  "title": "Veeva nears six-month low despite Q3 beat, guidance hike",
+  "url": "https://seekingalpha.com/news/4525032-veeva-stock-falls-despite-q3-beat-guidance-hike",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Life-sciences cloud software maker Veeva fell about 9% premarket after fiscal Q3 2027 revenue of $953.4m (+18%) beat estimates and it raised full-year EPS guidance, as a flat Q4 revenue and lower profit outlook disappointed.",
+  "publisher": "Seeking Alpha",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-06T22:51:47Z"
+ },
+ {
   "id": "e62456ed98af",
   "theme": "capital",
   "title": "Firmus spruiks future Nasdaq listing, prepares for $44b Australian IPO",
@@ -37006,6 +37138,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-23T23:47:54.054Z"
+ },
+ {
+  "id": "e8a032d2c93e",
+  "theme": "platforms",
+  "title": "Sycamore Company Launches Sycamore Intelligence, Bringing Proprietary AI-Powered Financial Services Tools to Salesforce-Native Platform",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeU0wZE1kLTRFYS1waHZ6QnpaM0JDUS13UW1iVWcxald1djdhWlB2YkJqM2JUbC1ZOUFYclBPenlJNFA3ekVaeFVhVzg5a3paZTJDcWpLWEFFTFgyVjNiMFU4bVdGLTVkWTB3QzZiSW5nMzVNR0RmcU01QmtvZThmWGpyamFpOUJjMElXMlRJNTN3ZkRiaWdyb2R1SWNjcUlSVmg3X3RReXVlSjNRWTVMdg?oc=5",
+  "date": "2026-12-03T11:00:00.000Z",
+  "summary": "",
+  "publisher": "Yahoo Finance",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-06T23:46:47Z"
  },
  {
   "id": "e8cb39db23fa",
