@@ -1,16 +1,16 @@
-# SSG Angles · Corporate services · week of 30 November 2026
-_Published Mon 30 Nov 2026 · ten angles in company secretarial, fund administration, trustee and payroll services · from the roster, the targets and the week's stories_
+# SSG Angles · Corporate services · week of 7 December 2026
+_Published Mon 7 Dec 2026 · ten angles in company secretarial, fund administration, trustee and payroll services · from the roster, the targets and the week's stories_
 
-## 1. Equity Trustees: confirmatory tech DD and a day-one plan while TPG bids against BGH
+## 1. Equity Trustees: the perimeter just changed, so TPG's diligence and day-one plan need redrawing
 Transform · TPG · Equity Trustees · Melbourne, Australia
-- **Why now:** TPG's A$24.55 a share proposal was topped by BGH Capital at A$24.75, the board opened due diligence to both, and TPG then bought 14.9% on market. [EQT Holdings (ASX), 18 Aug](https://www.eqt.com.au/mediacentre/2026/08/18/takeover-proposal-from-tpg-global) [EQT Holdings (ASX), 21 Aug](https://www.eqt.com.au/mediacentre/2026/08/21/takeover-proposal-from-bgh-capital) [AFR Street Talk, 14 Oct](https://alpha-maven.com/story/private-equity/tpg-scoops-up-15-per-cent-of-takeover-target-equity-trustees-afr)
-- **The owner's position:** TPG is in the data room with a toehold and a rival, and Equity Trustees has agreed to buy L1's Platinum Investment Management in the meantime. [Dealroom, 12 Oct](https://news.google.com/rss/articles/CBMinAFBVV95cUxPYW5hMEw1RldFcG52bGtuMkhXdHJ2N21HNzB3RHFVN3U2N0JIbUdDU2lia2xFLWx2VWVwZ1lYRUxEMFMwTW94TTBvZWduZTRwdjdMYVBXb2cxUmF6bWNMelVtc2tkX2x0SS1MamtpNDIxaG5KZkpKRE00OURKdXM1V2I4YlFCbXNEY3V3NHE0TkFkY3F5a19HakVrbDA?oc=5)
-- **The pitch to TPG:** IT and cyber DD on the trustee and superannuation platforms now, turned into a first-year plan for registry, fund administration and client-reporting systems.
-- **Why SSG:** IT and Cyber DD for a regulated trustee, carried straight into post-deal transformation if the bid lands.
+- **Why now:** Equity Trustees signed a deed setting out its exit from superannuation trustee work, with a transition plan, while TPG and BGH Capital both have due diligence access. [Super Review, 30 Nov](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnNKNy1scTkzckI3aUJsUzl5bmowWDRtQXA2eDNwRWpQWmhVYzFnUUs1NGVsenEtdGNSZEl4QlZWUFJTZjhjWmlxZ2I3SWhkVkZ0dE5KV2RVa0dxUDVlN3ZWLU1jV2JpTDhGVGx1WExTQXhyWEtpYW5jdlBSOWJLYXpwU2VqQQ?oc=5) [InvestorDaily, 1 Dec](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMF80aWhpZnE4MFVEY2dDR1VyV3R1SGM2ajRiWlo2cENHcFpLam9vdU5hQkxUbHh6WDBVRjVuNFo1ZzY2UEZTX21mWG5fN2NVbS00b3psQWE0aDZHQkh2UFJFQ0RocENBdEtpR1N4VUVlZVN4YmtJOVd4TmR5dVZUQWktb3dwUQ?oc=5)
+- **The owner's position:** TPG proposed A$24.55 a share in August, BGH countered at A$24.75, and TPG then bought 14.9% on market; no binding offer is reported. [EQT Holdings (ASX), 18 Aug](https://www.eqt.com.au/mediacentre/2026/08/18/takeover-proposal-from-tpg-global) [EQT Holdings (ASX), 21 Aug](https://www.eqt.com.au/mediacentre/2026/08/21/takeover-proposal-from-bgh-capital)
+- **The pitch to TPG:** IT and cyber DD on the trustee platforms that remain, plus a separation view of the superannuation exit: which systems, data and staff leave, and what the rest costs to run.
+- **Why SSG:** IT and Cyber DD for a regulated trustee, with Carve-out and Integration for the superannuation exit.
 
-## 2. Employment Hero: a platform integration plan for KKR while SEEK sells the rest of its stake
+## 2. Employment Hero: a platform integration plan for KKR as revenue passes A$400m and SEEK's stake stays on the market
 Transform · KKR · Employment Hero · Sydney, Australia
-- **Why now:** SEEK Growth Fund launched a sale of its remaining stake in February, with the company citing A$300m of annual recurring revenue; no buyer has been named. [Employment Hero, Feb](https://employmenthero.com/blog/at-a300m-arr-ai-powered-employment-hero-enters-next-phase-as-seek-growth-fund-launches-stake-sale)
+- **Why now:** Employment Hero says annual revenue has passed A$400m, up about 30%, while SEEK Growth Fund's remaining stake, on sale since February, has no named buyer. [CFOtech Australia, 11 Nov](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZlppSVpraFo0b2h3RjdfS0I4R2NLN2JpUGE4ZW9Ld0FtMHZXaXM3R1BxeXZjeFFIc241S0ZYY0VxRjFFbUFNVFUwbXdIRkkxelNiN1BKVFUxUVdxWDE3VE5jZGczNW1YWEZDY2o4ODduZmhoa3dkZ0dqTzJ2cFVST1R5QWoyaTQ5TmpN?oc=5) [Employment Hero, Feb](https://employmenthero.com/blog/at-a300m-arr-ai-powered-employment-hero-enters-next-phase-as-seek-growth-fund-launches-stake-sale)
 - **The owner's position:** KKR bought a minority stake from SEEK in February 2025, and the company bought Canada's Humi a month earlier; a new shareholder will test how far the acquired payroll products are one platform. [Business Wire, 17 Feb 25](https://www.businesswire.com/news/home/20250217503570/en) [UNLEASH, 9 Jan 25](https://unleash.ai/emerging-tech/news/humi-to-be-acquired-by-employment-hero-in-69-5-million-deal)
 - **The pitch to KKR:** a product and architecture review of the HR and payroll platform across Australia, the UK, Canada and Southeast Asia, with a plan for the next market's payroll engine.
 - **Why SSG:** Product and Tech DD that doubles as the vendor fact base if KKR's own stake comes to market.
@@ -37,12 +37,13 @@ Industry: Fintech
 - **The pitch to Warburg:** buy-side tech DD on RAISE: what is proprietary, how it scales, and whether it becomes Acclime's fund-services core.
 - **Why SSG:** Product and Tech DD on a platform-led services business.
 
-## 6. Sprout: Philippine payroll software for Employment Hero's Southeast Asia build
-Buy-side · KKR (via Employment Hero) · Sprout · Manila, Philippines
-- **The target:** Sprout sells cloud HR and payroll software to Philippine employers; it is venture-backed, Wavemaker Partners among its investors, and was reported seeking about US$20m for acquisitions. No sale process is reported, so this is an approach, not an auction. [BusinessWorld, Apr 25](https://www.bworldonline.com/?p=665082) [Wavemaker Partners portfolio, 5 Nov](https://wavemaker.vc/portfolio/sprout/)
-- **Why it fits Employment Hero:** Employment Hero bought Canada's Humi in January 2025 to enter a new market, and already sells in Southeast Asia; Sprout is the local payroll engine there. [Employment Hero, 8 Jan 25](https://employmenthero.com/blog/employment-hero-acquires-canadian-employment-platform-humi-in-100m-global-expansion-move)
-- **The pitch to KKR:** a tech DD on Sprout's payroll engine and statutory-compliance logic, and what moving its customers onto Employment Hero would take.
-- **Why SSG:** Product and Tech DD with an integration plan priced into the bid.
+## 6. BIPO: an Asia-Pacific payroll outsourcer for TA Associates to put beside Payroll Inc.
+Buy-side · TA Associates (via Payroll Inc.) · BIPO · Singapore
+Industry: SME & Vertical SaaS
+- **The target:** BIPO sells payroll outsourcing, HR software and employer-of-record services, and is founder-led; Apis Partners invested US$50m in June. No sale process is reported, so this is an approach, not an auction. [Apis Partners, 17 Jun](https://www.apis.pe/news/apis-partners-invests-us-50-million-in-bipo-asia-pacific-s-leading-payroll-payment-processing-and-embedded-workforce-finance-platform/) [Fintech Global, 18 Jun](https://fintech.global/2026/06/18/apis-partners-backs-bipo-with-50m-growth-investment/)
+- **Why it fits Payroll Inc.:** TA took Japan's payroll outsourcer private in 2024; BIPO does the same work across the rest of the region and, by its own count, serves several thousand clients. [People Matters](https://sea.peoplemattersglobal.com/news/business/bipo-secures-usd-50-mn-investment-from-apis-partners-to-drive-global-growth-50848) [TA Associates, 19 Mar 24](https://ta.com/news/ta-announces-completion-of-tender-offer-for-payroll-inc)
+- **The pitch to TA:** buy-side tech DD on BIPO's payroll engine and HR platform, and whether the two businesses could run one processing stack outside Japan.
+- **Why SSG:** Product and Tech DD with an integration view, from the team proposing the automation roadmap for Payroll Inc.
 
 ## 7. Multiplier: a Singapore employer-of-record platform for TA Associates
 Buy-side · TA Associates · Multiplier · Singapore
@@ -59,16 +60,17 @@ Industry: SME & Vertical SaaS
 - **The pitch to KKR:** a product and architecture review across the four acquired-and-built products, and how much of the suite is one platform.
 - **Why SSG:** Product and Tech DD on an SME software suite, the work SSG proposes on MYOB.
 
-## 9. Vistra: a technology equity story for EQT eleven years in
+## 9. Osome: a digital incorporation and accounting platform for Vistra's SME end
+Buy-side · EQT (via Vistra) · Osome · Singapore
+Industry: SME & Vertical SaaS
+- **The target:** Osome sells digital incorporation, company secretarial and accounting to SMEs in Singapore, Hong Kong and the UK; it is venture-backed and raised over US$17m in May 2024. No sale process is reported, so this is an approach, not an auction. [PR Newswire, May 24](https://prnewswire.com/apac/news-releases/osome-raises-us17m-in-series-b-funding-302148816.html)
+- **Why it fits Vistra:** the company says revenue was S$26.6m in the year to April 2025 with its EBITDA loss halved, and it named a new chief executive in January; it is still loss-making, so a larger owner is a credible outcome. [Osome](https://osome.com/sg/blog/osome-fy2025-results-ebitda-loss-cut-ai/) [PR Newswire, 19 Jan](https://tools.prnewswire.com/en-us/live/20823/release/20260119EN65910)
+- **The pitch to EQT:** a tech DD on Osome's accounting automation and client platform, and what it would add to Vistra's entity-management stack before any sale of Vistra itself.
+- **Why SSG:** Product and Tech DD with AI DD on the automation the company's own results credit.
+
+## 10. Vistra: a technology equity story for EQT eleven years in
 Sell-side · EQT · Vistra · Hong Kong
 - **Why now:** EQT's Asian franchise has held Vistra since 2015 and merged it with Tricor at a US$6.5bn enterprise value in July 2023; it added a fund-administration business and launched Vistra Fund Solutions in April 2025. [EQT, 28 Jul 23](https://eqtgroup.com/news/bpea-eqt-completes-the-merger-of-vistra-and-tricor-creating-a-global-fund-and-corporate-services-platform) [AAP / PR Newswire, 7 Apr 25](https://www.aap.com.au/aapreleases/cision20250407ae58816)
 - **The owner's problem:** a holding this long needs an exit, and a buyer will ask how far Vistra and Tricor run on one platform. No sale process is reported.
 - **The pitch to EQT:** an outside-in technology assessment of the merged entity-management, fund-administration and client-portal stack, as the first chapter of a vendor report.
 - **Why SSG:** Product and Tech DD on a 9,000-person services platform, where the technology decides the margin a buyer will underwrite.
-
-## 10. Payroll Inc.: a cloud and automation roadmap for TA Associates in Japan
-Transform · TA Associates · Payroll Inc. · Tokyo, Japan
-- **Why now:** TA took the payroll outsourcer private from the Tokyo Stock Exchange in March 2024, so the plan is in its third year. [TA Associates, 19 Mar 24](https://ta.com/news/ta-announces-completion-of-tender-offer-for-payroll-inc)
-- **The owner's position:** the business processes payroll for large Japanese enterprises and also sells a cloud payroll platform; moving outsourced clients onto the product is where the margin is.
-- **The pitch to TA:** a platform and operations review covering the cloud product's readiness, automation of the outsourced work and what AI changes in payroll processing.
-- **Why SSG:** Product and Tech DD and AI Strategy applied after the deal, in a market where the team already works on software holdings.

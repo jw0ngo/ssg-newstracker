@@ -1,56 +1,56 @@
-# SSG Angles · week of 30 November 2026
-_Published Mon 30 Nov 2026 · the ten angles to take to PE clients this week · refreshed every Monday from the roster, the targets and the week's stories_
+# SSG Angles · week of 7 December 2026
+_Published Mon 7 Dec 2026 · the ten angles to take to PE clients this week · refreshed every Monday from the roster, the targets and the week's stories_
 
-## 1. Kakaku.com: ten days to have the day-one technology plan ready as EQT edges ahead by one yen
+## 1. Kakaku.com: the tender closes on 10 December, so the day-one technology plan is due this week
 Transform · EQT · Kakaku.com · Tokyo, Japan
 Industry: Marketplaces & Networks
-- **Why now:** EQT's vehicle raised its tender offer to ¥3,701 from ¥3,700 on 26 November and extended it to 10 December, in a bidding war with Bain Capital and LY Corp. [TradingView, 26 Nov](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTDAyV0tmVjlyaV92Nm1JWVNhc3NaemFna2VjNVZudGczMlRXNFZTZ3pXeERId1d4bkVMUzhFWFVSNTRxdE9VVTItNzlFdUcwQ3VKQUwzZ0RTZm1iZjUxVDdfX3ZHdDVHdmpSeGxMU2dMeFNQejZudjRKWWRZTjY1S0hDWjhwUVFhMjRiU3ZBcnJHSHdkb2lFXzN4UUM1d01xT1JWRno2OW5aa0sxbTBsNzZySTFOanpWd3VuZ05wcTFpbVlldEExY29YMGo3OUFxUjIyaVowTkRuRWVESjhvbExmR0Q4OVQ5SFZZdGVmNlg?oc=5) [TipRanks, 26 Nov](https://www.theglobeandmail.com/investing/markets/stocks/KKKUF/pressreleases/7809401/kamgras-1-slightly-raises-kakaku-com-tender-offer-price-and-extends-bid-period/)
+- **Why now:** EQT's tender offer, raised to ¥3,701 on 26 November, runs to 10 December; EDAILY reports EQT has raised it repeatedly since Bain Capital and LY joined the bidding. [TradingView, 26 Nov](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTDAyV0tmVjlyaV92Nm1JWVNhc3NaemFna2VjNVZudGczMlRXNFZTZ3pXeERId1d4bkVMUzhFWFVSNTRxdE9VVTItNzlFdUcwQ3VKQUwzZ0RTZm1iZjUxVDdfX3ZHdDVHdmpSeGxMU2dMeFNQejZudjRKWWRZTjY1S0hDWjhwUVFhMjRiU3ZBcnJHSHdkb2lFXzN4UUM1d01xT1JWRno2OW5aa0sxbTBsNzZySTFOanpWd3VuZ05wcTFpbVlldEExY29YMGo3OUFxUjIyaVowTkRuRWVESjhvbExmR0Q4OVQ5SFZZdGVmNlg?oc=5) [EDAILY, 2 Dec](https://en.edaily.co.kr/news/eda202612025748/)
 - **The owner's position:** a contest won by a yen leaves no price cushion, so the value has to come from the first-year plan for the price-comparison and Tabelog platforms.
 - **The pitch to EQT:** a platform and data assessment now, turned into a 100-day plan covering architecture, AI in search and listings, and cyber.
 - **Why SSG:** Product and Tech DD that carries straight into post-deal transformation, alongside the same work proposed for Pickles.
 
-## 2. Nuix: a vendor-side technology fact base while Haveli is in exclusive due diligence
+## 2. MoMo: one technology fact base for the Vietnam IPO Warburg Pincus is now weighing beside the stake sale
+Sell-side · Warburg Pincus · MoMo · Ho Chi Minh City, Vietnam
+- **Why now:** MoMo is considering a domestic Vietnam IPO and has approached banks, with a listing possible in 2027; this follows the July sale process for up to 50%, with Blackstone, CVC and MUFG bidding. [Bloomberg, 4 Dec](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjVPNXFVc2dJc0w5RHhZTklEcGxFU0FUOXRuM0NHSC1VWXlWdWtvdzVfbDZZTzAyckhmejg1SU9jZWc1Q0F4VGtiZlpTeHQwVGQxS18xcjhScmR4ZFFTeXVNT05aX1k5d3NESFB1UXNzWlQ5dV80dFlXU0p4MlFldEdGenhKM3ZFeG5SOHVpQzYyTFk0WFVmN1BoQ2hfUFhYLU16akwzLXE2UGlVZHhXdUJB?oc=5) [Reuters, 3 Jul](https://www.sahmcapital.com/news/content/update-1-blackstone-cvc-and-mufg-among-bidders-for-stake-in-vietnams-momo-sources-say-2026-07-03)
+- **The owner's position:** Warburg has held since 2019 and owns about 26%; it now has two possible exit routes and needs one account of the technology that serves both. [DealStreetAsia, 18 Jan 19](https://dealstreetasia.com/?p=117956)
+- **The pitch to Warburg:** a vendor technology and data report on the super-app (payments core, lending and risk models, AI), written once for bidders and for the prospectus.
+- **Why SSG:** Product and Tech DD with AI DD on the credit models; on a dual track, a single vendor report does both jobs.
+
+## 3. Nuix: Haveli's exclusivity ends this month, and Macquarie Capital needs its own read first
 Sell-side · Macquarie Capital · Nuix · Sydney, Australia
 - **Why now:** Haveli Investments made a non-binding A$2.75-a-share proposal, about A$945m, on 18 November, and the board granted five weeks' exclusivity, which runs into late December. [Rask Media, 18 Nov](https://www.raskmedia.com.au/2026/11/18/nuix-asxnxl-share-price-soars-49-on-2-75-per-share-takeover-offer/)
 - **The owner's position:** Macquarie Capital has held since 2011 and is still the largest holder at about 29.75% after selling down at the 2020 IPO; this is the full exit it has been waiting for. Nuix reported FY26 ACV of $260m. [Kalkine, 6 Nov](https://news.google.com/rss/articles/CBMiggJBVV95cUxQaTFfU01UejRmQXVOWWZpWC1FYzRSZ2NJNjlwRlhXY3RWX1VPRktIU2NtVmU4NG9zUDk1M2ZRQS1WSnIwaXZNNV9tT1FPMkM2UmhOX2xMS3pFYUhORXF3ZDdPd2Z3dGljWHp6Q2hESThPZVNNQU1jUkNpaXVMOGVrbG83NXkzUzJsNG5qbTNxbHJvNGNWdFlDdktGT0NUb2NkYW1HV1pOcnUtTkc2OUg0Vjhpc01yQUlhSXpobk5HR3lKb1NzMDVfU3RpZ2Z5dWIyMEx4LTdIX1ZEZkFvdjNHTGVHR3ZtRDJfa2R4MzlpZ2dhSWdOU2N1Tmx3RHhMUUdKVkE?oc=5)
 - **The pitch to Macquarie:** an independent read of the Neo platform migration and the Linkurious integration, so the largest shareholder knows what Haveli's diligence will find before the price is tested. [Capital Brief, 23 Feb](https://www.capitalbrief.com/briefing/nuix-acquires-french-ai-decision-platform-linkurious-for-35m-360e5d09-4b9c-4d47-b845-86e5b766a9ca/)
 - **Why SSG:** Product and Tech DD on a data-processing engine mid-replatform; the same work serves a counter-bidder if one appears.
 
-## 3. Circles.Life: separation support as StarHub buys the Singapore mobile business
-Sell-side · Warburg Pincus · Circles (Circles.Life) · Singapore
-- **Why now:** StarHub exercised its call option on 24 November to acquire the Circles.Life Singapore mobile business, alongside its proposed merger with M1; completion is targeted by the first half of 2027. [CNA, 24 Nov](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDl5MmxyTEl5cGNSUlBPSFR0cG0wZk5OaXU2QXp5UEdCWktUX3RRWjJ6dEhHTXJQU3ZtSHZJNGhzNHBZdWdyOHhWQWw4QnJWcS1yNEpadXdiTHpxYTZEdE9NZS13VXZYRlR4Y05ROXJjakNxeGNsT2dUMnFlcVBSUE0xajc4Uk5WTmtDb0FDSURhT3pPWENmNzRKOUxkMXdpT2d5SHAyTzdMdDlvemtTOU9R?oc=5) [TNGlobal, 24 Nov](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWjl2MWlDdjdldVcxaUo5T2dJZHp0YVA4Q0xBMGZnME5uU1RXZEpiclNOMkEzblRqWjl5LU9pQ3hnMkhIWlgxYUxrRFUzY2cwUUx0cWpjT3ctM2h4SC1CaXllMENXRXZaVmlNbE43ZE1HNk90VGd3S1NtbDFsRm9mWmRGdkxxMklMdm5QM0p2ei10TVUwZFRmeEJWaFJ2WWZad2ZKeG9neUY0TS12ajNN?oc=5)
-- **The owner's position:** Warburg Pincus has been a minority investor since 2019; the group keeps the Circles X telco software platform and the Jetpac eSIM product, so the sale is a carve-out, not an exit.
-- **The pitch to Warburg:** a separation plan for the consumer business: which systems, data and people move to StarHub, and what the remaining software company needs to stand alone.
-- **Why SSG:** Carve-out and Integration, with Product and Tech DD on Circles X as the equity story for what is left.
+## 4. Equity Trustees: the perimeter just changed, so TPG's diligence and day-one plan need redrawing
+Transform · TPG · Equity Trustees · Melbourne, Australia
+- **Why now:** Equity Trustees signed a deed setting out its exit from superannuation trustee work, with a transition plan, while TPG and BGH Capital both have due diligence access. [Super Review, 30 Nov](https://news.google.com/rss/articles/CBMihgFBVV95cUxNbnNKNy1scTkzckI3aUJsUzl5bmowWDRtQXA2eDNwRWpQWmhVYzFnUUs1NGVsenEtdGNSZEl4QlZWUFJTZjhjWmlxZ2I3SWhkVkZ0dE5KV2RVa0dxUDVlN3ZWLU1jV2JpTDhGVGx1WExTQXhyWEtpYW5jdlBSOWJLYXpwU2VqQQ?oc=5) [InvestorDaily, 1 Dec](https://news.google.com/rss/articles/CBMihgFBVV95cUxPMF80aWhpZnE4MFVEY2dDR1VyV3R1SGM2ajRiWlo2cENHcFpLam9vdU5hQkxUbHh6WDBVRjVuNFo1ZzY2UEZTX21mWG5fN2NVbS00b3psQWE0aDZHQkh2UFJFQ0RocENBdEtpR1N4VUVlZVN4YmtJOVd4TmR5dVZUQWktb3dwUQ?oc=5)
+- **The owner's position:** TPG proposed A$24.55 a share in August, BGH countered at A$24.75, and TPG then bought 14.9% on market; no binding offer is reported. [EQT Holdings (ASX), 18 Aug](https://www.eqt.com.au/mediacentre/2026/08/18/takeover-proposal-from-tpg-global) [EQT Holdings (ASX), 21 Aug](https://www.eqt.com.au/mediacentre/2026/08/21/takeover-proposal-from-bgh-capital)
+- **The pitch to TPG:** IT and cyber DD on the trustee platforms that remain, plus a separation view of the superannuation exit: which systems, data and staff leave, and what the rest costs to run.
+- **Why SSG:** IT and Cyber DD for a regulated trustee, with Carve-out and Integration for the superannuation exit.
 
-## 4. Kakao Mobility: an exit-readiness pack for a negotiated sale while the arbitration runs
+## 5. Kakao Mobility: a vendor technology pack as the board-seat fight sharpens the arbitration
 Sell-side · TPG · Kakao Mobility · Seongnam, South Korea
-- **Why now:** TPG is seeking $1.1bn from Kakao in arbitration over the blocked ADR listing, and its directors' terms on the board are nearing expiry. [KED Global, 23 Nov](https://news.google.com/rss/articles/CBMic0FVX3lxTE04NnY5ZEtaWXpsVllCWmNsWXlSUUs3T09fSUJxU25HQ21uell2RDIzV1NSeHpGb0tEanhROFRuNnZKNmQ3ZGc4T0Vyc09DSFNUVXlJRlhYZUVsTUhrS01ZMWI3dTFyZmhzT0w5MVVwMHhBUmM?oc=5) [EDAILY, 25 Nov](https://en.edaily.co.kr/news/eda202611255501/)
+- **Why now:** Kakao and TPG clashed over a board seat amid the $1.1bn arbitration, and tighter duplicate-listing rules have opened a rift between them over the IPO. [Seoul Economic Daily, 1 Dec](https://news.google.com/rss/articles/CBMijgFBVV95cUxOVTluMEZjUmY3UWdlejNrMHZOZjA1SWFNNlFibEZmWkZ0dVJtdEtYOFB3b1E0RjhfaXZLVmdsbEZWcmFORUVjS3I1Wm94YmNvUml5MU15OTNtYU9kLUxaaXBoVjFSWnFETk1FX1k4Ni1tVWJ3ZUluVEFiSTNWY1dZV2VxaTIyU1NOTEF2eHd3?oc=5) [Asia Economy, 4 Dec](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ydDRTdllOQVExMUVpMV9DV2JkT2tPVWRWYTJPRmhPQTFfZU9GTnltTXF6emVBOUtUTE5FaDdaRnJyMWJydlVaa1UycU5YYVdNLW1Ed2FCaTJrQTZxU2dGd0F4Y0Y?oc=5)
 - **The owner's problem:** the TPG-led consortium has held about 29% since 2017, and both the stake sale and the US listing stalled this year; a settlement is likely to mean a negotiated sale.
 - **The pitch to TPG:** a vendor technology and data report on the Kakao T platform, covering dispatch, pricing and data assets, and its dependence on Kakao's systems.
 - **Why SSG:** Product and Tech DD with a separation view, which is what any buyer of a stake in a Kakao affiliate asks first.
 
-## 5. Pickles: a first-100-days platform plan for EQT's new Australian auction marketplace
+## 6. TEG: Australia's Ticketek owner, reported for sale by Silver Lake, as EQT's next marketplace
+Buy-side · EQT · TEG (Ticketek) · Sydney, Australia
+- **The target:** TEG runs Ticketek and live-entertainment businesses; Silver Lake bought it for US$1.3bn in 2020 and is reported to be exploring a sale at A$1.5bn as losses and debt mount. The company has denied a sale. [VCPost, 16 Nov](https://www.vcpost.com/articles/130956/20261116/silver-lake-reportedly-explores-sale-ticketek-owner-teg-15-billion-losses-debt-mount.htm)
+- **Why it fits EQT:** EQT agreed to buy auction marketplace Pickles in November and is bidding for Kakaku.com; TEG is a third APAC marketplace, under pressure after losing the Melbourne Park contract and cutting jobs. [Alternatives Watch, 21 Nov](https://news.google.com/rss/articles/CBMiowFBVV95cUxObEV5WXZ6TmRFSVozUUNwX21Qd3AtRDZPQ0E2VXVBVHR2OXhpYW44UFh0em01Q2huUWI3R0hhc2t5bEZOWGQyQUpuZ2gtVC0xSmpqMnV3MjJNTVBGcW93R2ZsSllJbGhxVlZlcHVuVW02NE9Wd0FrTTl0aDRTOXJRYlMwdzZ2VHcwc3FzdUVZbDk5cXVBMUZESVdZUm96ajlzU01z?oc=5) [People Matters, 2 Jul](https://anz.peoplemattersglobal.com/news/business/ticketek-owner-teg-cuts-jobs-amid-contract-losses-and-restructuring-50610)
+- **The pitch to EQT:** an outside-in read of the ticketing platform and contract retention before pricing: what the stack costs to modernise and which venue contracts are at risk.
+- **Why SSG:** Product and Tech DD on a marketplace, the same work proposed for Pickles and Kakaku.com.
+
+## 7. Pickles: a first-100-days platform plan for EQT's new Australian auction marketplace
 Transform · EQT · Pickles · Australia
 Industry: Marketplaces & Networks
 - **Why now:** EQT agreed on 19 November to acquire the Australian digital auction marketplace from Apax; Pickles handles more than A$3bn in annual asset sales. [Alternatives Watch, 21 Nov](https://news.google.com/rss/articles/CBMiowFBVV95cUxObEV5WXZ6TmRFSVozUUNwX21Qd3AtRDZPQ0E2VXVBVHR2OXhpYW44UFh0em01Q2huUWI3R0hhc2t5bEZOWGQyQUpuZ2gtVC0xSmpqMnV3MjJNTVBGcW93R2ZsSllJbGhxVlZlcHVuVW02NE9Wd0FrTTl0aDRTOXJRYlMwdzZ2VHcwc3FzdUVZbDk5cXVBMUZESVdZUm96ajlzU01z?oc=5) [Pulse 2.0, 20 Nov](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWljTEZIZUNTYkZISHhHT1NtTDZHX0Vjbndtel9LMU8zN09uYUowZU5HYXFBVnh6X2tDcWlMOEd4dUhMaFMtaFlSM0t0Z1NtVUppRU5RXzNLZDdxeHFsUzJjZU1uc0k5NlQtMHVXdGhzeHNQYTF0TndsMGIxbW1US011WlFLOGRvWXJJVzRRdXd5ZVBNeGhpQkdsTQ?oc=5)
 - **The owner's position:** a sponsor-to-sponsor handover, so the easy gains are taken and the next leg has to come from the platform itself.
 - **The pitch to EQT:** a marketplace technology and data assessment between signing and close, turned into a plan for the bidding platform, pricing data and AI in valuations and inspections.
 - **Why SSG:** Product and Tech DD that carries into post-deal transformation, alongside the same work proposed for Kakaku.com.
-
-## 6. MoMo: vendor tech DD as Warburg Pincus sells into a contested stake sale
-Sell-side · Warburg Pincus · MoMo · Ho Chi Minh City, Vietnam
-- **Why now:** Morgan Stanley and Jefferies are running a sale of up to 50%, with Blackstone, CVC and MUFG among the bidders. [Reuters, 3 Jul](https://www.sahmcapital.com/news/content/update-1-blackstone-cvc-and-mufg-among-bidders-for-stake-in-vietnams-momo-sources-say-2026-07-03)
-- **The owner's position:** Warburg has held since 2019 and owns about 26%, so this process is its exit. [DealStreetAsia, 18 Jan 19](https://dealstreetasia.com/?p=117956)
-- **The pitch to Warburg:** a vendor-side technology and data fact base on the super-app (payments core, lending and risk models, AI) so three bidders diligence one version of the truth.
-- **Why SSG:** a vendor report shortens confirmatory DD and protects price when financial sponsors and a bank are bidding against each other.
-
-## 7. Device Technologies: exit-readiness support while Navis weighs four sponsor offers
-Sell-side · Navis Capital · Device Technologies · Sydney, Australia
-- **Why now:** Navis retained Jefferies and Morgan Stanley to assess offers from Blackstone, Carlyle, CVC and EQT, reportedly seeking about $1bn. [AsiaWatch, 13 Jul](https://jerryborrell.substack.com/p/asiawatch-for-july-13th-2026)
-- **The owner's position:** held since 2018 and built through bolt-ons across ANZ and Southeast Asia, so the integration story is the equity story.
-- **The pitch to Navis:** a vendor IT and systems-integration assessment across the acquired distributors, covering ERP, data and cyber, ready for bidder Q&A.
-- **Why SSG:** the same pack is the pitch to the four bidders, one of them EQT, for buy-side IT DD.
 
 ## 8. MYOB: vendor tech DD before KKR lays the exit groundwork sources expect this year
 Sell-side · KKR · MYOB · Melbourne, Australia
