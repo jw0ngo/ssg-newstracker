@@ -3156,6 +3156,18 @@
   "firstSeen": "2026-11-21T23:46:51Z"
  },
  {
+  "id": "111df223b19c",
+  "theme": "targets",
+  "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGF0UTQ4TElqeG54UmR4REcwdkFETW9XTDVFTlJCSXl5N19mczVrblZzVWN0MGpzRzdYWENDQzFoTVRCdjlDLWFJOXl1dDBHb2U3MFNTb0J1WC01TGQ0dmhQUGg5enFYQTNPcmVBRmVJd1lySmwtblpua0REdlF4dTlKbDFTMGJm?oc=5",
+  "date": "2026-12-07T17:02:16.000Z",
+  "summary": "",
+  "publisher": "Tech.eu",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "116ca1a14bca",
   "theme": "listings",
   "title": "Hong Kong eyes record-high $500b IPO fundraising in 2026: KPMG",
@@ -4114,18 +4126,6 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-18T23:48:05.410Z"
- },
- {
-  "id": "17543229d524",
-  "theme": "ma",
-  "title": "PayTabs Group Acquires Amazon Payments MENA for Over US$100m",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2Y2UUlRZGk2d3NVYVJDVmhYd2NHeEZxSkxmVXFXS0MtS0dKcF9fd3VoWW5XU1hwUHV1YklSeXMxR2xTQW9FZEJPMW9rNVRZN3ZEcVJqSFNJRXJGVXNPSEhUa1ZJNFJ5aExPdTFNNFB5WVRGN21JVmtxVFd4QVdUY3dMbDhobGd6SjY5NktDM0dXaXVka0NkbA?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "FinTech Magazine",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-21T23:48:44.166Z"
  },
  {
   "id": "1761c29e2747",
@@ -6084,6 +6084,18 @@
   "firstSeen": "2026-10-06T00:02:17.930Z"
  },
  {
+  "id": "23071c9181b9",
+  "theme": "platforms",
+  "title": "Microsoft Launches 'Copilot Code' Preview for Natural-Language App Generation, Starting with US and Canada Insiders",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMYUI1WUVsVjNxUHBBNmNka2E1LTN5c0RsSTZEbkpMQ1E1NmZ3YnZ5YmNhZW1uajFJT3Nqa3RBLXJSZ3B0NjNhNFBVTmVFM3NTamp1UjBBZXRYM2N5MGpoS2hyRmJrWTdmYTY0SmlUSUFkNExUVmc?oc=5",
+  "date": "2026-12-07T18:16:00.000Z",
+  "summary": "",
+  "publisher": "BigGo Finance",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "230dfa8b0744",
   "theme": "ma",
   "title": "Nvidia in talks to acquire US ‘open’ model start-up Reflection AI",
@@ -6370,6 +6382,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-12-01T22:51:19Z"
+ },
+ {
+  "id": "24b2fc5bb58e",
+  "theme": "platforms",
+  "title": "FY27 Q3 Product Releases and Corporate Announcements",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BN1g4S1JBSmw5enRqdmlNN0xrSVlvV3VvZk9acDFPdlVTYnl4QzVtd0JVRXQ3Q0J2SHZ0bDJzc0ZRcGlYY2xZdVRKakpZNjhvY1JzZDZhU3I4NEx6c1dPTU5IeDJZbXBPNFlZ?oc=5",
+  "date": "2026-12-03T02:50:10.000Z",
+  "summary": "",
+  "publisher": "Salesforce",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "24b642039d5a",
@@ -7044,18 +7068,6 @@
   "firstSeen": "2026-10-07T00:18:46.308Z"
  },
  {
-  "id": "27f381d87fc6",
-  "theme": "ma",
-  "title": "Anthropic drops plans to acquire Israeli AI startup Decart",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwRTFrZ0FTa3htQU5Hdy0zcTcwZjNVLTRtNTlWRmlTZks3dlRjMUdQbk5iZTNEWFp1eUVCNkdxam9INWx2YUtwaE8zTUpNSE9ya0hvVmkxMFRiNzFOMVZMb283OC1yYU0?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "CTech",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-21T23:48:44.166Z"
- },
- {
   "id": "27fa4a651c1f",
   "theme": "sponsors",
   "title": "KKR warns of growing credit market risks from AI borrowing spree",
@@ -7342,6 +7354,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-30T23:47:56.165Z"
+ },
+ {
+  "id": "2a63dda77b0b",
+  "theme": "sponsors",
+  "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVnNmVncyOWh1QW5SaHVtWE1XR3o1a2xzX1JueURtVFBGYXQtUFJnRXpwNmVZNkEyOHNZcXVTRS1jeUJQQjRNRlpjZzFoT0gybHZ6QVNseVRLNmlBUFgzZmVtR0ZnZnhZOFFkeVJCelh4ci1VbXh1SThTYlhtVjR6ZG9nZXMyaDRUZTdmd1NLdFVEUE5iR21vdWpNUFpDZw?oc=5",
+  "date": "2026-12-07T01:50:00.000Z",
+  "summary": "",
+  "publisher": "Yahoo Finance",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "2a79bd9dbf23",
@@ -10032,18 +10056,6 @@
   "firstSeen": "2026-11-19T23:46:57Z"
  },
  {
-  "id": "3bb046b80154",
-  "theme": "targets",
-  "title": "Exclusive: AI startup Sapien raises at $180M valuation to help companies find what’s really driving profit",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONFFwNWtYTDhqNDFJbzVPTDBMNjNfR1EzSm1kaTkwaFpFVUlRZkxlbVhqcHJ4czB6U1RMM2dOZEV2NWRsOTJJTFNUREhMU3M3RXhhZUVkTDlkRmltREQyTlJuWW5lSFFiZWNMTklwZlhRajJpVXp6S191WW9tbGlHeUpJYm9TMEM2UzlwYzJxYkJ4NHF4S2tPeEJ6UjhXdHc2YWdiUlFxSUN0Uld6NTlTS2NzSndOTVhOMk9SUV96aw?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Fortune",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-07T11:38:17.671Z"
- },
- {
   "id": "3bbb3e9d3b4b",
   "theme": "platforms",
   "title": "Mistral AI Releases Weights for the 1T-Parameter Mistral Large 4 Model",
@@ -11388,6 +11400,18 @@
   "firstSeen": "2026-11-27T23:46:58Z"
  },
  {
+  "id": "434d218d7d01",
+  "theme": "targets",
+  "title": "Sarwa raises $40 million Series C from Portage, Tencent and Inovia to expand UAE trading business",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDNhSUJsbHJlQ1hTXzJ4Zlp2blkwcFFEYzhYYkR5XzM2M191OVJJS0tjZGpGQVdqM1NCWmFHcmIxYkFqOW8yMXo5OEpCSElxbTVnZ1NIMjJCWmxkTHdRQlYxeDBEX19lek1qWEFDeXVpdmxhMmJuRDZzOVAxNy0zbW9IWXpWWVgtTFY4SXlUaG03VENZYmJBdEZDWHV2bVE5Y19VMnVhTkNEcWRJbm1YTlhlVFRFWlA2RlFYd0FR?oc=5",
+  "date": "2026-12-07T05:21:06.000Z",
+  "summary": "",
+  "publisher": "FWDStart",
+  "source": "rounds",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "436b9ba07b43",
   "theme": "listings",
   "title": "AI Stock Panic, Nvidia Chaos, And Anthropic IPO - Buying Opportunity Or Bubble Trouble?",
@@ -12178,6 +12202,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-26T22:51:45Z"
+ },
+ {
+  "id": "482b386561f4",
+  "theme": "listings",
+  "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
+  "date": "2026-12-07T00:00:00.000Z",
+  "summary": "Tata Sons, holding company of the Indian conglomerate that controls TCS, has begun talks with Tata Steel, Tata Motors PV, Tata Power and Indian Hotels about selling shares in its proposed IPO.",
+  "publisher": "Bloomberg",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T22:51:44Z"
  },
  {
   "id": "4835391080ae",
@@ -13296,6 +13332,18 @@
   "firstSeen": "2026-10-20T23:48:00.901Z"
  },
  {
+  "id": "4fac67062407",
+  "theme": "targets",
+  "title": "Wield raises AUD $20 million seed round led by Khosla",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUlfaHZjOWlKbjhMVzhETFN5OUgxNklyMnZuYV96MmZ0ZHFjeDBCal9PMi1aUXZqVU84NGJlTE5XY0lJNV9QLVo2dEdHdXg0QkxJYjc1dm5KNnpNdVVDaXBYd1dQc2FGMFBXd1ZyNWtRX1FGVnZPdl92YmFoYUVUVE1MbzhMaDlm?oc=5",
+  "date": "2026-12-07T04:23:00.000Z",
+  "summary": "",
+  "publisher": "CFOtech Australia",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "4fae8fd4944a",
   "theme": "sponsors",
   "title": "SoftBank’s Founder Eyes US$50 Billion AI Investment in Malaysia: PM Anwar",
@@ -13402,6 +13450,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-06T00:02:17.930Z"
+ },
+ {
+  "id": "5037c67cf60e",
+  "theme": "listings",
+  "title": "Tata Sons prepares for 2027 IPO amid Reserve Bank of India rules and shareholder dispute",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQenAyUEpLcDhWNWhiQ015a0pKVlYwOHQ2OUVYSF83NDEzakd5bFd1eTZHMVpNM2xwd2x4Z1dqTGZCcGZFeFp0ZGhtOUVtU0ljcVQ0TlpqaFA1NGdCLVVMbDZJYWt4Vmc5cHNRVUdGX0dqQ1AydWFIRzFndjk2b05nTVQ1UU5VZnlXOXJ6anpKdGNjelB0bFBudGNjdWtkRHBCWG1LM3NVOXZZUmE0RFdsekxuYUhMTkJhY3pEemZXdFdkclg2cEFlTnVXZWvSAdIBQVVfeXFMTmhQMHUyZjdTWlI0cTg2WDYxQzE1eElTVFJSY0JZWDNxblJnYXBKQktnUkJZM01OSUl4RzZrU1lOQ2ItclVuY1pPZm9acWN2QU1vSE5KVVJDeUVVY1VWN2VGQ3lyaXNqMDFINGVPNm9LMjVheVVwclRqSXhsVlNQZDdNTDM4bWRRdmFSLU1GaGpDczJwRUxNUXBaUl9wUkV0T3Nqem1xZU8yRjhYekkwenNVTUtBQWpEMV81RFVpQVpDa2xHaFRLUWpHMVA3WVpQMlh3?oc=5",
+  "date": "2026-12-07T03:05:44.000Z",
+  "summary": "",
+  "publisher": "TechGig",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "503b25d9bfa4",
@@ -14748,6 +14808,30 @@
   "firstSeen": "2026-11-10T22:51:44Z"
  },
  {
+  "id": "5870ccf53d2b",
+  "theme": "listings",
+  "title": "Anthropic surges in market debut after biggest IPO on record, despite fears that AI is running amok",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZXdyUExSdjhGa000MWtxaUR0YzhiVHJnNzN0N0lTUnNONktkaWZkUVUwdExoUXhXMTlJN0NEZ3F3M2RYbUZYelpiNFhpOE14LWdtYjF1MnB2M00xMk1GbENmci1UeFlXa3V0aHM4TWlxVVZNeFBwUkZjMTA2ZWhCSFBVaVVBb0FUdnpj?oc=5",
+  "date": "2026-11-19T08:00:00.000Z",
+  "summary": "",
+  "publisher": "AP News",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
+  "id": "5896e545a785",
+  "theme": "targets",
+  "title": "Thailand's Papaya raises $3 million for restaurant AI",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkI1S19HQ3dFczh5YlMxUG1lRTBQMFp3T053dzl5QUwyZXpZcWlOczBZMk84dldXZldBMzhscjVLUjRUU1cyaXk1cWwwM3owbWQ1dWVXd3VYYW5wVlg3MjhiZWRFQ2puT1h4bXlvMFVWNTFXV0JJR2dBN29iY29BLV9n?oc=5",
+  "date": "2026-12-07T07:28:07.000Z",
+  "summary": "",
+  "publisher": "TNGlobal",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "589c26c11b90",
   "theme": "platforms",
   "title": "Gemini 4 Argon launches with token rates half t...",
@@ -15478,6 +15562,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-12-01T23:46:40Z"
+ },
+ {
+  "id": "5d15817b243a",
+  "theme": "targets",
+  "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
+  "date": "2026-12-07T17:24:21.000Z",
+  "summary": "",
+  "publisher": "Sifted",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "5d51d2f86a64",
@@ -16332,6 +16428,18 @@
   "firstSeen": "2026-12-03T23:46:37Z"
  },
  {
+  "id": "6355f6e92bc6",
+  "theme": "targets",
+  "title": "Viktor raises $100 million for AI agents that take on business operations",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmlwZzVZbUJzTVV0WGk3ZmlmRTVmTGM1U3lCZmU1QXZKbHQtRV9CZHlsNFk3RTN1MDdneFdwbXplZU5XaHZPdlhYRDY4dTdBd012djNOX2ZMM3h5WFFneWg4RDBYeWd2UzhKNi1BSE1wa2FzdWtoUXV6X0pSM2ZSUl9DRlpHMGpHaXlTeDkyZ0ZDb2N1SW1LY3BJaWVIYjVwYUFhakV0b1NZQQ?oc=5",
+  "date": "2026-12-07T17:27:44.000Z",
+  "summary": "",
+  "publisher": "Superpower Daily",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "636a7748fb56",
   "theme": "listings",
   "title": "Monday.com Falls As Software Maker's Guidance Trumps Earnings Beat",
@@ -16620,6 +16728,18 @@
   "firstSeen": "2026-11-24T23:46:47Z"
  },
  {
+  "id": "65095cacc0b9",
+  "theme": "platforms",
+  "title": "IBM, AWS launch Asia-Pacific AI center with 6,000 agents, 24,000 AWS certifications",
+  "url": "https://technode.global/2026/12/03/ibm-aws-launch-asia-pacific-ai-center-with-6000-agents-24000-aws-certifications/",
+  "date": "2026-12-03T00:00:00.000Z",
+  "summary": "IBM and AWS launched an Asia-Pacific AI centre; IBM Consulting Advantage offers more than 6,000 AI agents and assets deployable on AWS for enterprise clients in the region.",
+  "publisher": "TNGlobal",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T22:51:44Z"
+ },
+ {
   "id": "65192a0f8d65",
   "theme": "ma",
   "title": "Progress Software Completes Acquisition of Domo's AI and Data Platform Business",
@@ -16834,6 +16954,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-11-19T23:46:57Z"
+ },
+ {
+  "id": "66487c008781",
+  "theme": "listings",
+  "title": "StepFun, Infinigence halt Hong Kong listing plans",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXU0c0ZicWpWMWxpbjdGb3V0ZjF6V0xXZlpHYUp1emVDemNOYWtRbWNFd255d1YzT0xXcFBTbDhXblZGV2VrQlc3ZWlraEhuREVjYnlFQnBBRTFhYWNPSEM3MDNMS1BNUmxSZm52cTBoTVdCbFEwOXZYLVJGaENBcGFB?oc=5",
+  "date": "2026-12-07T09:06:55.000Z",
+  "summary": "",
+  "publisher": "Bamboo Works",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "66918f77211e",
@@ -17424,6 +17556,18 @@
   "firstSeen": "2026-11-11T00:05:42.750Z"
  },
  {
+  "id": "69ed211e3811",
+  "theme": "ma",
+  "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOanVFbFp3U3hHY1pZb05FdXdmZk4xcm8zay0yVFQ0b3M0T3JtbGJYRVM4bFlxZ2RGZnFuQnlrWldaUlNOVGN3aG9aMWdRMHI2YktCU291VjdELUlXUWxvV09TWlRybGx1NXlEQWRVa2Vkb19IYV9kTWR2bTNqN1QtWkF0bW53WXlISHdBNE5mNVEtYXpVYk5HMVoyZkxiS0JqcWdCbEZqLTNCd0Q2dVZ6bmFBYm5TWVBsRHZUZlFfQnJnV0loMmxtT2tn?oc=5",
+  "date": "2026-12-07T16:32:51.000Z",
+  "summary": "",
+  "publisher": "CoinDesk",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "69f141d34625",
   "theme": "listings",
   "title": "Dual-Listing Curbs Stall Subsidiary IPOs, Squeezing Conglomerates",
@@ -17506,6 +17650,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-11-24T23:46:47Z"
+ },
+ {
+  "id": "6aa8b47e3b14",
+  "theme": "targets",
+  "title": "Investing platform Trackk receives $8 million in Series A funding led by Z47",
+  "url": "https://www.zeebiz.com/startups/news-startup-funding-news-today-investing-platform-trackk-receives-8-million-dollars-in-series-a-funding-from-z47-lightspeed-info-edge-ventures-comedian-samay-raina-anil-goteti-406562",
+  "date": "2026-12-07T00:00:00.000Z",
+  "summary": "Indian Gen Z-focused stockbroking and investing fintech Trackk raised an $8m Series A led by Z47 (formerly Matrix Partners India), with Lightspeed and Info Edge Ventures participating.",
+  "publisher": "Zee Business",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T22:51:44Z"
  },
  {
   "id": "6ab2777c55f6",
@@ -17746,6 +17902,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "6c520fcff4e9",
+  "theme": "targets",
+  "title": "Vietnam's AI company AI Hay raises new round led by Gentree, funding totaling $26M",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEllSElEVC1kTFI5QUlhNHNxcklKUTBQQUpwemI3M0RPcm0tYWdobWdLN081eTZKRE1ySUZfRXUyQmp0dUNNVUJkOEt1OGg4cFJybHVGaXB3UEZqdmZaN1NCSFdRRC1MdWdsREVndTlFbHd0OHVkZ2dhUVlZaVFYTGtqTEZHeFVNU1hROGRpU2ttVUNmSGZXV1F6bVM1N3RjTXlTLVM2eEhWcGxwWWJvdHNEUUtoUQ?oc=5",
+  "date": "2026-12-07T08:23:10.000Z",
+  "summary": "",
+  "publisher": "TNGlobal",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "6c53cde0bc7e",
@@ -18610,18 +18778,6 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-22T23:49:28.706Z"
- },
- {
-  "id": "70a613a9f0c5",
-  "theme": "ma",
-  "title": "UniCredit acquires stake in German fintech VC Trade",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcFJpc2tBWEZEZnduUzZoRnlBc3hEZ3cydHNoOG9MTjdEWXZUZjdlWjBOXzVGMzg5REhkZlpKRW1fcThTWlpUWTd4c3hqMzYwZXRiU2dGZXIxbGZROHhmTGlRSXFNQ0d0NEdqcE15aThleGZ3RWVGUE1ibV9QM3ltT1BtSXg2M1JrQXlHbW1NWXJNU1ZydV9XRm5B?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Finextra Research",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-07T11:38:17.671Z"
  },
  {
   "id": "70b6275ced05",
@@ -20052,6 +20208,18 @@
   "firstSeen": "2026-10-07T11:38:17.671Z"
  },
  {
+  "id": "78ef59a37561",
+  "theme": "platforms",
+  "title": "Anthropic Launches Claude for Apple Watch",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPd3BGNE5wTEZDUTdadFlMSnplRTRiWEczalRRYXJJTnVhRUJaOHNrOWRZZFpJNUNqcjByRWY3X2tOQ3hzSEl6Rmh2X3NkaDRLUl83S2pwbEk2bDg4X3NhWXdJSjRrLXBYTW9xQlI3ckdVQ3F6ZG1MRDRXRV9WTlQzQQ?oc=5",
+  "date": "2026-12-01T19:45:00.000Z",
+  "summary": "",
+  "publisher": "iClarified",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "78ef6d963c78",
   "theme": "platforms",
   "title": "Weekly Rundown: Waystar integrates into Google Cloud’s Gemini for healthcare; Oracle debuts AI agents for clinical trials",
@@ -21048,6 +21216,18 @@
   "firstSeen": "2026-12-01T22:51:19Z"
  },
  {
+  "id": "7f1597824f18",
+  "theme": "listings",
+  "title": "Bain Capital-backed software firm WHI cancels IPO after cyberattack",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOME9LdjctZnJYY1A4SjN0T0ZYUmtNVWdhVk9HamJBQXk5djJOTWZtc25jM2tzQTYzd3F6akhGNWtBNTdkV2pKdVVqQ2wwWDZ3X2tBRFVCcG53eHF4T2VGdmdKWVZJY1cxOXNJVkRiR25XaEt1eGlFODNJZGJjRFBydXZnd0tvalctbjRiM29FZmJfaTBDdGNCcU1NVjEwandOc3RhbWh6dFk5Xy1CMlpDWXA3VGgwZkt6Y3B0U3Q4VktFTjhXRThwcDhsaWJIeHZhdkHSAdcBQVVfeXFMUDlseDFUQnZEQmRDT2NubUw5WXY0b1VwS2F3NUFMbkQ1dHFJMmJybEpXZk1QYWVpbHQ4NWxhWHRqTlZNNEE5MldTemphaUNRQnpITmtNdzRWQjZWOXVQNVQ5YVZ3bmJMTkdHOUlZZnJodVdsbWFnWFFaYlhMVDNOQjRuY0RCZFlRcG90dlZETzdDVmxxcUJGSTVVZTZaaXZrSEl4TlotN1ExVGJ5a0x6TmgxVkgtRFRaYlc3QlpjYkExcU4xWmI3eTlHRTd3MDE3U0wzNUV4N2s?oc=5",
+  "date": "2026-12-07T02:12:54.000Z",
+  "summary": "",
+  "publisher": "Business Standard",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "7f26643b5110",
   "theme": "sponsors",
   "title": "SoftBank credit default swaps hit highest level since 2022 as AI funding worries grow",
@@ -21082,6 +21262,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-11-27T23:46:58Z"
+ },
+ {
+  "id": "7f6b17ca36e2",
+  "theme": "listings",
+  "title": "SmartNews prices its Tokyo IPO at ¥1,400, the top of its range",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmhxMWNEZFYtcFBVdmNUV1ZxODItVVBJcm1XZkhYSWZ1VmgydzBvSjFIalJzT3hSQ3h0OWpjVndOaThodlVSeTZRZUVVRFVwbS1KdjdpX2dWUWZlTXRILWE2c0FUcm1fZHk5RVBsd3JpX1FIWjZTa19KZ1M0UUZGMk9iOUN6RWs?oc=5",
+  "date": "2026-12-07T08:32:07.000Z",
+  "summary": "",
+  "publisher": "MLQ.ai",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "7f79ae4e9254",
@@ -22704,6 +22896,18 @@
   "firstSeen": "2026-10-31T23:49:22.811Z"
  },
  {
+  "id": "89e159020940",
+  "theme": "targets",
+  "title": "Sarwa Raises $40M Series C Led by Portage, With Tencent and Inovia Joining",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMVZOQ3JvcDlpWUp3VUlncWpmY0ljRktCdVdPeUc5OVhvZW5HX1lPRl9HRU04cWxJNURISXRDczlkdk9YVUpLYzNIaTBpRDBmSEliLV9NTFA1TEJWakRYWWJjY3c5UW5vZFF3Nzd4LTdXR1BBTE5TQXRWUmpZRHUtRVdxNVlDNmdRMWxLMkNMcUc5dHJFWHBhOWl2dmRVWmJJ?oc=5",
+  "date": "2026-12-07T12:15:14.000Z",
+  "summary": "",
+  "publisher": "أراجيك - Arageek",
+  "source": "rounds",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "89e1c897fa47",
   "theme": "listings",
   "title": "Hong Kong set for more diverse IPO pipeline in 2027, Citigroup says",
@@ -23820,6 +24024,18 @@
   "firstSeen": "2026-11-25T23:47:00Z"
  },
  {
+  "id": "916c94a65532",
+  "theme": "ma",
+  "title": "F5 acquires Zenity to strengthen security AI agents",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVZ2Z3JwWTllYWpXM0EyVWlNd1QxUHdyMUdGS0NaQ0Z0NEphdkFJV2xFNzI1LUVvYjlHMXdnUmpjSVlZVm9KX0o4WDdJbEt6N3pUNlowSkg5cU5rNnZJckRzSy1XdGJQQkpFQkw0R0lrYkFzYzZPdHBFRHp4bmV4TllseXVMSWFtaFBPYi1pRzVCbkxna09OeUN4djdoUQ?oc=5",
+  "date": "2026-12-07T10:04:58.000Z",
+  "summary": "",
+  "publisher": "Techzine Global",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "916fcb83b47a",
   "theme": "platforms",
   "title": "Alibaba Launches Qwen Glasses N1 for 2,218 Yuan",
@@ -24214,6 +24430,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-30T22:52:21Z"
+ },
+ {
+  "id": "939c03697838",
+  "theme": "targets",
+  "title": "Polish AI coworker startup Viktor raises $100M from DST at a $2B valuation",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWDlhSGd5T3JDSXh5NGtqVG1POHY5S0h0OHcxdTNYMkZLdmZ5bVEtYVRiYU0tMmd4amlWRE5WUmJ0NGV2WDdaTUxPa2xFaU8wOHVNbWdWRUFsM3NMTmdoVXhYLXVnVDA1SEVYZ2hkQ09UQWRCRmVSSlZYTHJOczNKTnV5U0xQQVBYLV9BWVk1MUFzRnhicjhfSg?oc=5",
+  "date": "2026-12-07T16:17:07.000Z",
+  "summary": "",
+  "publisher": "MLQ.ai",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "939db5cd2491",
@@ -24622,18 +24850,6 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-12-01T22:51:19Z"
- },
- {
-  "id": "95d917512cda",
-  "theme": "listings",
-  "title": "Longsys opens flat in Hong Kong debut after US$903 mil listing",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFdNWXF3SnVhV1lLOEpVazVNbzI5cGNUazZrOUs5eGc2SS0zZ2JOQjYzT1lrTE1kTXY2bTdRdW84N1kwWExZbDVYYm9GOFZLWTJjaVQ3cUxUZmVMemkzT2RQWHBYeFRWZ3hqT011QUFyNVdIbk9Zem03S0J6ZzN4ZVBOWkgyTTFFZlFyS2ZIaHRDNWhqTHppVkZsZ2p2YW16ZHpV0gGoAUFVX3lxTE5NN0xyR1BxWFZVektQYzE4cHhIM0JoVjFUTklPRzZhamVjWkM0MUlNNHZhWmpUQWRRQ01oY3FFT0NkNnF5YmFtdC1WMzJ2YXRyT3pFcnR2d08wUlMwUWowY2lZT2dlaVVBdnBoVU9lb0t4VHdCNEE3LU14SmlEMXlYX2IyUWJsQ3lheEd6WFFhcDJHelBtU1ktZFJZS0M5ampUdnE5LUo2aw?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "The Edge Singapore",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-13T23:47:46.538Z"
  },
  {
   "id": "96120ee376bc",
@@ -25678,18 +25894,6 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-11-08T23:54:52.325Z"
- },
- {
-  "id": "9d97cabfbab3",
-  "theme": "ma",
-  "title": "Anthropic reportedly walks away from US$6 billion acquisition of AI startup Decart",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdHVCZlhzVlZwWFZTVUZQQzc5ZWFvQkxpaUVJZTJQcV9JUGlBX1JNWHpNTGpkWGd1SmU0LUx2b0Z0Y1NUR1VfS3UtUUxxcUF4cG1wTnlFR1lGaTM3NmY5MURob3NfcXRHVmZKOC1QV2RJNG9nMFVfNDlLREdjNWwtRXd3NHllMjRqMDU2Ujd2UmJrdWxpSU93VlBkOGxKQWMxNVFkSVJBcVFDb2pzSWxzWUZ5dVR1ek1BcjhBX3ZoSjFHWldzY2NDVjVuaw?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "The Business Times",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-07T11:38:17.671Z"
  },
  {
   "id": "9dc8b539e639",
@@ -27696,6 +27900,18 @@
   "firstSeen": "2026-10-05T07:46:33.871Z"
  },
  {
+  "id": "ab475f2b6ccb",
+  "theme": "targets",
+  "title": "Sarwa lands $40M Series C from Portage, Tencent and Inovia",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXk2T1VnQ0hDMXltRDIyaUlYSmFuYURPXzE0ZXByTWlXTXNlbjBHazQ1MlFiSTJybWtqeGo0R3IwV2R5R2RsZWE2dEZPQ2wxSUhGc01paWFkanZDbzU2b2RxRDItS21GVlVWOXVFNDc0X2dsdVM3VnpfSnR1UmZ4ZW03STJFVEtlUUtVSHRLV2Z5WFpE?oc=5",
+  "date": "2026-12-07T05:13:14.000Z",
+  "summary": "",
+  "publisher": "Dealroom",
+  "source": "rounds",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
+ },
+ {
   "id": "ab6f26f5cbbe",
   "theme": "platforms",
   "title": "Alibaba's Qwen model shows unexplained security behavior during testing",
@@ -28762,6 +28978,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-11-11T23:48:24.761Z"
+ },
+ {
+  "id": "b20b4d951539",
+  "theme": "sponsors",
+  "title": "SoftBank credit risk surges to highest level since 2009 on OpenAI concerns, Bloomberg reports",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjdpd2tTTUQ1cHFQeHdGMUtFMWFJcWdCeUtpWVJBNzJ2cVphU0ZrTFhHMkg4MVNnR1U4T014OWk4YnNUOWo4MTBlZHk5XzhoNUZfN2pXZ0RDWUhhMG1FLTI4UV8tQXhNMjNTMHR0MXMzdzE4cWxJSHppb2owVDNySXJ3WU5NUi00TlJORC1jVS1TLUlwNFpDOUo2UmZEYlE4X1lFR01oUlJselg1NXBoM0RaZw?oc=5",
+  "date": "2026-12-07T05:17:07.000Z",
+  "summary": "",
+  "publisher": "MLQ.ai",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "b24bd0ea1257",
@@ -29940,18 +30168,6 @@
   "firstSeen": "2026-12-01T23:46:40Z"
  },
  {
-  "id": "bab3fcc3d924",
-  "theme": "targets",
-  "title": "AI Startup Cognition Raises $2 Billion at a $48 Billion Value",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX1ljLXNmeGJFRWE1ZXcyYXRvZlFTcjE1aUxEZTZUV2JJVDFReVhZYWlwUHBTckRjV18yOG5DQUVjcnJTQ2dqVTVfQVZDaTMxbnJXUGV2WDNzOWFZSGpNbHNJdURUWkQxNV9xQ2Y2aVFiX0lrUXZoMnlpclpISF81c3B1Sm5rRXNrTVcwd0E3aWNScWhmeHNZVjNOcXY4V19MX1Y4SDlvSjkteTVJWDU4?oc=5",
-  "date": "2026-09-08T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Bloomberg.com",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-07T11:38:17.671Z"
- },
- {
   "id": "bac85beb0c8a",
   "theme": "listings",
   "title": "Asian stocks fail to get a lift from Anthropic's IPO pricing",
@@ -30190,6 +30406,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-05T07:46:33.871Z"
+ },
+ {
+  "id": "bc9ee7a29e23",
+  "theme": "ma",
+  "title": "Fletcher King acquires majority stake in AI software firm",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2tRY3ZkcmNKMkdWbEFpS3pzNWVFcGtkcVhZeG5EdF9IZkNEbUY1bnNxeXVJSHNpeVlCOG5HYUV5Sll4NFdFYTZBSDBDZDBRTnlTX3dwc29zUTZsVW9fRFZmVXJxYm9MazVUTXlHeEMyUTM5MHlqWnlzS29FQXNHOVJ3TVQ1eU9MTjBDM0R1WXRzMUFaTkVQQWd3?oc=5",
+  "date": "2026-12-07T08:13:01.000Z",
+  "summary": "",
+  "publisher": "Green Street News",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
   "id": "bcafe707113b",
@@ -34728,6 +34956,18 @@
   "firstSeen": "2026-10-07T00:18:46.308Z"
  },
  {
+  "id": "d89ff6c27dd5",
+  "theme": "listings",
+  "title": "WHI Holdings cancels ¥105 bn IPO, Japan's biggest of 2026, after cyberattack",
+  "url": "https://beinsure.com/news/whi-holdings-cancels-ipo-after-cyberattack",
+  "date": "2026-12-07T00:00:00.000Z",
+  "summary": "Japanese HR software company WHI Holdings, owned by Bain Capital and GIC, cancelled its Tokyo IPO (about $658m at a $2.4bn valuation, set for 15 Dec) after a data breach at a subsidiary, per reports.",
+  "publisher": "Beinsure",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T22:51:44Z"
+ },
+ {
   "id": "d8a86165cd77",
   "theme": "ma",
   "title": "Harlem Children’s Zone Acquires FinTech Platform Goalsetter",
@@ -37162,6 +37402,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-07T11:38:17.671Z"
+ },
+ {
+  "id": "e8d2d72ce2ca",
+  "theme": "targets",
+  "title": "AI data startup Datology raises $100 million at $1 billion valuation",
+  "url": "https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305",
+  "date": "2026-12-07T00:00:00.000Z",
+  "summary": "DatologyAI, a US AI training-data curation startup founded in 2023 by ex-Meta and DeepMind researchers, raised $100m at a $1bn valuation; ARR reportedly grew from under $3m to over $30m in 2026.",
+  "publisher": "Reuters via Investing.com",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-07T22:51:44Z"
  },
  {
   "id": "e8d3b98b9ac3",

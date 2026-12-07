@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Mon 7 Dec, 07:46 SGT
-14 new stories since the last publish.
+SSG Newstracker · Morning Brief · AI & Tech · Tue 8 Dec, 07:46 SGT
+19 new stories since the last publish, 1 hot.
 
-1. [WARM 52] Cheque-in: 5 ANZ startups kicked off December raising $232.7 million
-   Targets · Startup Daily · 4 Dec
-   Why: ANZ raised a round in India or ANZ ($232.7 million) in AI: a future target, priced today.
+1. [HOT 76] WHI Holdings cancels ¥105 bn IPO, Japan's biggest of 2026, after cyberattack
+   IPOs · Beinsure · 7 Dec · 2 outlets
+   Why: WHI Holdings has pulled or delayed its listing in Southeast Asia (¥105 bn) in software: the window is shut for now.
+   Call: A pulled IPO is a future sale: note the owner and the asset, and who the sponsors in the sector are.
+   https://beinsure.com/news/whi-holdings-cancels-ipo-after-cyberattack
+
+2. [WARM 60] Vietnam's AI company AI Hay raises new round led by Gentree, funding totaling $26M
+   Targets · TNGlobal · 7 Dec
+   Why: Hay raised a round in Southeast Asia ($26M) in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://www.startupdaily.net/topic/funding/cheque-in-5-anz-startups-kicked-off-december-raising-232-7-million/
+   https://news.google.com/rss/articles/CBMitgFBVV95cUxPOEllSElEVC1kTFI5QUlhNHNxcklKUTBQQUpwemI3M0RPcm0tYWdobWdLN081eTZKRE1ySUZfRXUyQmp0dUNNVUJkOEt1OGg4cFJybHVGaXB3UEZqdmZaN1NCSFdRRC1MdWdsREVndTlFbHd0OHVkZ2dhUVlZaVFYTGtqTEZHeFVNU1hROGRpU2ttVUNmSGZXV1F6bVM1N3RjTXlTLVM2eEhWcGxwWWJvdHNEUUtoUQ?oc=5
 
-2. [WARM 46] Southeast Asia startup funding drops to $27.1M in November 2026, down 96% from October
-   Targets · TNGlobal · 4 Dec
-   Why: Southeast raised a round in Southeast Asia ($27.1M): a future target, priced today.
+3. [WARM 59] Thailand's Papaya raises $3 million for restaurant AI
+   Targets · TNGlobal · 7 Dec
+   Why: Papaya raised a round in Southeast Asia ($3 million) in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://technode.global/2026/12/04/southeast-asia-startup-funding-drops-to-27-1m-in-november-2026-down-96-from-october/
+   https://news.google.com/rss/articles/CBMiggFBVV95cUxPZkI1S19HQ3dFczh5YlMxUG1lRTBQMFp3T053dzl5QUwyZXpZcWlOczBZMk84dldXZldBMzhscjVLUjRUU1cyaXk1cWwwM3owbWQ1dWVXd3VYYW5wVlg3MjhiZWRFQ2puT1h4bXlvMFVWNTFXV0JJR2dBN29iY29BLV9n?oc=5
 
-3. [WARM 44] FarMart raises $35M in Series C led by overseas impact funds
-   Targets · YourStory · 3 Dec
-   Why: FarMart raised a round in India or ANZ ($35M) in AI: a future target, priced today.
+4. [WARM 54] Investing platform Trackk receives $8 million in Series A funding led by Z47
+   Targets · Zee Business · 7 Dec
+   Why: Trackk raised a round in India or ANZ ($8 million) in fintech: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds
+   https://www.zeebiz.com/startups/news-startup-funding-news-today-investing-platform-trackk-receives-8-million-dollars-in-series-a-funding-from-z47-lightspeed-info-edge-ventures-comedian-samay-raina-anil-goteti-406562
 
-4. [WARM 40] Omni Partners' Infoshare+ acquires UK council software firm Ascendant Solutions
-   M&A · Dealroom · 4 Dec
-   Why: An acquisition involving Omni Partners Infoshare+ in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://dealroom.co/news/
+5. [WARM 46] Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan
+   IPOs · Bloomberg · 7 Dec · 2 outlets
+   Why: Tata Sons is heading for a listing in India or ANZ: the comps are about to reset.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan
 
-5. [38] Naver, Kakao to Roll Out AI Agents This Year in Showdown With OpenAI, Meta Over 'Assistant Supremacy'
-   Platforms · BigGo Finance · 6 Dec
-   Why: Naver Kakao shipped a platform move in AI: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every AI target in the pipeline.
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE9YWHZ5Ul9kZXhHTE9zdEFqUm5aNEwxWUJ2ZE5IbFg4VEdINHZWVm5JMmNQOXEyb1ZoMGNQTTRWYzl2N2wxa051TTlQbll2aDJTWlFxUi16Y083TXI4T1FnTFhETXlobDV0RlF1Tm9rYVVKd0o0ckE?oc=5
+6. [WARM 43] Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal
+   M&A · CoinDesk · 8 Dec · 2 outlets
+   Why: An acquisition involving Chainalysis ($100 million) in fintech: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
+   https://news.google.com/rss/articles/CBMiygFBVV95cUxOanVFbFp3U3hHY1pZb05FdXdmZk4xcm8zay0yVFQ0b3M0T3JtbGJYRVM4bFlxZ2RGZnFuQnlrWldaUlNOVGN3aG9aMWdRMHI2YktCU291VjdELUlXUWxvV09TWlRybGx1NXlEQWRVa2Vkb19IYV9kTWR2bTNqN1QtWkF0bW53WXlISHdBNE5mNVEtYXpVYk5HMVoyZkxiS0JqcWdCbEZqLTNCd0Q2dVZ6bmFBYm5TWVBsRHZUZlFfQnJnV0loMmxtT2tn?oc=5
 
-6. [38] Astrobase Space Technologies raises $75M in Series A led by Peak XV
-   Targets · YourStory · 30 Nov
-   Why: Astrobase Space raised a round in India or ANZ ($75M): a future target, priced today.
+7. [39] F5 acquires Zenity to strengthen security AI agents
+   M&A · Techzine Global · 7 Dec
+   Why: An acquisition involving Zenity in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMingFBVV95cUxQQVZ2Z3JwWTllYWpXM0EyVWlNd1QxUHdyMUdGS0NaQ0Z0NEphdkFJV2xFNzI1LUVvYjlHMXdnUmpjSVlZVm9KX0o4WDdJbEt6N3pUNlowSkg5cU5rNnZJckRzSy1XdGJQQkpFQkw0R0lrYkFzYzZPdHBFRHp4bmV4TllseXVMSWFtaFBPYi1pRzVCbkxna09OeUN4djdoUQ?oc=5
+
+8. [39] Fletcher King acquires majority stake in AI software firm
+   M&A · Green Street News · 7 Dec
+   Why: An acquisition involving Fletcher King in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMimgFBVV95cUxQa2tRY3ZkcmNKMkdWbEFpS3pzNWVFcGtkcVhZeG5EdF9IZkNEbUY1bnNxeXVJSHNpeVlCOG5HYUV5Sll4NFdFYTZBSDBDZDBRTnlTX3dwc29zUTZsVW9fRFZmVXJxYm9MazVUTXlHeEMyUTM5MHlqWnlzS29FQXNHOVJ3TVQ1eU9MTjBDM0R1WXRzMUFaTkVQQWd3?oc=5
+
+9. [39] Wield raises AUD $20 million seed round led by Khosla
+   Targets · CFOtech Australia · 7 Dec
+   Why: Wield raised a round in India or ANZ ($20 million): a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYUlfaHZjOWlKbjhMVzhETFN5OUgxNklyMnZuYV96MmZ0ZHFjeDBCal9PMi1aUXZqVU84NGJlTE5XY0lJNV9QLVo2dEdHdXg0QkxJYjc1dm5KNnpNdVVDaXBYd1dQc2FGMFBXd1ZyNWtRX1FGVnZPdl92YmFoYUVUVE1MbzhMaDlm?oc=5
 
-7. [36] ITOCHU Reports Completion of DENTSU SOKEN Tender Offer
-   M&A · TipRanks · 2 Dec
-   Why: ITOCHU raised a round in North Asia: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://www.tipranks.com/news/company-announcements/itochu-reports-completion-of-dentsu-soken-tender-offer
-
-8. [34] Veeva nears six-month low despite Q3 beat, guidance hike
-   IPOs · Seeking Alpha · 4 Dec
-   Why: Veeva reported numbers: the public comp for the sector moved.
-   Call: Update the comps set before the next pitch.
-   https://seekingalpha.com/news/4525032-veeva-stock-falls-despite-q3-beat-guidance-hike
-
-9. [31] Salesforce Analysts Split After Earnings Sell-Off and AI Debate
-   Platforms · www.tokenpost.com · 7 Dec
-   Why: Debate reported numbers: the public comp for the sector moved.
-   Call: Update the comps set before the next pitch.
-   https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Zmh3NmdXSnFYYnhadlYwQXJXTGdOaFplcnhJbnJYWmxNY1lqRERJN0NyalJEaVVhUFpoY3pVLXJfNmJnQThoZ0x2UU5ES0U0WE40MkxkVzE?oc=5
-
-10. [31] Adobe Earnings Preview: Options Price an 11% Move as AI Fears Hit Software
-   Platforms · TradingKey · 6 Dec
-   Why: A pricing move by Options in AI: margins and moats in the category shift with it.
-   Call: Re-run the pricing assumption on any AI target under review.
-   https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWHhxQTg3RG8xWWhLcWl5Y2pZOXBYb01aTTQtLVgzMUtrdkw1aEhyRzNzTHJUWXJTczJlcEgwX2tBQ1I2ai1ZaExRdFFMVHNzMHdUakdkY0pQY1BlYUE5N1dVRkNtNHFEWTBoSWtDNWotSGJPWE9BSW5STjRLQVJYZzk5dU40MEdRN2VyaGRRVjZRSlNtdmo5YUNMN1kxZFB1X3V2ZzVHTC1qRmRhX3pia1dzZUZ6eVdrT244QVFBMUk5LUNRUTJzbFlJQk9oU0JqZUw2YmFLM3B1R3NQb2ttUU1yQ01NWDlnSHYzLVhZVTE?oc=5
+10. [38] StepFun, Infinigence halt Hong Kong listing plans
+   IPOs · Bamboo Works · 7 Dec
+   Why: StepFun Infinigence is heading for a listing in North Asia: the comps are about to reset.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXU0c0ZicWpWMWxpbjdGb3V0ZjF6V0xXZlpHYUp1emVDemNOYWtRbWNFd255d1YzT0xXcFBTbDhXblZGV2VrQlc3ZWlraEhuREVjYnlFQnBBRTFhYWNPSEM3MDNMS1BNUmxSZm52cTBoTVdCbFEwOXZYLVJGaENBcGFB?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
