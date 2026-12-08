@@ -1,64 +1,52 @@
-SSG Newstracker · Morning Brief · PE Clients · Tue 8 Dec, 07:36 SGT
-11 new stories since the last publish, 5 hot.
+SSG Newstracker · Morning Brief · PE Clients · Wed 9 Dec, 07:36 SGT
+8 new stories since the last publish, 2 hot.
 
-1. [HOT 74] Woolworths’ customer data for sale on hacking forum; Warburg quits $3b race for Ingenia; Goldman’s 13 Buffett-like ASX picks
-   Warburg Pincus · AFR · 7 Dec
-   Why: Warburg Pincus is in a live process for Woolworths in India or ANZ ($3b): bids are moving and the diligence window is open.
-   Call: Call the Warburg Pincus India or ANZ deal team now: confirmatory tech DD, and a red-flag view on the stack if they are not yet in exclusivity.
-   https://news.google.com/rss/articles/CBMiiwJBVV95cUxQOGdUaHhsTjVjVmRxaGZRLTdpWXZuX3QwZXlUVm8zTUNuVVNhQlpfODN5Tm9XSUlQeDRHbWkxVUV2bFlqdmljam02LTlvU1hmcmFfZ0EyZnZkSUZJc0JieVdRU3ZtUU03YUdGYk9rZDZiNXpSMl9wZ3FRbVZvNTBmeERwckdseW1Iak9RWDZMaUh0VGx4cHFpYVhOcWdPSENKN0xpUlp5UjdNajg2WXQ3bzFKMkQ4UVdkRGVHUVJIX09VS0dXSU5vS0c4MkNkT1ZRWEg4XzdUWHJXS1RnU2FadWdPZlktbC1BQmc3cm0zRGxILXVVeklDS3ZKMURsX1lQbFNOelg4Z3VpRWM?oc=5
+1. [HOT 67] Atomberg IPO: A91, Jungle Ventures, Temasek eye up to 13-fold returns
+   Jungle Ventures · The Economic Times · 8 Dec
+   Why: Jungle Ventures is preparing a listing of A91 in Southeast Asia: pre-IPO tech VDD and the equity story get scoped now.
+   Call: Call the Jungle Ventures portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
+   https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZjZjTnBPTkNuQU04dkFPU1RiS3g0X2Z6Wkp4LTNaclBhOHEwbmtISWdpNlY1cmw0aFFjcnM5ZmhNV2NBVmpCZFQ5enhWbnB1eTRUNEw0eGt3QkwwWjFhVmp2LUR2Z05KYnRaVFdlVW1WYU5Ld1M3Szl4WDF3NTJrbE41eXRMdXFpYWU2VUp3WXBTbnYzZlkyMFlqNHhvUE9zelRuMldzTkw1bnhVblpvSm1zYW92OWdfZ1lwWVp4VlQ0WDFndldXbzRVRU5TMDFTTTRjWUptRzRIQVk?oc=5
 
-2. [HOT 71] Ex-Paisabazaar CEO's wealthtech startup Hofi in talks to raise up to Rs 270 crore led by Premji Invest, Jungle Ventures
-   Jungle Ventures · The Economic Times · 7 Dec
-   Why: Jungle Ventures is in talks on a growth round in Ex-Paisabazaar in India or ANZ (Rs 270 crore) in fintech: a lighter, faster confirmatory tech review.
-   Call: Call the Jungle Ventures growth team: offer a confirmatory tech review scoped to the round’s timetable.
-   https://news.google.com/rss/articles/CBMihgJBVV95cUxOWU5pTVFLQU9sanFCUHdvdnlzY3RmRWF5TDRnNmw0a3V1YS1yMnVYVnpXUzRpdXhNaTFfMFd6NWdxemY5RzFVZl9tVXBLeHRVSEdoYXIxRm5YVHFya013cFNGZndTZEZDalByLW9PU0xhc2V1ZmlEUHYzQVRIbHpPZmJadEdrQndGUjJDLVV5UTJqWjRrTFBMVFM5VVB1cG1yeXNNaFpodWgwLXFmZVU3TDB2Z19LbTREODdmUTJFTnhrekJpNjZrRjBGbnQ5MVBneUJEZl9tTUdIQ1Jpel9ENjEyUjZHTTJFZEVuX2E3UVNFRHFoc1g0Z1lWQzBUcmsyX1lJOHRB?oc=5
+2. [HOT 67] ByteDance CEO Takes Over Seed AI Unit: What Changes
+   KKR · explainx.ai · 8 Dec
+   Why: ByteDance, a KKR portfolio company, is buying Seed in Asia: the integration plan is the open question.
+   Call: Call the KKR deal team covering ByteDance: stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDR5ZnR3NjBESkF5M2hvQU4wWnZkWmI3aThob3J0WEZ0bkxTdDdKMlVETG4zTkFrcnItRTdrTUkycmxsVGJLSFlrMy1ZajBneDJ3MTJyRFYxdnJlUmlhUlBnTzZhQUZlVFZqUlowbW9FMTF0OWtrMEM0U2FvcjltVkxtckdMR2g2d0w4TEZEU1pqUW5vTlNKM3BXVmVRaUtBM0JwSDBqZVQwM1dBNnpBT1E4WlM5eG5CUVh6V3RJZEhhQQ?oc=5
 
-3. [HOT 70] Warburg Pincus-backed MoMo explores Vietnam IPO
-   Warburg Pincus · Private Equity Wire · 7 Dec
-   Why: Warburg Pincus is preparing a listing of MoMo in Southeast Asia after 7y 11m, in the exit window: pre-IPO tech VDD and the equity story get scoped now.
-   Call: Call the Warburg Pincus portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
-   https://news.google.com/rss/articles/CBMiigFBVV95cUxOaDlUWHVBZTE1UU9EZHRsY2lsWHEwT2VHdkxfYTBUM0cyMXVHajE4aFZfME0xZWkxeTBoSUZjR1dlNlhoTkdGY09tN2tDSVdVazU4OXV1Q2tKYXpXVlBkS0lWWE5INEU1SUQyY04teC1qWG9WS1lDcUhoSGFfOVB6elBZZzBQSHZQMHc?oc=5
+3. [WARM 55] South Korea's Lotte Rental to Delist in February as TPG Completes approximately $1.5 Billion Buyout
+   TPG · BigGo Finance · 8 Dec
+   Why: TPG has completed South in North Asia ($1.5 Billion): the value-creation window opens.
+   Call: Pitch the TPG portfolio team on tech roadmap, platform consolidation and R&D productivity.
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE1GSTI2TF9nb0REc0c2eDFOcnRiOFpyaVBvZjdOalRfby1OaTZHRV80MExFWENzdVlMUVEyMDlCb3owQkZRSXNrWVpBXzVtSzczY3lzdWR5NEtSS2tOREk0b1pKc0o0OHVjb2Y5Y2hzQVg1cnFvNkE?oc=5
 
-4. [HOT 67] Partners Group stock weighs USD 300m-500m Indian InvIT stakes
-   Partners Group · AD HOC NEWS · 7 Dec
-   Why: Partners Group is reported to be moving on InvIT in India or ANZ (USD 300m): a buy-side tech DD is being scoped now.
-   Call: Call the Partners Group India or ANZ deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT05zQ3VGREVqQlk3TVkxcEs1djZJQ1JLdXRvb0ZGNDY0WGdHMEhQMldmbDhDWnZTSmFYcFhvTVZFeFNscUQyRTRqM3RPZlJBQjV4bjBpRjlXV2V6REszZWVlLVh4c0M0UXNkcGtNMGFOQXNOeTFhcUJLTlZfSEpHem9kaC13YlZpR1JwaF84WlB4aG9WNTJkenlFVF9yUG9fSXRCbnBwSHZ6TGg4X0stc2FkX0pnRDVrNHdJQ2dXLTR2Zw?oc=5
-
-5. [HOT 67] Warburg Pincus Withdraws $1.5 Billion Offer for Australia’s Ingenia
-   Warburg Pincus · WSJ · 7 Dec · 6 outlets
-   Why: Warburg Pincus has walked away from Ingenia in India or ANZ ($1.5 Billion): the asset is still for sale.
+4. [WARM 53] Warburg Pincus abandons $1.5bn Ingenia takeover bid
+   Warburg Pincus · Private Equity Wire · 8 Dec
+   Why: Warburg Pincus has walked away from Ingenia ($1.5bn): the asset is still for sale.
    Call: Call the other bidders’ deal teams; the one that stays in needs tech DD.
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXhIMUV4djZoN3RaM3lZVmsxSTlNalNkaXRvUUVtSzFMREF6Q2JrQUx0czZWZ2M2SldZUHphazlWdG5pRlpaVnF3b1dWcHplTFNtd1g3TW96NDNIczVtd2tMMGdTWGFVQ053NUREcjhXbVVuNkNJdTdOVFFWbU1aVDRzTDJEQWlEdV80VzBwVjFqQ2txOF9OTjVXYWpYNHF4LUZNNnN2bFB3LS1JMFE?oc=5
+   https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTZ5a09tY3ptRjdUSklQTWd2eVlodkNYeEZuMHlmODd5RGpNanh4WWtta1BBV3kwQk14aGx2WGVuWEZqUmk2YXJZWU1VX21HRXRORGtiMEpxWHBSeFRzdXBtV29HV0d4bVZkMVB1VTZQWEtBMktzd0IzMFZINWFqOXc4QnhyWkRfODkwNmNn?oc=5
 
-6. [WARM 63] $1.1b Kakao-TPG arbitration pits exit rights against shareholder protection
-   TPG · The Korea Herald · 7 Dec
-   Why: TPG has agreed to sell Kakao in Asia ($1.1b) after 9y 5m, in the exit window: VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMiV0FVX3lxTE5JS09tWFpKbDZHaGRSc0ZBX1pFOHdwZFVwVWxQdlNnVmM4OVVsV1FPZzlIR1NtYjUzN2l0bUd3eDJXZU9IZmdBTjBlWVpTRGRlS3FmaE9CNA?oc=5
-
-7. [WARM 59] Warburg Pincus Buys South Korean Cold-Storage Logistics Center in Incheon for approximately $120.6 Million, Bets on Converting It to Ambient Use
-   Warburg Pincus · BigGo Finance · 7 Dec · 2 outlets
-   Why: Warburg Pincus has agreed to buy South in North Asia ($120.6 Million): buy-side DD is done and the post-close tech agenda is open.
-   Call: Pitch the Warburg Pincus deal team the 100-day tech plan, an AI-readiness review and, if a carve-out, the separation work.
-   https://news.google.com/rss/articles/CBMidkFVX3lxTFBQRWxVNi1rLVI3aGJTek96bURIVFFma2s3amI4eVVnUk1jRUlQMlBTVGQwQndJanRBYlV5Z3BwM0xZajdnRkM2RkZRc0pJOUJNUUZaRW9UX3pTVXE1UFpsVEpFank3NTJkLVU0M3RESjk0Ui00bXc?oc=5
-
-8. [WARM 54] TPG reportedly nears $6.5 billion deal for health plan pooler ParetoHealth
-   TPG · MLQ.ai · 8 Dec · 7 outlets
-   Why: TPG is reported to be moving on ParetoHealth ($6.5 billion): a buy-side tech DD is being scoped now.
-   Call: Call the TPG deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFNrRmJLLUZrdm55M1BkVDk5NXlQeFVnWWMweEtWVlRCQUtrNFlkQTJoellVZFBJaWU4Q1p1Y3pFWEFqM3VBc01VU0RwcTU2M2pIZ1lzeHBJMjM5MExfTlRxWll6OENMcklySFF2di05QTFhWENFdXNYUlhSOHV3bE05a0lraTd2VWFXenhMQVd0dml2S0huWg?oc=5
-
-9. [WARM 42] Partners Group in talks to acquire $500-M worth stakes in InvITs Roadstar, Shrem
-   Partners Group · Venture Intelligence News · 7 Dec
-   Why: Partners Group is reported to be moving on InvITs Roadstar Shrem: a buy-side tech DD is being scoped now.
-   Call: Call the Partners Group deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMizAFBVV95cUxOUmE4XzhDWC1iOXhYV01ycXJ1X0lrNHNtMHFGNVFOUGo2M1phNG1DaUw2eS1KYk92VllQSC1RRXljckxNQm0zSUJzRHhTcVE1YTFxS3pMUUVOblg4b1NFOEhvelFYT1gtQ3JDN1VkUU5jR1h4ZlVzQlc5dHNPZTVSTFlud1J4ODJHUVhDemdOanNjeFRUVXBlWU5fNTZlNXduaWZKcFRra2JXN0l3VThYWVo4WFRxMG9ManlCZmUyWnlHc2RWMVprbHhBNW0?oc=5
-
-10. [WARM 41] CVC Asia agrees to buy China contact lens maker Ginko from EQT
-   EQT · FinanceAsia · 4 Dec
-   Why: EQT has agreed to sell CVC in North Asia: VDD is spent; the buyer owns integration and EQT has proceeds to redeploy.
+5. [WARM 51] Clifford Chance, Weil Advise on EQT's Sale of Chinese Contact Lens Business to CVC
+   EQT · Law.com · 8 Dec
+   Why: EQT has agreed to sell Clifford Chance Weil Advise in North Asia: VDD is spent; the buyer owns integration and EQT has proceeds to redeploy.
    Call: Two calls: the buyer’s deal team on integration, and the EQT team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWjZxb25UUzF1ajlSVXBpZ3BnYi1RRGV0blpyUklUbkNWbUdvdGptOUZsRnF4UkRESkVMNHdzbHVRMXg0eFJJVm1GU19iRW1QWWllUTRZdUhTYjkwZTBPdl9pWk1fSHVMOUdHYktjRi13LWhtM0VHaUlOZGtEZk9KM1Z2aGNJTVV0YlN5Y3lZOXFLUXJsa3VqZF9JcEtiMmx3eUp3amJma0U?oc=5
+   https://news.google.com/rss/articles/CBMizwFBVV95cUxORF9uMWp4TVVIRkUxZmtVM29uNzNwRWkwcHBQb2ZSMUpNaUpjLTVzTWUyY1pKUTZQdWx0X0NUQnJUVjl5ZVlQTDFLV0VLUDlEMFBveFhjRmdjclQwLW1palRxS2M3NEtqRkxic1ZBaFlPUExtblozczlKelhvbG56QkNIY292OWVTU1NPQld0ZlNrdkFnT3RSZ05iMFk1Vmh1Nmd4TkNjNWpmYTY0WE9wMVZ6WmVYM0ljV3RsZDFiRno2bE1KRTM3c0tiYjloYk0?oc=5
+
+6. [WARM 48] TPG and CPP Investments acquire ParetoHealth in $6.5bn deal
+   TPG · Private Equity Wire · 8 Dec
+   Why: TPG has agreed to buy ParetoHealth ($6.5bn): buy-side DD is done and the post-close tech agenda is open.
+   Call: Pitch the TPG deal team the 100-day tech plan, an AI-readiness review and, if a carve-out, the separation work.
+   https://news.google.com/rss/articles/CBMimAFBVV95cUxPakJMNThWTzV0VDlpNFRoek1mcWJ2SldTeERMMWx6bHBQN1lxcVl5NDBCN1RrekJYR3kzd3h0eG9iSjI4bUgzSHVMN1ppVDFTRmpiSXhpblhQekhDV1F3eUE0TGpnckNSRXV4WFlUbDBXcmYwdjZMLXJjQUFleExmVUo1RTBQQWpxR09hREgyV25uRExqSWM4Yw?oc=5
+
+7. [WARM 41] EQT stock: Coller EQT co-leads EUR 1.1bn Bluefors vehicle
+   EQT · ad-hoc-news.de · 9 Dec
+   Why: EQT is backing Coller (EUR 1.1bn): confirmatory DD is likely done.
+   Call: Offer the EQT team an AI-readiness or scale-up diagnostic as the follow-on.
+   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPekZWeHdpRGkyb3hpdGVleGpFSHMxbHlvUGpnN2R2RlNPU0dDQzA4QVBQQ2FZMzQ4SUZxdi1hZXI5QUE2WU1ydXlBWXZ0QXhHTEh0T3FhM29UYnpFY3U0ell1RlBvSGtnRWVNdndESU9FSEZwOGxOdmFkY0R0MFhNTzFhTnhCN01heS1GdmMzNEFBRE00SVdYZU10OXl4dVBiT09zNURMRk05bWR5d1kwOTRfczRlR2ZubnMw?oc=5
+
+8. [WARM 41] Brookfield nears $700M deal for controlling stake in Eyewa, Bloomberg reports
+   Brookfield · Yahoo Finance · 4 Dec
+   Why: A portfolio company, a Brookfield portfolio company, is looking at Eyewa ($700M): tech DD on the target plus integration fit with the platform.
+   Call: Call the Brookfield deal team covering A portfolio company: offer target tech DD and an integration plan.
+   https://finance.yahoo.com/markets/stocks/articles/brookfield-nears-700m-deal-controlling-150045643.html
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
