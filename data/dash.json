@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T23:36:31Z",
+ "at": "2026-12-09T23:36:38Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 16884,
- "candidates": 326,
+ "archived": 16987,
+ "candidates": 328,
  "fromSignals": 33,
  "boltons": [
   {
@@ -253,6 +253,18 @@
    "title": "Fractal To Spend Up To ₹1,000 Cr To Acquire AI Startups",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXczWU5YaFdqbEEyMXd5ZHFCRHZ2R0FTVGFjdVhSMXQ4N2syMnRqNU5yME5PbndCdERDRnIzVlo5d0Mwang0UVNfRHFGYjRoeGVtZnZMdzIwQVBjaFJaNjhQM1BINEw0d1BNcHhFZUx4ZkE5Y0RjR1hzQTlXRmRaY0UzUG5PSnFfWW5DWnNOdw?oc=5",
    "publisher": "Inc42",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-11-14",
+   "month": "2026-11",
+   "firm": "tpg",
+   "portco": "delinea",
+   "buyer": "Delinea",
+   "title": "TPG-backed Delinea to buy software firm Fastpath",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNmRZYUNtQ0lqSVFiRW5sS3hwMWVxb0lheFhsQ2FaUnlYbG9ZUHN2azlpYzBkMzRxSGxyd0ZpVUQwOEJCUV9vRGo3QUYtRnE5ajFSTkQwa0xJUnlpQ1cycEstM0htazlzbEdzUHZHVlNnYXpmY2FUbXgyaDhJS3YyVFpWXy1hSXNIZ3RTcUJsc1FqUFRsYXdR?oc=5",
+   "publisher": "PEI Private Equity",
    "stage": "signed"
   },
   {
@@ -1579,7 +1591,7 @@
    "stage": "signed"
   },
   {
-   "n": 2,
+   "n": 3,
    "date": "2025-03-11",
    "month": "2025-03",
    "firm": "warburg-pincus",
