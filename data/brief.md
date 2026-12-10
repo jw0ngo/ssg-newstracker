@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · PE Clients · Thu 10 Dec, 07:36 SGT
-16 new stories since the last publish.
+SSG Newstracker · Morning Brief · PE Clients · Fri 11 Dec, 07:36 SGT
+10 new stories since the last publish, 3 hot.
 
-1. [WARM 64] EQT Consortium Boosts Offer for Japan's Kakaku.com in $4.61 Billion Deal
-   EQT · marketscreener.com · 9 Dec
-   Why: EQT is in a live process for Consortium in North Asia ($4.61 Billion): bids are moving and the diligence window is open.
-   Call: Call the EQT North Asia deal team now: confirmatory tech DD, and a red-flag view on the stack if they are not yet in exclusivity.
-   https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMEZoTVppeEIyR2tHYXFDbDlNTTNoazBqNXVMMExXM0FBOTFnRTRtdlhZWE9GWnA2SjZGUVFuMm15b01wNFo2bTdZRDhQQ0lRY2lXQ001Z3ljUnVxTEQ5TE9YeUxyQm96d29lVEU2QjJWU0RBV3A1N25rZVIta3JzNnlyZFRSN2FhMHlYQkJsQkg0VDZaTzh5SlRlNkhLZ1FtSWV0NmZRbG04a1RfV0FEUl9ta1JQTzc1Y3hzTV9kODBGdw?oc=5
+1. [HOT 73] Big Caring group buys 76pct stake in Singapore medical supplier for RM51.1mil
+   Navis Capital · NST Online · 10 Dec · 2 outlets
+   Why: Caring Group, a Navis Capital portfolio company, is buying RM51.1mil in Southeast Asia: the integration plan is the open question.
+   Call: Call the Navis Capital deal team covering Caring Group: stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMiugFBVV95cUxPc3U3VWE4Z1J0X2VuT0k3TTNzOFRSY1RkekRiazk1T0ZxSk1zZFNYUVU0aGF0QWhhSFlsN0x4cnJYSktrV1NaMDlTUnVEU29ibmt2Tm1jWkF4N3phNjlzUVc3SFZZQm0ySzZSa2tVWm1NU1BKT1dXbDZRc0JWOTBFS0g2TUUzMUlueEFTeUJCQktTZWhVUHZXYnhzYzlIWXJNQkxNdEFwaFpXanJsMFdWQm5yNnJ6TFowdWfSAb8BQVVfeXFMUG96eERTVlV6OFVYNFgzU1V3NnI0blh1ZFFBblliRzZjYWk1c1dMOWJQZW1iWWNQVGZKclVUOEIxRG5YZE5lSzhKY01rb3JxQ0VDV0w2WUN1anlJRDFnQ2UwcXZZTzBEdnZkd3ZIcVMzaWRSZ003YXFlbmk5X1BSVlJmaElid3VDMlFUcEpkMEhTRlAzbEwwLW1jWFNDUS1lOXVWX2ozalZ5RWpPYVRGUHNST2Z5QXczT28tSU1vZG8?oc=5
 
-2. [WARM 63] InCred Holdings Opens ₹1,494 Crore IPO, With KKR Among Selling Shareholders
-   KKR · CXO Digitalpulse · 9 Dec · 2 outlets
-   Why: KKR is preparing a listing of InCred in India or ANZ (₹1,494 Crore) after 4y 5m, in the exit window: pre-IPO tech VDD and the equity story get scoped now.
-   Call: Call the KKR portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxNbzBBUWFscXItaFlLOWUxcG45NEM0bk0zVF9ZQXV2al9qNGhwVFdrbDBUamJoXzRjUlNlWV9aMS1UbUR0XzdhNm83NkxiMFdOdzkwdUNYR0tfQldZZkJ2aG45OU9oYTlmbFc2QjVveGFCM2xHM2dJQ0xud0NWNWJxcUZMVk1wYUpmRTJzYURiTXFVel9zVThiWTgwckZZX0NtWFltQk50MF9GNGVzaW5xT3d0OUs?oc=5
+2. [HOT 66] Peak XV, Elevation Capital sell Meesho shares worth Rs 1,866 crore; Goldman Sachs, among buyers
+   Peak XV Partners · The Economic Times · 11 Dec · 2 outlets
+   Why: Peak XV Partners has agreed to sell Meesho in India or ANZ (Rs 1,866 crore) after 8y 5m, in the exit window: VDD is spent; the buyer owns integration and Peak XV Partners has proceeds to redeploy.
+   Call: Two calls: the buyer’s deal team on integration, and the Peak XV Partners team on what the proceeds go into next.
+   https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVNkbkxoOHphM2EwR0JwQzd3aVpROHhPZ3poYU9ldHlFWHhxTi1NWG9JTVpPamdaVHhwYUM3NU55X0VaekdUNjNHQ2dZNnZLMUJRZWJsMWJCU3RYUTJXYndIMWNBcTBOWllWVEw1NEk5X0Nxa3Itdkh5UGJkZ1dDSjdWTFNfTEhZRzV2VkZDWjRWOVdIb3FvX181Tl9DeXdBZ3JoN3JBREZtcFMyUXRUTUNUbXg1S0E3SVh2OFQxT3JubzNXRXNrLURBbTNCa3NOZjJlTmNsRlZWTHE2YkpIT0NTN1RtcHpzUmxKVEhpQy0zYjZmX2lIM9IB_gFBVV95cUxNaWhjb1F4dzBzWjExb3J3dEZqdnBTdmR1QV81TmdOOXQ2Xzg1QVpvNVBmeWdjLVBVdklvVm43TWN6dzZldGFMR2Y1Y2k1WEZpVGM2MFJWdTRNeWhMcFItSkZnZHFoZnVBaU1nbHRjbno3TmdrSHFaaUdKOEhfRFRSYkpEWDF1WjJ4V1pBeUMxdTBxS2E4WkE4T1BQbUI4ZlpzRU9sNnpib19XYXItd1NhU2pEMjJJemVvZWozMFYxNHdpVmxUSnVQNGZfOVN4Y1ZEZFc2Zl9rTTE4X1Z5U3B0WDVJNklXQ3dUMVhWU0xneGM3RFZpQmp1a1NkVk82Zw?oc=5
 
-3. [WARM 61] TPG to control S.Korea’s top taxi-hailing service as feud with Kakao escalates over blocked exit
-   TPG · KED Global · 9 Dec
-   Why: TPG has agreed to sell S.Korea in North Asia after 9y 5m, in the exit window: VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMic0FVX3lxTE1ETGpNeUtzTEo2Zk0zbmpMRFptVXlwVHFtcGN6Snc5b1I2cmpIZzNUa0IxWDBvOUNQT1BqN1UwRm5oYlJCT2pxYTVHYUxXSGpYMEN3eHpwZndlQ3pxV0VmTDR4TlZuRWdHZHRsSjR4emF1eFk?oc=5
+3. [HOT 66] TPG, Wang On in Advanced Talks to Buy Hong Kong Hotel From Nan Fung for $256M
+   TPG · Mingtiandi · 10 Dec
+   Why: TPG is reported to be moving on Wang in North Asia ($256M): a buy-side tech DD is being scoped now.
+   Call: Call the TPG North Asia deal team today and offer to scope the buy-side tech DD before advisers are set.
+   https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkRvX2lrODdLOHJWZERlZUo1Z1k1eWhpQllnRklHTXBjQ3JFQkRZU3piX2h2eGtRR05TUktwOFZrVDE1QTluRWRJdUVOUmpfVU9DUk96MlgwVlhsV180Zk1HZXo3bjdjNVNQcExBUXhNWUlST21lSEFBNFN2cUFVcXJEanhhZHlEbUstZjFDNVh5dVJlTGVoTEdQRTFRSDhPN2V0dGRjVnk?oc=5
 
-4. [WARM 61] EQT stock raises Kakaku.com offer to JPY 3,750 per share
-   EQT · ad-hoc-news.de · 9 Dec · 3 outlets
-   Why: EQT is reported to be moving on Kakaku.com in North Asia: a buy-side tech DD is being scoped now.
-   Call: Call the EQT North Asia deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMU1QNEVpaFcxa0tNWGZDeTR3VnA0TWY4dVdHM3BQeHpJLWpPX1drcS04aDI1OFA5LWg5WmRnZFFuS29nUW1qWVZ5U0M2YnB3clJQNzdkak1iUWh1bUduRXNhV2lpMVFQTEMzT3hSZl9nekRrVXF1RnZ4ZGFJV0RVbVpFWU5vYzcwZUdtcERqNXlDOGlHS0lROGZOV3JFYURyVzVXTmN1SFZzWS1xZDdJN1NmSWlSNGUwYUM4?oc=5
+4. [WARM 64] Peak XV Partners Sells Groww Shares Worth ₹2,313 Cr
+   Peak XV Partners · Inc42 · 10 Dec
+   Why: Peak XV Partners has agreed to sell Groww in India or ANZ (₹2,313 Cr) after 7y 5m, in the exit window: VDD is spent; the buyer owns integration and Peak XV Partners has proceeds to redeploy.
+   Call: Two calls: the buyer’s deal team on integration, and the Peak XV Partners team on what the proceeds go into next.
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxNZDdPaHJJVzFvNUktTGFzWXFNRXJWeldCQmZ4TU1RbXRMdHAxb3dxc3c3dnkxYUVrQVlLdnJZT0pSWlpKV1JBQkNRVVlGYldObENjSW8wSENZVkk0M2FYVHExbTRvUEFEV2VJUW5QQnhCcjlmVEQtLWJtamg0ODkwOHpjbXEzWlpGWmc?oc=5
 
-5. [WARM 61] KKR and Blackstone lead race for Tepco partner — The Japan Times
-   KKR · UA.NEWS · 9 Dec · 7 outlets
-   Why: KKR is in a live process for Tepco in North Asia: bids are moving and the diligence window is open.
-   Call: Call the KKR North Asia deal team now: confirmatory tech DD, and a red-flag view on the stack if they are not yet in exclusivity.
-   https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRjVYczYzLXJaaVVqMS01WUxlVW9STHdvSS1wZlk4OGpuMmdZWTNYcHh4VHlfZEdCczJTSVhzdkpleWlBT2hlLVV4cTRyNnVyQV9Bd0pMQ25oT0hsSkZrOC1IZ1dUN1dpTFRFZGVhVnctRDFZeDh4S28zYTMtMmJQUkFjelVWR29KZmpjS1E5aFlhTzgxTGlxOW9IOUI0OEptdFdZbkx4RThSdkhJamJYc0VXWUtSc3U0QmhkNmU5RXRxa2loQXlWcTRCeU14cG5o?oc=5
+5. [WARM 45] Logoplaste eyes major acquisition with KKR backing
+   KKR · Essential Business · 10 Dec
+   Why: KKR is reported to be moving on Logoplaste: a buy-side tech DD is being scoped now.
+   Call: Call the KKR deal team today and offer to scope the buy-side tech DD before advisers are set.
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxPSzA0VDBUWXhLaW9kc3MxdXQ0STNIeEtfcGFXaG5qc0xpOHBJR2hjT3hVaU9oVkI5UU03VXJJYjNMSlpwLWxlN2FBQUJTcGFCa211LXpud3ZxMklqRlVSTDR2ekd1YXFPejNxM3NKdXhVZ25mbFFjUVU0YVhiY29STXd1NFpNc0tud0w0WTlOS2Vsa2Y1UHVDekRVQnM?oc=5
 
-6. [WARM 60] Partners Group eyes USD 500 million investment in India's highway InvIT sector
-   Partners Group · PropNewsTime · 9 Dec
-   Why: Partners Group is in talks on a growth round in InvIT in India or ANZ (USD 500 million): a lighter, faster confirmatory tech review.
-   Call: Call the Partners Group growth team: offer a confirmatory tech review scoped to the round’s timetable.
-   https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVhIdlk4dTBOSmhzeUR1dWVLYUstbkt3OFVtazJHT1VQamZWcmF4MlBXaGFPbXRZLXVRYU1meHRScGNMelRRS1U5TGh3aEpXT285WHgzWVk3Mi1aZm9vZFh4UVYyQjZweEM1SExMWXpWejN3TExiVHFTU2RHczhIOEh0MjlMVkFsdFNnU0VMTmFvV3E4S0NnZWk1NWxScld4Q1BhTzBoODJycVlRRDRaRHVUdVpuaDdQYUJEdHhPU3hNTHZodEt6c3F3?oc=5
+6. [WARM 42] Circle K Polska Sp. z o.o. completed the acquisition of Zabka Group S.A. from CVC Capital Partners plc, Partners Group Holding AG and other shareholders.
+   Partners Group · www.marketscreener.com · 11 Dec
+   Why: Partners Group is reported to be moving on Circle K Polska Sp: a buy-side tech DD is being scoped now.
+   Call: Call the Partners Group deal team today and offer to scope the buy-side tech DD before advisers are set.
+   https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZnZaTzBzQlZZcVFZdy15aHdEWUdVck5BdU0wOFJRTDQ5UkxOVW5vWTI3V3otUHBzRk1GYkJnM2lFYTVpRkRBQmdKLWFnZzVkN1JYekVaRDc5RXJYZV8wcWNXSU5hVG03cnRKLUM2WGw5bnUxQTV5S1o5YlhsT2JaNVh6VHlzQkVjemlCOE5lcS1tYWxhTUhSWHQwSDFzS0RuaW5reHRZTmd2UmRIVDlkbGc5bGxhcEp1RmNSRUNYcm9sdS1fOXpScG42SXBsUVFhWE9aYTFneXZYUnFxQzRKYjVoZFg?oc=5
 
-7. [WARM 59] TPG sells nearly 2% stake in Aster DM for ₹1,215 crore
-   TPG · TradingView · 9 Dec · 4 outlets
-   Why: TPG has agreed to sell Aster DM in India or ANZ (₹1,215 crore): VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjREX1oyVy1FWWZFS2cydEdiZlhKanVyMnUxTjdtTm4xRTZoTTJWNDh6aElVaDIxWjZsRmg3TnRUREhCR1pLUXBvWTYxeUNQdV81OXA3dUR2M0NlaHBsMVBrd1hlTHdOZlNVcEFFWEstc1NuSHFEWDhoR01kNTRKaGxxcGlWNEhJd0hBekZZdmtKU0VEMFJUdkNhb1Uzb2RHZV9uZVJBVmNRWEt4Wmc?oc=5
+7. [WARM 41] Big Caring Completes First Tranche Acquisition Of Yeap Medical For RM51 Million
+   Navis Capital · BusinessToday Malaysia · 10 Dec
+   Why: Caring Group, a Navis Capital portfolio company, has closed its purchase of First Tranche: integration is now, and buy-and-build platforms keep buying.
+   Call: Get on Caring Group’s next add-on early: a standing tech DD and integration role.
+   https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOUxBU2EwaXd3SHBPUVVfbElILWdfSTA0UnlSOTNDUzlRVDhqRWJ4cEYwd3M3RjVsaDhKZmhIcGI3cVRUemRmRWZ6Ql9XUnJkTEZBa1Fyakw2SXhGMEtsUHBycTJDN1BxX3hDUG1odlFvd0lRWk0yenc0UzBGNE51TGdOTlhkbG5tUzEzaHAzTi1ENERqSGZhWENGazNmblRKZ1NZZ2dzcmpoS0tBa29mbnVDbEFGcldiOHg1Z1pWd1JaQQ?oc=5
 
-8. [WARM 59] Clifford Chance advises Gentari on KKR's investment in Gentari's India renewables platform
-   KKR · Clifford Chance · 9 Dec
-   Why: KKR is backing Clifford Chance in India or ANZ: confirmatory DD is likely done.
+8. [37] Citi appoints Warburg Pincus Chairman Chip Kaye to its board
+   Warburg Pincus · Trend News Agency · 10 Dec · 3 outlets
+   Why: A senior move at Warburg Pincus: a relationship to open before their first deal needs an adviser.
+   Call: Send a note this week and ask for 20 minutes; bring the APAC software view.
+   https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEUmFPOTFCZ3Fib3lBdVRmS19hclBpc2Q3d1VjRG9hbWxfSjZBTjFzS0RwRGVER1UtSVlqV0JaY09UTExMQzRYaVowSEgzOUxf?oc=5
+
+9. [32] KKR and Blackstone lead race to partner with Japan’s Tepco, Reuters reports
+   KKR · Digg · 5 Dec
+   Why: KKR is backing Tepco in North Asia: confirmatory DD is likely done.
    Call: Offer the KKR team an AI-readiness or scale-up diagnostic as the follow-on.
-   https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS0tb3lYSEhiOWt4TjJDdjZUdTZ2QW52RlJOM1ZYU0I1R1JSV3RYalhLVTdDTk5KTEZkak5EX3FKZGt4LUZqODloY0hocWFzSjY5aUtCWkNpYW9TZHhtendqTGhiVldVVmxjaFcxUXpBdGd2Tmx5XzJCUld1bGM2NUl0cUphcUR5RG5jdkNSSTdHZERaWUEzTzd6TVlWNndLVmEzVnhFOEJmZ1E1SHdDSHpBcnBkNlVjdXYzdzlfdjlmaFZaaFJHeWk1aTJsbjFzWDFsTWY3eGN4UQ?oc=5
+   https://news.google.com/rss/articles/CBMiUkFVX3lxTE55TTh3WGR5UFNabXBxWU5rNHNIdU8yekNUQnJ1Q2JRRmNRbzhjaWhrM01ZVkNLSTg5TGdtVkV4OFdsYUFvSEhBd0RwSUQwNjM4MWc?oc=5
 
-9. [WARM 55] TPG wrapping up a $700-mn India exit with a bang
-   TPG · VCCircle · 9 Dec
-   Why: TPG has agreed to sell a target in India or ANZ: VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMie0FVX3lxTE9vbV9uYkw4RVlRVUE3UFFRbWg0OFJzN0pLZm42NVg4VXVDMkZwQWJ4SnFDOUZ4cHNrcFBHSmV0OGhnZmYtdzRlTXZ6WFVwelRQNkNYaUUyUDJoaGRJN1ZZODZKREtzaDI4SUtqWHItTEswWnJJYkNFZ0N2b9IBgwFBVV95cUxPZDFnZ1g1NTBra3lpa0lTeUoyMkE0cTV5RnBLb2J4VkpJejV6UGV5SEx2NVBnSGc2YXJ3RGtkM3pkUFVrT0NBR2s1eGFlTnNTVlpCXzlHd1RYX09ZVVR5WHJBOW5rWEc1c1pLeEs2ZnBmV0p6aHZOdWNuT2pkM25sQ3Nsbw?oc=5
-
-10. [WARM 54] EQT Lifts Kakaku.com Bid To $4.61B, Secures Backing
-   EQT · Law360 · 9 Dec
-   Why: EQT is reported to be moving on Lifts Kakaku.com ($4.61B): a buy-side tech DD is being scoped now.
-   Call: Call the EQT deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FWE5seUNhc01Ib1pPTzRFbXhXb1oydlFuVExhb2hkOHpKYm1pTmcyUTV3ZVhuODdNQjUwR1Zxd3Z0MndzczUxckltYksyYzF2T1piX2VB0gFWQVVfeXFMT0VYTmx5Q2FzTUhvWk9PNEVteFdvWjJ2UW5UTGFvaGQ4ekpibWlOZzJRNXdlWG44N01CNTBHVnF3dnQyd3NzNTFySW1iSzJjMXZPWmJfZUE?oc=5
+10. [28] Golden Gate Ventures MENA Named Partner to Qatar Development Bank
+   Golden Gate Ventures · The National Law Review · 10 Dec
+   Why: A senior move at Golden Gate Ventures: a relationship to open before their first deal needs an adviser.
+   Call: Send a note this week and ask for 20 minutes; bring the APAC software view.
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxNbG43TENnVmpjNjA5R0pKeks2ZUE5UW80UG4yWlpkV0hWUXJiem5fMDJicURtOG5OZ0tNNnNRa3M1dm9FbzRLTTZLbzhrWExHX0tETUNvemU3OW1TM1FzM3NUR183SGpwR2dHck5oX203dkxodDJwU3hwTWMtQTl5ZVYwQ1dPWGdMNTQxM3ZnQU5rNW1XLXNsTWJEOWNmZGVEOHNZeFNDUXFJSFUxV1lJ?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
