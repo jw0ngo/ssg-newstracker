@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T23:36:35Z",
+ "at": "2026-12-11T23:36:35Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,10 +83,22 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17111,
- "candidates": 328,
+ "archived": 17212,
+ "candidates": 330,
  "fromSignals": 33,
  "boltons": [
+  {
+   "n": 2,
+   "date": "2026-12-10",
+   "month": "2026-12",
+   "firm": "navis",
+   "portco": "caring-group",
+   "buyer": "Caring Group",
+   "title": "Big Caring Completes First Tranche Acquisition Of Yeap Medical For RM51 Million",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOUxBU2EwaXd3SHBPUVVfbElILWdfSTA0UnlSOTNDUzlRVDhqRWJ4cEYwd3M3RjVsaDhKZmhIcGI3cVRUemRmRWZ6Ql9XUnJkTEZBa1Fyakw2SXhGMEtsUHBycTJDN1BxX3hDUG1odlFvd0lRWk0yenc0UzBGNE51TGdOTlhkbG5tUzEzaHAzTi1ENERqSGZhWENGazNmblRKZ1NZZ2dzcmpoS0tBa29mbnVDbEFGcldiOHg1Z1pWd1JaQQ?oc=5",
+   "publisher": "BusinessToday Malaysia",
+   "stage": "closed"
+  },
   {
    "n": 1,
    "date": "2026-12-02",
