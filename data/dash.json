@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12T23:36:40Z",
+ "at": "2026-12-13T23:36:38Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17332,
- "candidates": 330,
+ "archived": 17362,
+ "candidates": 331,
  "fromSignals": 33,
  "boltons": [
   {
@@ -265,6 +265,18 @@
    "title": "Fractal To Spend Up To ₹1,000 Cr To Acquire AI Startups",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXczWU5YaFdqbEEyMXd5ZHFCRHZ2R0FTVGFjdVhSMXQ4N2syMnRqNU5yME5PbndCdERDRnIzVlo5d0Mwang0UVNfRHFGYjRoeGVtZnZMdzIwQVBjaFJaNjhQM1BINEw0d1BNcHhFZUx4ZkE5Y0RjR1hzQTlXRmRaY0UzUG5PSnFfWW5DWnNOdw?oc=5",
    "publisher": "Inc42",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-11-16",
+   "month": "2026-11",
+   "firm": "ta-associates",
+   "portco": "rldatix",
+   "buyer": "RLDatix",
+   "title": "PE-backed RLDatix acquires health tech firm SocialClimb",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYkt0cVpfZUV5OC15LUxhTkJmaEN4VzE2MnkwSjEycnBEWTRzUGdUcGZVU1ZDWUF1Y0oxLTNQMEJFVEdKMmpMSDdENEtZa2dRU0FINkFtd0M5em53T1dEbElpVnNrSkI0SnN3MFVhS2VKRUpHdGg1SXFKdVNRZVpXNzQ5U2lyd1N6TDJSMEp1aVJqY2x4dG05SFo4Z3htLUJB?oc=5",
+   "publisher": "PEI Private Equity",
    "stage": "signed"
   },
   {

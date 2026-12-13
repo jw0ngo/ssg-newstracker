@@ -12725,6 +12725,12 @@
   "summary": "Groww is India's largest stock broker in FinTech, empowering millions to invest easily.",
   "signals": [
    {
+    "date": "2026-12-10",
+    "publisher": "The Economic Times",
+    "title": "Sequoia Capital, Peak XV sell $249 million worth of Groww shares in block deals",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNzdMUDBiTEN1WWdoSnNDMTNCT01DeHlsSWtLS3l6MmVpOFJsTmZ3Z2NVOHhXZTRGU3FZOWNxb2xIek1Nak43UERra2M2U2h2YWpQYkNpN2tERXFENnpkbE9teTBhMnNiYmxYNzNHX20yd2JvOFBqbkN5ZWdXNFZkdExpTDZGZUlrdzRLbldab25oV204eV9JRXR4eHN5Q0tGVXI5dXNvQXlYQ0FMVzQxS0gwVHo1dG5lZXY0ZDRzNGZTUzRNcU1PQTNqTGJTNXI3OXhQUnVRa3VWdmFSVjlIRXVLT0tVQdIB6wFBVV95cUxNZDZ0OWhlNU9OS0ZnYlBTMjNRQ0ZFYUw3UENudE13amxkTFZfQ0k2UTNTNHJyYVZQLXIyS3NDX00wd0Q2aDB1SHJsZlUtU29HSHk3MlJXMFc1dkt6VEVpM19pUEtUejZHU21SYmlUV2JLdWxtUVJmWUlUVzdRSHVlQnllZlg3ckZQVFJMcGNENzBWWTZ6VzdzYjlXZXZ3dFZqNXVkMkRNWnMwRDZNdEJ1TDVjdEJZVXZRTHplWDBMdDZrZnFEQ2NYcDlZZGdwVmxNNGVtdzh0dTRGWDYwR0FtM2E5V3JEWG1LMWVv?oc=5"
+   },
+   {
     "date": "2026-12-09",
     "publisher": "FlipItMoney",
     "title": "Peak XV, Elevation plan $400M block deals to trim stakes in Groww, Meesho",
@@ -12744,7 +12750,7 @@
    }
   ],
   "exit": {
-   "note": "FlipItMoney, 9 Dec 2026: Peak XV plans block deals (with Elevation, ~$400M combined) to trim its Groww stake further; earlier 1.84% bulk sale 6 Nov 2026; still holds",
+   "note": "The Economic Times, 10 Dec 2026: Peak XV (with Sequoia) sold ~$249M of Groww shares in block deals; still holds",
    "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
@@ -13791,6 +13797,12 @@
   "summary": "Meesho empowers resellers and brands in consumer commerce to grow businesses via social media.",
   "signals": [
    {
+    "date": "2026-12-10",
+    "publisher": "The Economic Times",
+    "title": "Peak XV, Elevation Capital sell Meesho shares worth Rs 1,866 crore; Goldman Sachs, among buyers",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVNkbkxoOHphM2EwR0JwQzd3aVpROHhPZ3poYU9ldHlFWHhxTi1NWG9JTVpPamdaVHhwYUM3NU55X0VaekdUNjNHQ2dZNnZLMUJRZWJsMWJCU3RYUTJXYndIMWNBcTBOWllWVEw1NEk5X0Nxa3Itdkh5UGJkZ1dDSjdWTFNfTEhZRzV2VkZDWjRWOVdIb3FvX181Tl9DeXdBZ3JoN3JBREZtcFMyUXRUTUNUbXg1S0E3SVh2OFQxT3JubzNXRXNrLURBbTNCa3NOZjJlTmNsRlZWTHE2YkpIT0NTN1RtcHpzUmxKVEhpQy0zYjZmX2lIM9IB_gFBVV95cUxNaWhjb1F4dzBzWjExb3J3dEZqdnBTdmR1QV81TmdOOXQ2Xzg1QVpvNVBmeWdjLVBVdklvVm43TWN6dzZldGFMR2Y1Y2k1WEZpVGM2MFJWdTRNeWhMcFItSkZnZHFoZnVBaU1nbHRjbno3TmdrSHFaaUdKOEhfRFRSYkpEWDF1WjJ4V1pBeUMxdTBxS2E4WkE4T1BQbUI4ZlpzRU9sNnpib19XYXItd1NhU2pEMjJJemVvZWozMFYxNHdpVmxUSnVQNGZfOVN4Y1ZEZFc2Zl9rTTE4X1Z5U3B0WDVJNklXQ3dUMVhWU0xneGM3RFZpQmp1a1NkVk82Zw?oc=5"
+   },
+   {
     "date": "2026-12-09",
     "publisher": "FlipItMoney",
     "title": "Peak XV, Elevation plan $400M block deals to trim stakes in Groww, Meesho",
@@ -13804,7 +13816,7 @@
    }
   ],
   "exit": {
-   "note": "FlipItMoney, 9 Dec 2026: Peak XV plans block deal to pare its stake in listed Meesho (part of ~$400M Peak XV/Elevation sell-downs in Groww and Meesho)",
+   "note": "The Economic Times, 10 Dec 2026: Peak XV and Elevation sold ~Rs 1,866 cr of Meesho shares in block deals (Goldman Sachs among buyers); still holds",
    "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
