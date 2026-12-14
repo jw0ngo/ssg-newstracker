@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Mon 14 Dec, 07:47 SGT
-15 new stories since the last publish.
+SSG Newstracker · Morning Brief · AI & Tech · Tue 15 Dec, 07:46 SGT
+25 new stories since the last publish.
 
-1. [WARM 48] Marriott Bids on Prism’s IPO, Its Latest Move in India and Hotel Tech
-   IPOs · Skift · 14 Dec
-   Why: Marriott has filed to list in India or ANZ.
-   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMingFBVV95cUxPRnU2WmdIZHhIbWFmdVFpR0xvYW5oVGIwaHJvQWF4UHczWDIwMi02enlncFVyMGtBVVJWYUtHTUFsTy1ZUDRqMy1Fa2NadkM3SnJtSjN5akxHcmFBZzVHTlI5X0o5a1R3NGZnZE45V09GNVdsVC1IT3A4OWEzRVdZTEk4WWRBbktxM1NndW9tckVidUJNY0N3TTZ3Skc4QQ?oc=5
-
-2. [WARM 43] KKR-backed Körber Supply Chain Software to acquire transportation software provider MercuryGate International
-   Sponsors · PEI Private Equity · 10 Dec
-   Why: An acquisition involving KKR in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXhNWkVMbGwzSnNkVFNudUtPMGNKWXdsbEJaMHU0eXlsc0FwNDJoTmRYRmdpYzgxLUFPVXdXbFRNb21aM2RMVzFuQ1lhY2dXU1E1Tlh5X1VWd2xtd2dnN2FPa3JQd1BSZi0xYzlLcU8wWTg4UVBacWhXUVkwTEE5SFp5QlFmSEJ5THJLaVpNRG1jZkg5aTd2MkFoUWtQUHhjU3RYR2JyLUZzRF92dVl1MGNsMFA5T2J5am1yZGx6alR3bFZyOG9IVUJhZmdGMUZtUVg2NExxQnB1MEFVM2tzTUdDdE1BaHhm?oc=5
-
-3. [39] Infcurion buys engineering firm atWare to speed up payments platform push
-   M&A · Dealroom · 8 Dec
-   Why: An acquisition involving Infcurion in North Asia in fintech: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
-   https://dealroom.co/news/179869-infcurion-buys-engineering-firm-atware-to-speed-up-payments-platform-pus/
-
-4. [37] Auterion Raises $150 Million for Military Drone Software
-   Targets · Envanter Medya · 13 Dec
-   Why: Auterion raised a round ($150 Million) in software: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd1dWSmwxQjY0T2ZRVWx0LVJSbXE4Y0JyZE8yNVBkSldscHlBUlFUMXI1M3U0WVFFSkkzRmRmT0ZsN2ZDc1RILXl3Z0xuMm0zNWszLU5NM2ZrM1pqUU1FOTBNazgxWjhCaDdKUzNBa1RQUHdGNnVZdV9wRnRIOEQ4T1ExNFZhT2gt?oc=5
-
-5. [35] Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code
-   Platforms · The Decoder · 12 Dec
-   Why: Qwen-SVG shipped a platform move in AI: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every AI target in the pipeline.
-   https://news.google.com/rss/articles/CBMixgFBVV95cUxNNEl4bXZKRG54SklCS0xNaVNlNjJKcmR1bFQ1OU5lcXRKWWxxdmRTRWxZdGczbUdVaWx5UV9yYjhhemM5ZUgxZENGdldXTlNaY2UxT1VPX2xJbl82V2x1QXhRdWtXeDZlcGNjMWpWWFRsY1JTYkJYYzc3U1hURFBzWE93ck84aFgwdi0xUGpCbmpUMWJsdG5Qem5NQ0Q1NnRqVFlaWkV6OU5OQzFwZWxneTloam03S3NlQ1NVdlZYakV0aWpkV3c?oc=5
-
-6. [34] AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise
-   Targets · TechCrunch · 11 Dec
-   Why: Rogo raised a round ($3.75B) in fintech: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5
-
-7. [32] Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species
-   Platforms · MarkTechPost · 13 Dec
-   Why: Kinase Predictions Across shipped a platform move in AI: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every AI target in the pipeline.
-   https://news.google.com/rss/articles/CBMipAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNdIBpAFBVV95cUxNUzl0NFBnZHZCdUtDT2ZrVG1wZXJCOUdKdFBueVpoelc0RUhfQTQyb19QZEFISTgzMEc5M2x6aE9VLWx4NVNvcDBaREtpYmZYODdFWFpSX3BoT3I5ZUNUd1FqTnc2aUFKMVpnYl9VTjlBamo2T1h0TGpZd195X1E4a0tUOEEwRjVnaU15ajN4SDdoTlRDb3c0a0lZLVU5RWVFWXpRNQ?oc=5
-
-8. [31] Helium Ventures acquires Leen, the unified API for security data
-   M&A · Dealroom · 9 Dec
-   Why: An acquisition involving Helium Ventures in AI: a fresh comp for the targets SSG watches.
+1. [WARM 64] Melento acquires AI startup OneCap to expand finance automation offerings
+   M&A · Business Standard · 14 Dec · 4 outlets
+   Why: An acquisition involving Melento in India or ANZ in AI: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://dealroom.co/news/180429-helium-ventures-acquires-leen-the-unified-api-for-security-data/
+   https://www.business-standard.com/companies/start-ups/melento-acquires-ai-startup-onecap-to-expand-finance-automation-offerings-126121401257_1.html
 
-9. [28] OpenAI Launches GPT-6.3 Astra To Keep Pace With Anthropic
-   Platforms · tovima.com · 14 Dec · 3 outlets
-   Why: GPT-6.3 Astra shipped a platform move in AI: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every AI target in the pipeline.
-   https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2xwbHlxWXV4aWtucHpiWnZVeEVWSUlpb2tUQmIwNlc3dWlRaW5MWWloRDNYMG1yTFc0QU9hOUE4b09xdWNjblRUR3d6cHZXVFBqRWpuT21PTDFyT2hueDY5RmkzQjFqck8xdDlvdFFzWmQ4SURkWUxzLWM0MFBRQzBuY3dHQk16QUtYY1pVS2Q?oc=5
+2. [WARM 54] Reverence Capital Partners Closes $4.0 Billion Fund IV, Its Largest to Date
+   Sponsors · Wisevoter · 14 Dec
+   Why: A sponsor has raised a fund ($4.0 Billion): dry powder for the sectors SSG works in.
+   Call: Relationship touchpoint: ask where it deploys in APAC.
+   https://wisevoter.com/world/us/ny/new-york-city/2026/12/14/reverence-capital-partners-closes-fund-iv
 
-10. [28] OpenAI releases proposed proof of the extended Riemann hypothesis
-   Platforms · Crypto Briefing · 13 Dec · 2 outlets
-   Why: Riemann shipped a platform move in AI: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every AI target in the pipeline.
-   https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUY5dkhfblFuSlMxdWlFbHo2Q01FYzlqWmoxLXo3Wkw0dmFsV05wSmliWXB2QmxMeXhITHZWS19Db3U1MEs4TnAtM2RmZzZsNWhTZGRncG9KblgwVFp3NzZfcGljeVdfMVNPSGRZdGpIVFdpOEtrVGlBYTUyWC16Wk1XRQ?oc=5
+3. [WARM 53] Scale Asia Ventures closes $45M AI Fund II
+   Sponsors · TechNode Global · 14 Dec
+   Why: A sponsor has raised a fund ($45M) in North Asia: dry powder for the sectors SSG works in.
+   Call: Relationship touchpoint: ask where it deploys in APAC.
+   https://technode.global/2026/12/14/scale-asia-ventures-45-million-ai-fund-japan-korea/
+
+4. [WARM 49] Blackstone Eyes AI-Led Productivity Gains Across Its Asian Portfolio
+   Sponsors · Asia Business Outlook · 14 Dec
+   Why: A reported development at Blackstone in Asia.
+   Call: Watch; no call yet.
+   https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ1JNcEVDUjY0cDdDb1RQSTNsd0psd2RNVXZHMHlXdjJ6OFFDdVdwTWpwVU1Canh3UXlkbEx3bmxGcmF2VnlaZVNHUW5aSjgwSDdXUVNXVThiMVV2VmlrMTZyNC1aNFFQNFFYeWJnaEhvQW5nbDVEMkZNcW1TMjg1TDBoYUhHWVppYjhoTnA5Q21nZ1BDdlNBaUptT25mVXhnZFlsbTZjcTRTZWZQeUlQNnIxRFlSREZhTXN0VERIZnMtZw?oc=5
+
+5. [WARM 48] Blackstone hires BCG’s Gaurav Jindal to lead AI work at Asian companies: report
+   Sponsors · PRESS Insider · 14 Dec · 4 outlets
+   Why: A senior move at Blackstone in Asia.
+   Call: A relationship to open before their first mandate.
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXhaREluSlVWNWNIVS1kSUNNMmxwRzVpTlI0OC03a0Q5WTZoWXp1SGZoVDlsakNVZi1iRXpYekY2Q1dlc2J4aUtEWlEzNU9tODdLMTlCaS0wZWJxTTBTRmlMa3hhTDRSNkRtQzM4V2hJS2J3RXN0RGtOQnBJZEplR2pKSmZDd0swSkZ1Y3BhTHh3bndkTTkyeC05ZFpYZlJnUFF1LWxtaDI0WFU5d081S253?oc=5
+
+6. [WARM 47] NVIDIA, IBM Advance in AI-Quantum Convergence: 2 Stocks to Buy in 2027
+   M&A · Nasdaq · 15 Dec
+   Why: An acquisition involving AI-Quantum Convergence in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMilgFBVV95cUxQMV9ValJUV0FZQ29nRTJNZnV3eGU1RTR3Zmk2QmliVnB0aERUQktlUkl2ekFCTDNEbzl0cmtwbEpIcjI0UWxaT19ocF9KeVRPSmRIdHNfLW5EejBjSVp3OTdwUUsyeDJWSHN5Q2Q0R0RDLTRSSWYzNnhFZnV2T1g1Ym01UEU1WkpFU1JkdXBpbmhwNmtoX2c?oc=5
+
+7. [WARM 44] Tanzanian-Founded Fintech NALA Acquires UK Payments Firm MonRemit In First Acquisition
+   M&A · WeeTracker · 14 Dec
+   Why: An acquisition involving Tanzanian-Founded in fintech: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
+   https://news.google.com/rss/articles/CBMif0FVX3lxTE5TYXBybm5udFdKaHd1eDZ2Q2U0MFRkT3BoTTNSbkozd2M3MnNwTWE4ZG1lWXRJX1RBZEtLcGlhTjR5YXdGc0ZMaFZjSjZoZWYyTDJJNk9oOHN2ZVplN3VaXzRCQVB4UmNSYnR4S1otY2ZRQkpiUHlsQlVmM3lXYVE?oc=5
+
+8. [WARM 42] AI fintech Rogo hits $3.75bn valuation with $400m Series E
+   Targets · FinTech Futures · 14 Dec
+   Why: Rogo raised a round ($3.75bn) in fintech: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWNQeXJGazhFTHVJLVczQzVaRlNJNjlXOERGYnB0RzhaTGoxa0tNUzQwb0xWYV9TOGRpUUllRmpzZ0ZvcVVJZk9wOENTdlJGQko0azhlY2F3eV9GbVBxWl9QWDFqTU4wcXJLYWc4NDNoX0VSU1FlYTQxZEREeGpCN0tCYmlrX2NTTFduOWFWbEY0WktnQU90bTNLOEh0Q09nejhNbVB1dlJnbUpGdnB6Qw?oc=5
+
+9. [39] ClickHouse Raises $500 Million As AI Agents Strain Databases
+   Targets · Finimize · 14 Dec
+   Why: ClickHouse raised a round ($500 Million) in data and analytics: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXd3di1TY3g0MnFOUmFNWE53VlNMYkIyZEp0ZGJSUEFTMWNBN1ZiS1A5U0I5Y3RhRHJrY2lpTHQtdU1NT0htVk1WeFVtRGo4cnZUSEg0Mll0MGJLSC1aNHlOQ2xVUHREN2syXzRuZzNpVE5TWWE4WDZxX0xkbW9sejFJd0xEaW53cjVVQlNTYWwxdw?oc=5
+
+10. [39] TAV Technologies Acquires Majority Stake in AI Startup Curiosity Teknoloji
+   M&A · Airport Industry-News · 14 Dec
+   Why: An acquisition involving TAV in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxOUlgtWThocXFramtRUDkwVEJ2SU1TRUtvR2piNmhhek1lbzJjTEsxUG10NlN6RnZkVGJYZG5PSUxudlZUTXAtdzFYbmpXdVhQaVBGODBuRHhGZk9wc2l2MjBGN2N0REVuNUROelBEa2lRalBnbC1UUUxhQkJPNlBNeXU2cy1mNUktaGxiTENwNmk0ZnJJVUJVaVR2VGRkUy1kdjNTa2VmdjV2bUF0RWc?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
