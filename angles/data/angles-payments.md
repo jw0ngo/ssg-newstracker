@@ -1,9 +1,9 @@
-# SSG Angles · Fintech, remittance & stablecoin · week of 7 December 2026
-_Published Mon 7 Dec 2026 · ten angles in cross-border payments, remittance and stablecoin rails · from the roster, the targets and the week's stories_
+# SSG Angles · Fintech, remittance & stablecoin · week of 14 December 2026
+_Published Mon 14 Dec 2026 · ten angles in this theme to take to PE clients this week · refreshed every Monday from the roster, the targets and the week's stories_
 
-## 1. MoMo: one technology fact base for the Vietnam IPO Warburg Pincus is now weighing beside the stake sale
+## 1. MoMo: one technology fact base for the Vietnam IPO Warburg Pincus is weighing beside the stake sale
 Sell-side · Warburg Pincus · MoMo · Ho Chi Minh City, Vietnam
-- **Why now:** MoMo is considering a domestic Vietnam IPO and has approached banks, with a listing possible in 2027; this follows the July sale process for up to 50%, with Blackstone, CVC and MUFG bidding. [Bloomberg, 4 Dec](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjVPNXFVc2dJc0w5RHhZTklEcGxFU0FUOXRuM0NHSC1VWXlWdWtvdzVfbDZZTzAyckhmejg1SU9jZWc1Q0F4VGtiZlpTeHQwVGQxS18xcjhScmR4ZFFTeXVNT05aX1k5d3NESFB1UXNzWlQ5dV80dFlXU0p4MlFldEdGenhKM3ZFeG5SOHVpQzYyTFk0WFVmN1BoQ2hfUFhYLU16akwzLXE2UGlVZHhXdUJB?oc=5) [Reuters, 3 Jul](https://www.sahmcapital.com/news/content/update-1-blackstone-cvc-and-mufg-among-bidders-for-stake-in-vietnams-momo-sources-say-2026-07-03)
+- **Why now:** MoMo is exploring a domestic Vietnam IPO and has approached banks, with a listing possible in 2027; this follows the July sale process for up to 50%, with Blackstone, CVC and MUFG bidding. [Private Equity Wire, 7 Dec](https://news.google.com/rss/articles/CBMiigFBVV95cUxOaDlUWHVBZTE1UU9EZHRsY2lsWHEwT2VHdkxfYTBUM0cyMXVHajE4aFZfME0xZWkxeTBoSUZjR1dlNlhoTkdGY09tN2tDSVdVazU4OXV1Q2tKYXpXVlBkS0lWWE5INEU1SUQyY04teC1qWG9WS1lDcUhoSGFfOVB6elBZZzBQSHZQMHc?oc=5) [Bloomberg, 4 Dec](https://news.google.com/rss/articles/CBMisgFBVV95cUxNNjVPNXFVc2dJc0w5RHhZTklEcGxFU0FUOXRuM0NHSC1VWXlWdWtvdzVfbDZZTzAyckhmejg1SU9jZWc1Q0F4VGtiZlpTeHQwVGQxS18xcjhScmR4ZFFTeXVNT05aX1k5d3NESFB1UXNzWlQ5dV80dFlXU0p4MlFldEdGenhKM3ZFeG5SOHVpQzYyTFk0WFVmN1BoQ2hfUFhYLU16akwzLXE2UGlVZHhXdUJB?oc=5) [Reuters, 3 Jul](https://www.sahmcapital.com/news/content/update-1-blackstone-cvc-and-mufg-among-bidders-for-stake-in-vietnams-momo-sources-say-2026-07-03)
 - **The owner's position:** Warburg has held since 2019 and owns about 26%; it now has two possible exit routes and needs one account of the technology that serves both.
 - **The pitch to Warburg:** a vendor technology and data report on the wallet, the payments core and the lending and risk models, written once for bidders and for the prospectus.
 - **Why SSG:** Product and Tech DD with AI DD on the credit models; on a dual track, a single vendor report does both jobs.
@@ -24,12 +24,12 @@ Industry: Fintech
 - **The pitch to TPG:** a technology and network-quality review before approaching the board: settlement architecture, how Januar and earlier acquisitions integrate, and licence coverage by corridor.
 - **Why SSG:** Product and Tech DD, with an integration read on a platform built partly by acquisition.
 
-## 4. Pay.com.au: an Australian B2B payments and rewards platform that shelved its IPO, for EQT
+## 4. Pay.com.au: an Australian B2B payments and rewards platform that shelved its IPO for a US launch, for EQT
 Buy-side · EQT · Pay.com.au · Australia
 Industry: Fintech
-- **The target:** Pay.com.au is an Australian B2B payments and rewards fintech; the AFR reports it has reached a $1.3bn valuation after shelving its ASX listing. No sale process is reported, so this is an approach, not an auction. [AFR, 1 Dec](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVlFZXJpdTc1NGMwWmZ6V1MzNGRKR0hvc0tPYzVKU2luM05fSkxYaTdFbTBpcklCbDZiUl9vQm5DZnJNRHhuWS01c2pldlBsZFU5RV9Leng5ZkNzWlVMMVhXMVp4Y05jRFkxbFc2U1NYeU1DSzF2TE1VQ0x3d0ZPV2ZvS3AxTVpSeV9lQVZ1N1hXQ2RHcnlyZzllcDc?oc=5)
-- **Why it fits EQT:** a company that has just chosen private capital over a float is open to a sponsor conversation, and Australian payments is where EQT has already been matched to listed acquirer Tyro.
-- **The pitch to EQT:** an outside-in technology and economics review ahead of an approach: the payments rails and bank partners behind the platform, and how the rewards model holds as volumes grow.
+- **The target:** Pay.com.au is an Australian B2B payments and rewards fintech; it raised a US$28m Series E in August to launch in the US as PayRewards, after shelving its ASX listing. No sale process is reported, so this is an approach, not an auction. [FinTech Futures, Aug](https://www.fintechfutures.com/venture-capital-funding/pay-com-au-launches-payrewards-with-28m-series-e) [AFR, 1 Dec](https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVlFZXJpdTc1NGMwWmZ6V1MzNGRKR0hvc0tPYzVKU2luM05fSkxYaTdFbTBpcklCbDZiUl9vQm5DZnJNRHhuWS01c2pldlBsZFU5RV9Leng5ZkNzWlVMMVhXMVp4Y05jRFkxbFc2U1NYeU1DSzF2TE1VQ0x3d0ZPV2ZvS3AxTVpSeV9lQVZ1N1hXQ2RHcnlyZzllcDc?oc=5)
+- **Why it fits EQT:** a company that has chosen private capital over a float is open to a sponsor conversation, and Australian payments is where EQT has already been matched to listed acquirer Tyro.
+- **The pitch to EQT:** an outside-in technology and economics review ahead of an approach: the payments rails and bank partners behind the platform, and what the US launch adds to the cost base.
 - **Why SSG:** Product and Tech DD on a payments platform, with the Australian market view to test it against Tyro.
 
 ## 5. YouTrip: a profitable multi-currency wallet now entering Malaysia, for Navis to take regional
@@ -75,7 +75,7 @@ Industry: Fintech
 Buy-side · Warburg Pincus · Nium · Singapore
 Industry: Fintech
 - **The target:** Nium runs cross-border payments infrastructure for businesses, with card issuance its largest revenue line; it is venture-backed and last raised US$50m in June 2024 at US$1.4bn, down from US$2bn. No sale process is reported, so this is an approach, not an auction. [Fintech News SG](https://fintechnews.sg/125120/payments/nium-loss-2024/)
-- **Why it fits Warburg Pincus:** the US IPO was pushed back to end-2026 with no filing reported, while 2024 revenue grew 50% to US$120m; Warburg already backs wallets in Vietnam and the Philippines. [Bloomberg, 9 Sept 24](https://www.bloomberg.com/news/articles/2024-09-09/gic-backed-nium-pushes-back-ipo-plans-to-refocus-on-growth) [Fintech News SG](https://fintechnews.sg/101104/payments/nium-postponed-ipo-end-2026/)
-- **What changed:** Nium bought crypto wallet and card issuer Cypher in July, adding stablecoin rails to the network. [Nium, 8 Jul](https://www.nium.com/newsroom/nium-acquires-cypher)
+- **What changed:** Hong Kong stablecoin payments firm KUN partnered with Nium this month to expand its Asia-Pacific payouts, after Nium bought crypto wallet and card issuer Cypher in July. [TechNode Global, 4 Dec](https://technode.global/2026/12/04/kun-partners-with-nium-to-expand-its-cross-border-payments-network-in-asia/) [Nium, 8 Jul](https://www.nium.com/newsroom/nium-acquires-cypher)
+- **Why it fits Warburg Pincus:** the US IPO was pushed back with no filing reported, while 2024 revenue grew 50% to US$120m; Warburg already backs wallets in Vietnam and the Philippines. [Bloomberg, 9 Sept 24](https://www.bloomberg.com/news/articles/2024-09-09/gic-backed-nium-pushes-back-ipo-plans-to-refocus-on-growth) [Fintech News SG](https://fintechnews.sg/101104/payments/nium-postponed-ipo-end-2026/)
 - **The pitch to Warburg:** an outside-in technology and licence review ahead of a pre-IPO or take-out offer: the payments core, card issuing, and how Cypher fits.
 - **Why SSG:** Product and Tech DD on payments infrastructure, with AI DD on the fraud and compliance models.
