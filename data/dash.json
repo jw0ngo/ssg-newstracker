@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T23:36:25Z",
+ "at": "2026-12-15T23:36:28Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17392,
- "candidates": 331,
+ "archived": 17466,
+ "candidates": 332,
  "fromSignals": 33,
  "boltons": [
   {
@@ -157,18 +157,6 @@
    "title": "Vistra Underperforms Industry in the Past Year: Time to Buy or Wait?",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1ZuOGxpLXptV3RDLXN0bk0wZEtTTU1zTEhHd2hrYThVMVJJRUF1LUxIM0ZlbWtIaWFHWVg3Qmc4TjZad1V3NFhPRXp6ODJ6SmFhSUdxbHcyNm9iX2lOSE9ydFRadG5TY2lfanpsMEViS0R4bUE1Q1FyR3JhYVZ3eU1ORjlIWjhTTkdvY2FEaHRGWllUQ010THdoRnEtUGZLMGM5dDh2VWVPRk0?oc=5",
    "publisher": "Zacks Investment Research",
-   "stage": "signed"
-  },
-  {
-   "n": 1,
-   "date": "2026-11-25",
-   "month": "2026-11",
-   "firm": "eqt",
-   "portco": "waystar",
-   "buyer": "Waystar",
-   "title": "Waystar to acquire Iodine Software from Advent and others for $1.25bn",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWc4a3hsa0JKX1RoVWpBR2puMjk4ME16OGVYQ0ltV0R5eXZsd19zdzB4QXRPY3hOZmpPRS1XblNSYlhJUjZPbExvSm9OX3BWVmNUakZ5VnhkQUpvaFRyWkJNZTY2NEN0OWF4NHg4RjNhYkdYc0RBcXBMY2h1NXdvU09LNWc5XzRwUk5VWi1JcGg3TUFEN0NraWtSTlhHUEd2U1RjZzhENkxhQXA5aEZyQi1B?oc=5",
-   "publisher": "PEI Private Equity",
    "stage": "signed"
   },
   {
@@ -710,6 +698,18 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWDF5b05IbmRxUnZsdmRXMXlCQU5TNk9WY08wcWpKRDVwUzVyMVdDRVBhX3ZWWERicVJhU201RjB1XzZRRmljc0ZOSmttNHpESmtqMWJMSnZKNW1LUnk2WmszVW9rY1ExUzZZZU1VcExta3ViTUpPb3Q3dGpNdXlFeHVFd3dFMmQ2UkFMUW96ZFVHNEttZ1RNVnBUbElzWWpMR3JJTHRVejNYZw?oc=5",
    "publisher": "Dealroom",
    "stage": "signed"
+  },
+  {
+   "n": 2,
+   "date": "2026-09-18",
+   "month": "2026-09",
+   "firm": "eqt",
+   "portco": "waystar",
+   "buyer": "Waystar",
+   "title": "Waystar acquires Iodine Software for $1.2598B (closed October 2025)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnZieXctSm5MUldwaElDSVgxMEVBVG42dU5VYkd2OHdDcHpOaVZRdWIwSlJ5VHRiWTR5Y201Zkc3SlpDNEhwenJjV1JpalZBSmtFN1F6OU5YMmM5TzJDTUVRenowM3E4M2RGNDdqdzZvM2d5eXFadmRHWGFLUEZpTWhqVVc?oc=5",
+   "publisher": "Dealroom",
+   "stage": "closed"
   },
   {
    "n": 1,

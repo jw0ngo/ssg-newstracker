@@ -180,6 +180,18 @@
   "firstSeen": "2026-11-09T23:40:00.470Z"
  },
  {
+  "id": "013af4105923",
+  "firm": "partners-group",
+  "title": "Partners Group blames State Street for fund reporting error",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdF85ZkNnLWRfMmtUNEdGZ045OUR1bDB5XzZOWVBBWWdMa2hvdkdqUm5RUWRSMFJOSFYtZzhDdTcwNHNBLVNnaWowQUNrbEltT1Jvd3Y3R0tOWnNEY0oyYW8tdFhWRGxFMjE3U2x4SG9NdnpieXM4ZnNlM2pyNmYzREJ6dG4?oc=5",
+  "date": "2026-12-15T10:41:07.000Z",
+  "summary": "",
+  "publisher": "Financial Times",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "014237bb3abb",
   "firm": "eqt",
   "title": "EQT stock: Gulf AI talks keep infrastructure strategy in focus",
@@ -551,6 +563,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-25T23:38:35.886Z"
+ },
+ {
+  "id": "027b21bc61a5",
+  "firm": "eqt",
+  "title": "EQT sells part of IFS stake amid €15bn valuation",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDZVa19VVWJwQ0dtZ0dZWVhlWlNQb2loOUV0ZzdqV2pDaUJOUEFoN3A3bG1CUUdpaDBrZ1BrMnJob3FWcDBJYTVkUVlWWjVVMUtVbXVBY05jTUtHd0V3cFk1QU9iYkZnR2dZV0pwWWt2VHNGbjZNQWM4NXg5TVpjdjlpNHRlcTB2ZUtSZngtcWsxZHhsaE44?oc=5",
+  "date": "2026-11-05T04:57:38.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "029fac8004c1",
@@ -1878,18 +1902,6 @@
   "firstSeen": "2026-11-10T23:39:37.245Z"
  },
  {
-  "id": "082096f35e18",
-  "firm": "kkr",
-  "title": "KKR delays Korea-Japan tank terminal pick as split vs package sale debate grows - CHOSUNBIZ",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcXNmb2h3eW5YMlR0akExTzg0Zm9zdUtkUXc4V045bGdka2Z0N25pQU5IaXpSZ0JMU3M0OWxsdnNnWUNjeFk3TzF5eHpHMFg3QlBtQlFpcDlWa2ZROF9SSlpxYi1tbEo4NWRKMU85NlZrQmNrdS1LQ2syVmExbTR5a9IBlAFBVV95cUxOMklZVEhaZ2hpSWMzQ3NoUy04NWpSY2IzeW9ydFRyWEFuREhHdEZLQkdrLXFodEo3aDNQem9HRU9KZExqQTRCY0hEVVk1VHU4bFpIQmR6VDEtam1qTEdQVUdBZzFjRW1NM1Byd3JFMnAxNnhwaTRhcjNTMHVFUE16a05uZWY2VGNMay1SQXJxSGwtT0df?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Chosunbiz",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "082a1b86ff9a",
   "firm": "eqt",
   "title": "News | EQT looks to broaden US real estate exposure with deal to acquire Stockbridge",
@@ -2672,6 +2684,18 @@
   "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
+  "id": "0b03cf935bfd",
+  "firm": "partners-group",
+  "title": "Partners Group stock falls after Grizzly Research discloses short position",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWnNHLVptS3VVd1lxWUJWejYwb0w5YzR3N3IzaTdYWkJCb0dXR0FnczRaeElwMkFvSXFHMzFBUHV6WHlDUC1lNUY5c1hLNnF1Y1BGbks4TmxiR0c5RzlHSEJaN09BZFN6LXpPWUJZNXBQNkFuZ0hXNThpZ2F2aGNYY0VJZ2twcUM3M2JxT0ZXVkFvNXY4MExEejNoM0VwakdBVFVEQ3p5WGFxbnpneElmNDduemFrYkgzMlZ2bVFoNk5fdUpnMlAzY0ptN2oxTGhETnc?oc=5",
+  "date": "2026-12-15T10:15:32.000Z",
+  "summary": "",
+  "publisher": "Investing.com",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "0b17d128f21a",
   "firm": "tpg",
   "title": "EQT Holdings (EQT AU): TPG Tightens Its Grip, Yet a Binding Offer Remains Distant",
@@ -2730,6 +2754,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-26T23:36:55Z"
+ },
+ {
+  "id": "0b51c02e8146",
+  "firm": "tpg",
+  "title": "Licious in talks to raise $250 million from ADIA, Vitruvian, TPG, OTPP; early investors eye exit",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbHB5M241U3Q0Uk4xWnU2VldWandIT01OYkRyVGUzd3VYRXAtd2pGbW9TN0JuOEx2SnBxSmdTX0oxUmt1Mm5QczhSMUxIMlVwWkJhbm1oOHlPZC1pQ2lNVHF1cWMweFVxdkR0MXhZbUxOcmtmNm1XZE1DSFBBNktfc2JSd1RKdm1rdXJyUENyaFluMVNHeXd6QzFmcm9tMHJJZDRNVFlrZk5mTnM3TkI2b1pEZ0VjdFZDMDZvdmhYYVRXaHJtcEpVWUNpaTh1M1l3Wkh2MktLamNhMzZTRDFMZGJ5SVFCTWhCeVh1bdIB8gFBVV95cUxPYzlQdlgyemFBT09PWlhxWlEwWTFKWXFlMU5RQ1VfZTMxdHNXQktwV3Fwb29udlN1azhVcVZRbFFVSi0zU2Y3b0pKekpsSDhPeks4cnFIUmFFWEVhSWtuaENXLTVZRWFqRWtMc3g3N2tJcllaZTdYeGxYdkN3bTNMN2F0YzRkcWZEZ0NfblR2a3JQallGZDQ3cDA5YVpJbjQtQkhwU19wbW4tX0trdUZjeXV4ZzJpNVU5cFU0Wkd4emlBLWhJN3RTcnJzWXhYUXZSSHpQalBtM1NyYWJOVjRZdDZTVXVpd0JGb0YxMkhaNy1JZw?oc=5",
+  "date": "2026-12-15T16:51:58.000Z",
+  "summary": "",
+  "publisher": "Moneycontrol.com",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "0b610311555c",
@@ -2934,6 +2970,19 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-27T23:36:59Z"
+ },
+ {
+  "id": "0c1f6035a26d",
+  "firm": "eqt",
+  "title": "Virtusa Acquires Yovant to Expand AI and Insurance Technology Capabilities",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFJXeENYY05NdEF6OVNQY0ZweDJsSzdDUFVQSzlxc05PazRhRXg5bndiZ0ZtTm1PYnBHeEJSVmdKS0lzNEhiaURBdTBmUlhneDFkQVF5RGt2cWZnY1gzaHFGV25sd25ERVV2MlpIRmdYckg2czZhYnJzYmt5Znc2N0xBcE41STdjeWZyalNNS2lYT1ZGT0thbkRGWFVZUk1sSnZuR2VxazdfbzhBYTNSVEdhaw?oc=5",
+  "date": "2026-12-15T14:17:46.000Z",
+  "summary": "",
+  "publisher": "citybiz",
+  "source": "portco:virtusa",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "virtusa"
  },
  {
   "id": "0c5c81b9283b",
@@ -4128,6 +4177,18 @@
   "firstSeen": "2026-12-09T23:36:38Z"
  },
  {
+  "id": "118ed3b64fc4",
+  "firm": "eqt",
+  "title": "Global Infrastructure and EQT-led investor group to take energy firm AES private for $10.7bn",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNkN4bE9BOUQ2LVlVME9BbDZITF9uektTZDJRMS16Nk5iRFdhcU1hQ2RjY2QwdkU4S0JLdDVxdjhCYWxwMXlaNGQyY0lMWEdQTEgyc2RfdkVWMTg1dVk4cHQwUEJpbU5WcG8xN2NIckpwMDlERlhsSHh5XzFEM0dHRmdyR1hUWlB1V2cyWUlGSGowWEFsNlNqTFNCTms4bDJqRFJUTTFaQUtTRGVGWmtTcVBpWEtGYm41cTlIWFRLSWx6ZDd2d1VjSWxWbmE0eEo2?oc=5",
+  "date": "2026-11-07T07:35:56.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "11a4e593ff7c",
   "firm": "tpg",
   "title": "S.Korea’s Kakao Mobility shifts to parking pre-purchases amid TPG conflict",
@@ -5087,18 +5148,6 @@
   "portco": "equity-trustees"
  },
  {
-  "id": "1573e8088d64",
-  "firm": "tpg",
-  "title": "TPG invests in LMNP AI",
-  "url": "https://www.tpg.com/news-and-insights",
-  "date": "2026-09-16T00:00:00.000Z",
-  "summary": "",
-  "publisher": "TPG",
-  "source": "press",
-  "official": true,
-  "firstSeen": "2026-10-02T05:40:00.000Z"
- },
- {
   "id": "157f2008e6bf",
   "firm": "eqt",
   "title": "LM GLB EQT EUR-PRE- (25301844.SW) Seasonal Returns Chart - Yahoo Finance",
@@ -5316,6 +5365,18 @@
   "firstSeen": "2026-11-09T23:40:00.470Z"
  },
  {
+  "id": "162e9ce13741",
+  "firm": "partners-group",
+  "title": "Grizzly Research Is Short Partners Group - Where \"Fully Realized Above Marks\" Becomes A 21% Loss",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGpVcEp5cWlseEFnWm5WcVpya1I4N3hmdDMtaU9yTUc1cWFjcGVYU29BTWZCUHgtbUdFOXMtbmZQR0xfVkpOVXYwT25lTlo3alIwVlZhRWZhUlNnakU2QldvOVpIcTJMREVnY29oamQtcmxyOU9Lb2Z6aWppYVY4Tw?oc=5",
+  "date": "2026-12-15T16:30:04.000Z",
+  "summary": "",
+  "publisher": "Hedge Fund Alpha",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "1658c55e7e70",
   "firm": "partners-group",
   "title": "Edison - Partners Group Private Equity:Cash return timetable takes shape",
@@ -5507,6 +5568,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-12T23:37:41.243Z"
+ },
+ {
+  "id": "1739c6b0c62a",
+  "firm": "tpg",
+  "title": "News | TPG Real Estate, armed with new capital, agrees to $1.2 billion purchase of medical offices",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTFVYd0tmRnJnRGVRR1ZJXzFrMVBsdjdhLW4wUjYxMFE4aU9yclhjb1IwblVoZnJvS1ZGaUFScWZlTjhYT3psemNqUk1JUWk2LVdzeURjWlFDMjNZYzlscnRCS2NHOWlvSW5oSkk5WmhSM2lxOEUwSFo0dU9idFVxNlZrdFF2MWhpR1ozQzBZNi1wR0lPNV81d3hxRlB3Vm9SVUN2cFVYWVdHWnh5ZHNqQU9wQzc0ZkRRV0xzaWtscXJ6SXZ5RUww?oc=5",
+  "date": "2026-12-15T23:05:06.000Z",
+  "summary": "",
+  "publisher": "CoStar",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "1739f06daa72",
@@ -6176,18 +6249,6 @@
   "firstSeen": "2026-10-12T22:53:20Z"
  },
  {
-  "id": "1a1d48286695",
-  "firm": "kkr",
-  "title": "KKR enters exclusive talks to acquire Portugal's Logoplaste, sources say",
-  "url": "https://www.bloomberg.com/news/articles/2026-09-16/kkr-is-said-to-be-preferred-bidder-for-portugal-s-logoplaste",
-  "date": "2026-09-16T00:00:00Z",
-  "summary": "Bloomberg: KKR is the preferred bidder for Portuguese packaging maker Logoplaste; a deal could come in weeks.",
-  "publisher": "Bloomberg",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-23T22:53:34Z"
- },
- {
   "id": "1a25505f03aa",
   "firm": "kkr",
   "title": "KKR-Backed Private Business Jet Operator Bond Raises $95 Million",
@@ -6283,6 +6344,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-12-06T23:36:29Z"
+ },
+ {
+  "id": "1a615474c5de",
+  "firm": "eqt",
+  "title": "Atomico, EQT Join Entrepreneurs to Form EU Startup Lobby Group",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORVc5UGFiQjNTUmhYcEtiQWZJU1dDRXBQUHhSVFdtcktQd2w1TjBiNkFaNTczVU9uUVF3QWNTSG9ORGZBNEFmVUJhbnR4UmxBOFlQU2RtSzltMmJrZEZ5c19nRTlOTnhTTUZYZFU1b2Q5Q1dhdzFvbzFjM25WQ0ZRQXVBdVR0LVpZQ2hJZTVhS1NKai03N3g0ZS1wU1F5Z0VRblpIY0JTTFZvcm42bHpGOXE5SVZLZDUwMGhvVERwN1lPZw?oc=5",
+  "date": "2026-12-15T05:04:00.000Z",
+  "summary": "",
+  "publisher": "TradingView",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "1a67130c0428",
@@ -7807,6 +7880,18 @@
   "firstSeen": "2026-11-18T23:37:55Z"
  },
  {
+  "id": "20b8b2c283ed",
+  "firm": "eqt",
+  "title": "Analysts’ Opinions Are Mixed on These Energy Stocks: EQT (EQT), NexGen Energy (NXE) and Comstock Resources (CRK)",
+  "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPelRJNU0wY1VzVFprX09OYVlRZ3lCbGNRaXc1RE9VaVJUbG5LMjltWnpCSTJpNkQ2T3MwSzFSSnpfVGVxMWgtX1JrMEhSTTZQR2JiVmQwTlAyYk9Tc3RlcFJSenNxMWZNcFJ6amF3QXdQWWJGNklqdG5wUFYwWExxMkFvWFR6SGYwZWFYUk1lRks5cGxjenJ0Sm1nOGJRUl9kMHRocko0ak1reGplWFl2d1ZLVUNFekxRbmRMbk12Mm9ndVdVM01EYzliWHZNcjZ0TGZpdWhZLXA1QzhERzJZRmNLVzNzYmRBOXdHbW5DYVFOdl9yWmFrRHQ0d3V1WEdiVlJidlRNd2Z5aXhQRmpUb3RCQ1lVYWV0?oc=5",
+  "date": "2026-12-12T08:00:00.000Z",
+  "summary": "",
+  "publisher": "The Globe and Mail",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "20cd44122edc",
   "firm": "kkr",
   "title": "KKR gets CCI nod for stake acquisition in PETRONAS-backed Gentari Renewables India",
@@ -8107,6 +8192,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-12-14T23:36:25Z"
+ },
+ {
+  "id": "21c21beaedb0",
+  "firm": "partners-group",
+  "title": "Partners Group Private Equity Ltd Buys Back 10,750 Shares at €6.79 Average Under Ongoing Programme",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTG5ySi1JUG5kUjE2OU5aZFlmdmJwS044bnhDVUZEdGc5aXpDb0tnamF4MjVJRnRFYVc3TV9hdlZOdGhrcng5LW12RDVod0RjdEdTSVVweGVHQVRnTzhDRXVQTTVnb1BZdTA5ZTJkNEkxd1I2TmV4Z1BLNk10bmlIQW5EUFU2dzh3Q0V0SGh2Y0RmekYwcURYV3gzTlN5ZXExRFBnVVlyWTFjaFY5V1VSamJnN2M3cDdMUE41eDhlMWl0b1lvbFFjU2NVQnljSUs3b1E?oc=5",
+  "date": "2026-12-09T07:00:00.000Z",
+  "summary": "",
+  "publisher": "kalkine.co.uk",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "21d1c12ce6a7",
@@ -9500,18 +9597,6 @@
   "firstSeen": "2026-12-03T23:36:37Z"
  },
  {
-  "id": "26a722bd79b1",
-  "firm": "kkr",
-  "title": "Neuberger and KKR buy minority stake in health data giant Datavant",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa0Etc3g1NU9BNUhsejFVV2phWm1rQy00d3FGWmIzMkF3R3JRWXo5UWZoRE1UTldNYVp5Mng2M2RRWGlQYV81Zk9EYVJpc2RqUUphUW9rdGRuLXhuNWlmb3FLWGljLUQ5Ykhic3lPMHVaVW9abW05RjhaeDFaQlZ0T3czLTF0cV81VnY4RFlYcHJLSlh5bUxkVUZnR1FZbnB5M3c?oc=5",
-  "date": "2026-09-16T21:29:58.000Z",
-  "summary": "",
-  "publisher": "Dealroom",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "26ab79c73afa",
   "firm": "kkr",
   "title": "Brookfield and KKR negotiate controlling stake in Eyewa – report",
@@ -10861,6 +10946,18 @@
   "firstSeen": "2026-12-04T23:36:44Z"
  },
  {
+  "id": "2c4aee599be5",
+  "firm": "partners-group",
+  "title": "PGIM, Partners Group launch first joint interval fund",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPenJwZmd4c1JOQUoweVdzVURrVUNELWlwTlBCR1VkZnBpN2NOMHE2ZUlqeG9SUFc5WTZkSXdWVTNDaHVCWDloZU9xN0FXUEhicjZsejc3ZWNTWEtsbUlxUUNHdjlVVTU0VmJLUnp2WmY2MHRIeFRXM1JNV0NIMWZxVnpWcnFWWExSamRSTk92WVg4aHRwQjdxbGxtWGNLT2V3WTUzdmpB?oc=5",
+  "date": "2026-12-15T20:24:12.000Z",
+  "summary": "",
+  "publisher": "Alternatives Watch",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "2c5340a206a0",
   "firm": "peak-xv",
   "title": "Peak XV selects 18 startups for 12th Surge cohort, doubles down on AI and deep tech",
@@ -11999,18 +12096,6 @@
   "firstSeen": "2026-10-18T23:37:41.361Z"
  },
  {
-  "id": "3063efeee8cb",
-  "firm": "eqt",
-  "title": "EQT Group to invest $50bn in India over 4 years",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWk5kT0lSX3k4Zl9vWDBCeUd2RVdwMm1ELUZUYV93UWVncVdnSzhJdjE0bXlTU1lVTFBRQ2NzMDBzRnZGN0FuMUVVd1hTc1NvNU5ZcmFlbE83OGktTXdxSjdFMnNpQTFmblM2bWcyVGJmN2NmMDBXUHBOVnk0a3I1VzctMHNwekRsOE94WGVrUExueE9aSzk0MjJB?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "NewsBytes",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-10T23:39:14.030Z"
- },
- {
   "id": "3069bc5e72d6",
   "firm": "sequoia",
   "title": "Sequoia-Backed Serval Adds $10K Trips, $30K Referral Pay",
@@ -12783,19 +12868,6 @@
   "firstSeen": "2026-11-27T23:37:11Z"
  },
  {
-  "id": "346539446d24",
-  "firm": "macquarie-capital",
-  "title": "AI integrator xAmplify snaps up WA's Accelerate IT Solutions as acquisition spree continues",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYnBkbkdYOHA0bW9WejRid21BQVVFX1Z6WUJmTnpJdU1qOFdtQWVGVEtLS0hfZUJFb3gzWEZHY2hENHJRdDJ4TElVUU5mZndabnVBWGdZb2ZGbkdEWjF2SHVwZ2xiVlNnN1J1TnFGU3RJUE1GNVRMT1FELTQ2T1NqQVZIOGY5NlFZWDItODVtTkF2MGNZRHBkSTRXQjFSS0l4TkN3aWZhbzJrZFRHdVZLeHk2UjJwOVdUaV9sZEotdXZ6UkVhTFZMOEpXOEtOWVA3TkxBc1k1Z09BQdIB5gFBVV95cUxPOHZ0S21PMXk3WW9yZHhVeXVqamZtRllNQ2tUTEFfZW9vMEFiWWlCa1g0aWVrd2RzTlhvbzJ4SFNHb0ZsOE04NXJpY28wN0pMTXhPNXQ0ZkVRdl9GdGFCMHFsS0VPZ1hIN3I2Nm9nNmQzMHFmZVdvVFJWZjZXbGV0S2kyREV4cmxDOTlvOWxyS3N1czh5cEJKdUNNNm1iQ3BKX0tjRkU3NWk0RzBJQ01qWHNaQUc0V25pazJrTFQ2clBVSDJNT0swRHhNRmZzQlhiM3VTSkZiYUoxak10VVFrdDd1LVVVdw?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Business News Australia",
-  "source": "portco:xamplify",
-  "official": false,
-  "firstSeen": "2026-11-04T01:17:00.929Z",
-  "portco": "xamplify"
- },
- {
   "id": "347450ea0241",
   "firm": "partners-group",
   "title": "Partners Group Wins Fund Split Mandate as Two Brokerages Trim Their Targets",
@@ -13301,6 +13373,18 @@
   "firstSeen": "2026-10-07T00:14:27.072Z"
  },
  {
+  "id": "36b76ff0bcf9",
+  "firm": "tpg",
+  "title": "TPG invests in clinical trial site platform K2 Medical Research",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVFUbWRSWldxTjVCZ0NuME5ERG5ycldUeGlMZXJLRF9xaFJPdmY2RjBIVUwwTjlXWktCaUQwNXpUTmRlMjlPbHV1d1FhQ0xsN1c2Y0plM1pvRFlVd2l2NjVmSExCdkdLamRybGg2QVVlNWFtVHRnbF9DdkxvUlkwZThJWkhVVExSUFhoMjFtUUxtTmNKNnczV241VE1XdlNSdVZXZnNKTndGZWM?oc=5",
+  "date": "2026-12-15T01:32:37.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "36b996e6c95b",
   "firm": "kkr",
   "title": "Tepco overhaul draws KKR, Blackstone interest in potential Japan power deal",
@@ -13529,19 +13613,6 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-23T23:36:45Z"
- },
- {
-  "id": "37a2fd5d42c9",
-  "firm": "macquarie-capital",
-  "title": "xAmplify ventures west with acquisition of Perth-based Accelerate IT",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUlpOUkljWkRndlJTV01tb1NRQzlqUzhaZjNWR19fNHh1ZnptanJzV1c4Rnd3RGhFbmIxSy0zamhoaWstcXhEa2x4UUozdDhrQjhkdFhKbWJRSm8yVkUzSV9kME1MaFdwcmQ0Zmx6QXBxdlF1eExWVTNMa1NWZmFWdE45R3pUNDZRc1dHalBEaTljQkhtVkpBQW5rZW5TMldTakFkQWZfN0YzWC11XzJr0gG0AUFVX3lxTE1uaG8wYWZfTGI1TUJVa2FiT1hnZDlJMWpsZUxrcFJWV2dhSmxza24yd0UtYTB6LUg2RzVRaXg3a1E3eVctV3J3dnlRVndUeXRKWTFfTFc4OFIyNGhjUkdVdS1VWFM3Y0lhYXJPb2E4TTUtWDdaZzVweGQtT2tvSndUbUpRaURBeG9GTkJGNjFTeWRwS1d0a3NkU3lGQmNpdG93LWxheEJOc2NjZy1IblY4VVlRQQ?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Consultancy.com.au",
-  "source": "portco:xamplify",
-  "official": false,
-  "firstSeen": "2026-11-04T01:17:00.929Z",
-  "portco": "xamplify"
  },
  {
   "id": "37a6e8b5786e",
@@ -14050,18 +14121,6 @@
   "portco": "therapy-brands"
  },
  {
-  "id": "39e85df98338",
-  "firm": "tpg",
-  "title": "TPG’s Rise Funds To Invest In Emergency Response Software Provider Tablet Command",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHBqZVZwNk14SzNSRXcxZW5CWVFtXzhlcWRybFl6TWtna0RPR3BoWGhUWTNZcHJDUXNOWFdOMmVjdTBHSWxzY3FjTG1KTUhnRUNzdV9Ya05wS19NSUVKekVvTGtxbzY0WGlKZ0tQcHpwWkRVQlFRa3otSUR0SmFGdHBaa3JZY2NNc2VRTDd4bU1JaEVIcWZNVFNKal9YMGxpeFHSAacBQVVfeXFMTUJ4MHlmZlQ5Mmw1cnhrZG9HTDhFSTEzQURfaVpLNWxidWpjRkd5Y2dOQjFiZFZzSkhGUUFvXzI3TVNucHNiaWhQNzA2N2xFTVNQOWV3VW1jNXVNeFVMZ0xlTkQ2bzhncXlVNUtRZ193MGFfdVNjcmtFNVQweVNvcG1MVmdsR2xaY1ZSSTdJMGJYa0dpbHJqbnBTR0NMVHh6WDBHWmxmVzg?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Pulse 2.0",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "3a0804933a40",
   "firm": "kkr",
   "title": "India's wealthy shift spending towards services, experiences: KKR report",
@@ -14180,6 +14239,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-18T23:37:41.361Z"
+ },
+ {
+  "id": "3ac5c897485a",
+  "firm": "tpg",
+  "title": "Press Release: BILL Agrees to Be Acquired by TPG in Partnership With Corpay",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYU42bUNCTDFwcXNCS3FtUzJsb09BZE5lU19fR3hiOUYxb0pTcUVLWE9RNEFSODdIQm9Pbm9DVF9zdVNzSlJMM3pjcVhVVXBTbWRqSW5iVmNXb0wybG9NV25kUjMzellFNHNJZ3h2bUh5aTJ6OVVrRmtKYVlZbnNaNFBkMzlJRU9ZUmdyWW9qaWd0eHItY2ZrWTBn?oc=5",
+  "date": "2026-11-19T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Moomoo",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "3acf591ec2d1",
@@ -14907,6 +14978,18 @@
   "firstSeen": "2026-10-16T23:37:45.990Z"
  },
  {
+  "id": "3ddde5b9ee03",
+  "firm": "partners-group",
+  "title": "Partners Group Pushes Back After Short Seller Sparks Selloff",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjFfYlgxTTJwR1czanhqMHhYbGU1VjRkQkgzTU9tVHU0LWs4NlpYbldmVVFHT1J3emtyWXdXS0M5YVRQZE9OUW5qVzVSQlVzb3hkNTJDdHU0eHdQb0ZEem9od3NYRVhacW03WkxReVJvVklNS3JJYm1CQXlwMEZqcU5EWlhEWkNFZWN5ZWVOYUVTX2c?oc=5",
+  "date": "2026-12-15T12:51:02.000Z",
+  "summary": "",
+  "publisher": "Finimize",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "3de3f79e6908",
   "firm": "kkr",
   "title": "KKR & Co. (KKR) Down 7.7% Since Last Earnings Report: Can It Rebound?",
@@ -14953,6 +15036,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z"
+ },
+ {
+  "id": "3e1629ee53e8",
+  "firm": "tpg",
+  "title": "TPG Sells Troon Golf Stake to Clearlake Capital",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYU85MjlYNlJUUlhYcHh4dU1qRWhGRnlOLUFXTVNUNzVKWVZ3TGdjMmc3M1BJYnhVbmJCSG9RRG9iZHhpaUxyanVQYmExQUdtRHZJSEExelJaTTBidFl3UGhsNjhlMHFSYWNMR0VVaGxrWjl5S3FZSzZmblFuTFVCaTNUejUxN2ZhNy1BYktXSVRIeDdFR3NUaVcyWmNNMjF5RkduZXdR?oc=5",
+  "date": "2026-12-10T15:16:18.000Z",
+  "summary": "",
+  "publisher": "Hoodline",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "3e18c9d69f39",
@@ -15279,6 +15374,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z"
+ },
+ {
+  "id": "3f246c82165f",
+  "firm": "partners-group",
+  "title": "Partners Group Holding AG (PGHN) Gets a Sell from Goldman Sachs",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZEZWUmtjNG5ob2VWeFRjZWtoR0Z1NmlkTzRJYUNVZ0pKZjJCbjF3VEN2M1BiMUdWY0o0dFgxejNrMllUUjNtZDZrUzBpREFqN1JQZi1DM1dBOEk5ZF9XNFBqd3gtRWE5bndHN0prbzhUTzRfcmJnSnpjYXBZd2VWaVlsX1JYbjFOcTAzemxMNjJTMUxGSl94YTJ2YWxFZ2hMTGJMalRlU2lfd3lfbEVZbl90a01jbHJlVHRVaHN0YmQ3WTBVQWYzYUo2MHFFbU83NkJtYVhpcDF3bENpbVJlQw?oc=5",
+  "date": "2026-11-27T08:00:00.000Z",
+  "summary": "",
+  "publisher": "The Globe and Mail",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "3f26361dddf3",
@@ -18935,6 +19042,18 @@
   "firstSeen": "2026-12-04T23:36:44Z"
  },
  {
+  "id": "4d943f1cb31b",
+  "firm": "sequoia",
+  "title": "Sequoia Capital is raising billions for Stripe-focused fund at $159B valuation: Report",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVklRS0JjbjlvVlpwcEVISVBvaEJaNnZKNXpuVy1vY0xXU050MlNicU5pd2VvREJGa1JXVGdweDFuUVJGUTN4a2VfREpPYkVhVjQzUV96dGxIcnRRR2t1T0xyVHBoLXhqRkI4Tm5RS0JlU1BPX0E0TUtoRk0tSUJMRHRrNXJ3eml5bWxkbDRNN3dKbzZ6MkNTcVlWcnJ1ZThSc0N6TXNWVjJRUnhQR24ya1p1WQ?oc=5",
+  "date": "2026-12-15T11:35:17.000Z",
+  "summary": "",
+  "publisher": "Tech Funding News",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "4d98cd1b3797",
   "firm": "eqt",
   "title": "EQT To Buy A Majority Stake In Kelso Pharma And Back Its European Expansion",
@@ -19248,6 +19367,19 @@
   "firstSeen": "2026-10-02T05:40:00.000Z"
  },
  {
+  "id": "4eaf06567b65",
+  "firm": "eqt",
+  "title": "Virtusa Acquires Boutique Insurtech Yovant to Accelerate AI Native Transformations in Property & Casualty Insurance",
+  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZS1WM1Y5akRMeGJXM0xZVmxFaUROeFo1Nnl4ZExNb1l5czI2bmJubkQ1OVpOcXJfLUVPZjFsbGREeW5MMkhXTENIQmxRZnY3a0d4ZUtuZmhfY3ZYRHNGaV9QeW9YNWhLRDhINGVoSGR6dnpma2pVcmI0Ml9OT3c0U21heEw3THVSaEdidkx0TGwwTkpjdG5UUVFGUk1yNGpZQjl5bDd6cnAxUW14X3JCMHNpSVUyZzhaYWhTTHhOY0o4RklEMFZodUlyczZGZ1ROa2tuVDVrbVNJRDQzOGMzNzdISU5LVlV4QW5BX1R3Tm9EZGpjX3dXMFF0MjRpcjA?oc=5",
+  "date": "2026-12-15T13:00:00.000Z",
+  "summary": "",
+  "publisher": "PR Newswire",
+  "source": "portco:virtusa",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "virtusa"
+ },
+ {
   "id": "4eb547a84dce",
   "firm": "kkr",
   "title": "Diamondback Energy and KKR to acquire 70% of Deep Blue for approximately $2.1bn",
@@ -19415,6 +19547,18 @@
   "official": false,
   "firstSeen": "2026-11-23T23:36:45Z",
   "portco": "psi-software"
+ },
+ {
+  "id": "4f4a86bc8c56",
+  "firm": "kkr",
+  "title": "KKR said to weigh selling stake in US$1 bil Taylor's Schools",
+  "url": "https://www.theedgesingapore.com/news/ma/kkr-said-weigh-selling-stake-us1-bil-taylors-schools",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "KKR is exploring a sale of its minority stake in Taylor's Schools, the Malaysia-based K-12 operator, in a deal that could value the chain at about US$1bn, Bloomberg reported. KKR is working with an adviser; talks are preliminary.",
+  "publisher": "The Edge Singapore",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T22:53:30Z"
  },
  {
   "id": "4f4b1b3e4ff2",
@@ -19824,18 +19968,6 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-30T23:38:31.089Z"
- },
- {
-  "id": "50544d678915",
-  "firm": "tpg",
-  "title": "TPG raises $1.9B for TECA, its mid-market Asia-Pacific fund",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVXBpYXBNVnlnOHZvZG81NDdaUmR5dWM0RGNBOXU4dHY0RVUxRWVTNFBLeGJWa0c1Tlo1aWZ2czl6SmFMLWZoQjRoYVdZalZ3ZVk0TGM3Tkdtekw4dURST1dzWlF3akhVUEVmd2VuZkstblFwbkdmQ1pBMllIdU91WWxFUjF2WW03RW9qRThKVmJScUluRnc?oc=5",
-  "date": "2026-09-16T03:01:49.000Z",
-  "summary": "",
-  "publisher": "Dealroom",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:46:31.455Z"
  },
  {
   "id": "5061d3431307",
@@ -20465,6 +20597,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-23T23:36:45Z"
+ },
+ {
+  "id": "53047108dd28",
+  "firm": "eqt",
+  "title": "News | Blackstone's Mileway buys £70.3 million Midlands warehouse portfolio from EQT fund",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0FDdmlLVlFkS0lvMkhzcDhuZzlXRXg5NXVidnNoOUJSa3J4ME8yRUxMalhlQUJmbXZVaUtoelU0MTlydWJBTXRkTHdYMDNfTDlLQ204LVhWOFUwOVFuVWtzV1BEaS0zdElVWlZ6eTU1U1dOWHRITmw0ZFVYYWRPR1pqRHFld0VRYTl6Unp0aXFHNUg2NjYybGR5WktNclFMdmg3VjNpSnhxa3N6WFM2ZnEtNlRsaVdITmRmVFc3SQ?oc=5",
+  "date": "2026-12-15T14:52:59.000Z",
+  "summary": "",
+  "publisher": "CoStar",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "530537e63243",
@@ -21118,6 +21262,18 @@
   "portco": "darwinbox"
  },
  {
+  "id": "5644061bb5ae",
+  "firm": "brookfield",
+  "title": "Brookfield Business Corporation Cash Position Under the Lens as Funding Priorities Take Shape",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWxvSGNfbXEzMDBwQmJqdmJGaC1HdVozbUVya3ZtTDFweGQ4M1pWWWJMbzBobWRlOUJtSHgzWnhQRkw4cUkxTVVVSWthMmhnd3VfSWljTlRQckx0ZEFXZFBPZmVuM3BGTlllU3BnMEVkbVlHbjB4R3RzVTJOSXM3bjdYOHNsdm5KdlpxWS1YZldsZXRUZVFYU05SQ1JlWUg2YXA2YjVxaTZmZlVxZUVURXJKc2UxYU1RdkJqeDFoQWRCX3JUc2c?oc=5",
+  "date": "2026-12-15T16:03:00.000Z",
+  "summary": "",
+  "publisher": "kalkine.ca",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "5660730c985f",
   "firm": "warburg-pincus",
   "title": "Pricol Autotech promoter stake sale to Warburg Pincus",
@@ -21273,19 +21429,6 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-28T23:36:44Z"
- },
- {
-  "id": "580cc133589d",
-  "firm": "macquarie-capital",
-  "title": "xAmplify acquires Accelerate IT Solutions, expands into Western Australia",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTFWdVNTanV2UVNvdGNjakZIblJhaEJsLUtfZkZjYmEySDNmN29zZGl2WFNhMEkwTlpuYmJqUXAwb2hhLXFZeC1ZLS1JQmw3aVlyaDVwc0dvcDJjbFgzYXRsN2EzWnFVTHVKZHFvZGJjaGpneklzem9Nb3I0YjZvbWVjNkx1cU9ibk84dE9nWFRleHRZSkhJNlFVeHZrOWp3YlJxdS1RT3FMWENqTDBJMk1ObUktSWJsd0xF?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "ARNnet",
-  "source": "portco:xamplify",
-  "official": false,
-  "firstSeen": "2026-11-04T01:17:00.929Z",
-  "portco": "xamplify"
  },
  {
   "id": "581fb18d233e",
@@ -23230,6 +23373,18 @@
   "firstSeen": "2026-11-16T23:37:26Z"
  },
  {
+  "id": "60368ee1030e",
+  "firm": "eqt",
+  "title": "EQT, GIC to jointly acquire UK’s smart metering biz Calisen",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcDJXaVJNVzR1dURFRUt3dnp6RzhNUUhGT0M4ZjBaekUwZ2h0NFdMVTFCWVNDNE1EMHZtQ3BaWkdNaDZIcnpXZGZGVFFPVmlNT2d6eTUzcHpzRmpsVU1uNElqMlQ0YURtYzN2SjJZd0tLcW9vdE15QTY2WlBhVFZRX3R6ZDVCeTM5QkxiMWItMHQzeDRONThrc2Y5bXBfYi11TXZN?oc=5",
+  "date": "2026-11-30T11:20:43.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "6043cfb2477c",
   "firm": "tpg",
   "title": "TPG-managed NewQuest sells another Rs 115 crore worth of Shadowfax shares in bulk deal",
@@ -23388,18 +23543,6 @@
   "firstSeen": "2026-11-02T23:38:36.994Z"
  },
  {
-  "id": "60ef3787a393",
-  "firm": "eqt",
-  "title": "EQT Group to ramp up India presence with $50 billion investment plan over next four years",
-  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc1RrRVpGUFpBa2tlSGZBaEZ2dUgxMWVmY280am95VXhFbHRfWVlSbU42NVByb0k2LW42bFJTM2JNMEhaRTdYeU9ZM2E5dGR4VUhicEdsTnhGODRpRTFYQVBuSmJkRnNXUGZqUjhyVTVsaF9JVC1MaWdsMjRBUjdGZHJINFR3QVhDV0ZVU21qT2hZUTl2RVBOODlmeHBMeTgxQ0RreGxpT242dzhGblVaSEtPLWZkQ1RCRTVSY0NYcDdFRUhYNGRmbXQ0YjNEcTDSAdQBQVVfeXFMTlZ3MjQ3cENVZVBOSWdiX3pLOEI1MFVtWXB4UnVveVF5TV9yRFlzRVFwVU4tZ3NtaFB0U3BUOTZSX0xBWTZaQmM0bnB0dmlvZlhvSzViMDR4Y0I5cEp0eVFJbWozSFphTU1iU1hVWERPZzJTS3FhUk94MWJxbHhOSGd1YTYyUVp6Sy1DeEdlZWJMb0NNdFlBc0c1NUtFb2M0TEFTTE04RGZoX2NOX0lUaDVzZC1lUXNwUnhkcG9CVVRtQ253QS1MRzNnNEFWSXNkWl9RZHY?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Livemint",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-06T00:58:19.774Z"
- },
- {
   "id": "60efb9f4a5da",
   "firm": "partners-group",
   "title": "Partners Group Overhauls €6.6 Billion Fund as French Housing Pipeline Takes Shape",
@@ -23508,6 +23651,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-24T23:38:36.467Z"
+ },
+ {
+  "id": "618deff0037a",
+  "firm": "sequoia",
+  "title": "Sequoia Capital raises billions for Stripe fund at a $159 bn valuation",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0QWIwcGJ0aW9uT3NrUjRZNlA0cHpmYVZVUXROQl9pT0dhcXBkRGttMVpQMGo1ZWFzTm1wUTgwMDdfZ1BzbzRMeXNCQ3JHZUdJeWpEbXZ3Y25hR2d5UXF3TXBTeXNBV2tHQlBVbktSNGdNWWVaX3g5alFmbEZwd1E?oc=5",
+  "date": "2026-12-15T13:07:24.000Z",
+  "summary": "",
+  "publisher": "Beinsure",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "619690a72fd4",
@@ -24450,6 +24605,19 @@
   "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
+  "id": "64bb79184b61",
+  "firm": "kkr",
+  "title": "InCred Holdings IPO: KKR Books Loss, Other Investors Fetch Up To 4.72X Returns",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUZuSk04cUc5eksyUUVGcDBsU21NQkJHV2J6WFAwNlpBRHd3WWlIeXRzUmtkRGxXdHNDMF9wX2EzZjVKNmZqRV9FOEpHSjRDelEzM1JhSDVIQW10VGJPd2pOSFBoTWxRNHNlWHZzYW9yOUlQeUc3VFZlQnlFR0dkZHp5SmJjTmJLVmRoeHhvRjY3OUo2a2FEU0NlZ1dydF9DZ1E?oc=5",
+  "date": "2026-12-15T12:23:15.000Z",
+  "summary": "",
+  "publisher": "Inc42",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "incred"
+ },
+ {
   "id": "64c06f08d2c3",
   "firm": "kkr",
   "title": "KKR keen on investing in LEC projects",
@@ -25209,6 +25377,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-15T22:53:32Z"
+ },
+ {
+  "id": "67bcc45f4288",
+  "firm": "eqt",
+  "title": "Atomico and EQT join push for more startup influence in EU policy",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTlpncjlrYk15UzBaMkRmYUlBeW8zbmhvN21jZzB5NTB3UlBiQWVlMXZCV2VGZlVnRkJyY19hTkNCVEd1ZWxQU2NqTU9GMEs3YUdNMkZPMXlHaG5oZkh6NHp1YTgwOVVjcVF4cnBXQ29UVmUzSHEwVy1sbm1MWTgwVG5TWmE2b3hMS3ZTNE5lYUU3djg3c0xncFo2Nmoxdw?oc=5",
+  "date": "2026-12-15T11:12:33.000Z",
+  "summary": "",
+  "publisher": "Traders Union",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "67c84cab45e8",
@@ -26783,18 +26963,6 @@
   "firstSeen": "2026-11-11T23:39:17.546Z"
  },
  {
-  "id": "6dd9c3cf02a0",
-  "firm": "ta-associates",
-  "title": "TA Associates Managing Director Ashu Agrawal joined the investor panel at the 2026 Jackson Hole Forum before taking on the mountain hiking challenge at the Jackson Hole Classic.",
-  "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOaFhBOUV6R0N0WDFmU2NrLUEzemRrTGVrSWFJZi1fWGFmWlRfenFmRXBvTi0xTjdTTlZXZkNScmlhdW96MUFfQ3VNY1p0VUtQT1hEdkF5bUFpaTdGV0czTlFGRzhHeWc5dWItQm1JVFFQS1NSaDc1VXNQOVM5T1JFQk5UN3p1WHZCb3FmS3NjM2pKcVFfbldMd0lOdjRUcUxIbS1UMWlKUDJwVDk1d3JkRGtiSC1EU2hIVlVJdGlJSGJSbFltZU9pRGNWQWR2eTM2Z3ctTmlWZ0lqSldFRVRvZm51X1phUHAzeEZidmRzOGhIcUpLb25iZTdkMkJJcnprcGtmNlN6cXNLTGtQYjBMZFp0UDVVTFlxdW5XRTFnQUk1YjFoQjBFNmMzVnpKX0FI?oc=5",
-  "date": "2026-09-16T14:35:44.000Z",
-  "summary": "",
-  "publisher": "GrowthCap",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-14T23:37:43.978Z"
- },
- {
   "id": "6dde2d6841ef",
   "firm": "eqt",
   "title": "Sources: EQT weighs sale of India's Indira IVF for at least $1.5bn - BN",
@@ -27202,6 +27370,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-06T00:58:19.774Z"
+ },
+ {
+  "id": "6faa4486b79f",
+  "firm": "tpg",
+  "title": "Billionaire Jim Coulter’s TPG Reported a $4.1 Billion 13F Portfolio, Down Nearly 18%, With LifeStance, Jackson Financial and SpaceX on Top",
+  "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOWjB0WmxpcVdzTWlvY1R6YmNzbXJEbktxQzRRenFhYkN3T2sxOUhNZUFuWWlhS1YxLWk1NjZSMGRsSC0wN0hLUldncXR4MDNncjdlaEV4d19vQ1V2RmVFQnlUYnZtWDZtRWJNNk5iOTBEU2cxUkNzTk5Ja0E0NkJOTGJkdzRweExMWExLWHBwQzMxcVVZS05Jb2U2ZE0wTTNtWmpQdnowOGFvbU1oTkEzYUw5am4wcmRfMmFjZUFkZS1zUzNGcnhEU3hvX055U2hZTFZYTDFnd0tpb0RuWFU1cFlyYXJ0bExMUXVxRmlRdmZGbE1JUDY5cHdhTHZ2QURkMEVUcHhGQ2Z0SmU0a3lLSGUyMmZHSDlBWUphSE5fYW5vRFJqd04zWjlnbmEzMFJDWVBzZWxJSzlqenFP?oc=5",
+  "date": "2026-12-15T14:48:44.000Z",
+  "summary": "",
+  "publisher": "The Globe and Mail",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "6fb1ef4c8aa2",
@@ -28262,6 +28442,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-16T23:37:26Z"
+ },
+ {
+  "id": "73fdbbe75587",
+  "firm": "eqt",
+  "title": "What Does Cleanaway's FY26 Result and EQT Process Deed Mean for Its Waste Management Business (ASX:CWY)?",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaUJxa1lJSlR1U1BOS05CdXlaaE9CdF9uVkhncDV5cVhNNUtTcld1ZVFBc2NGcWFaLWxTc215SUdFd09XdDUzQ1ZTaDlfLTRKdXkzLTE4SWdnOW1Icm9ieGdPRW9OQkhHc0cxVmxCLUpuWmFFclRocmJFaE1CTEtjejJOMko3UlNCNTZWVUtNMUpZNjl3VmVaVXR4UHVpRnViZ2huekVDZUY0eS1KdTcyN21qMlhQR01WcklRbUVwN1BpbUNrVF9kQmhtWW4wRTZMSmYtUzFn?oc=5",
+  "date": "2026-12-15T11:23:00.000Z",
+  "summary": "",
+  "publisher": "Kalkine",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "7402cf40eb45",
@@ -30930,18 +31122,6 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-11T23:39:17.546Z"
- },
- {
-  "id": "7ee47b7748ea",
-  "firm": "kkr",
-  "title": "KKR managing director Baecher leaves after Arctos acquisition - Bloomberg By Investing.com",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONnBoOG5tVEhHWEM1QzdHdmV3Z1ZUeDczWWh0T3NNRE81RzJSQVpJTm1YTFk4Ml9HcTNDWGwzLVV1UmJvOUp3eFBKa01tVWI1SEZ0b0UySGlSUGpmX0dlcWRMcFE5VEdOZkM4NnE5NUxvenk3M2g4Um9XREdSWlRMX1RCLXM2eXJaMzRPYjJhYWtzcThyd1J1M0hlZFhUcXZ0RzBBdnV6UlctakowS3AwN0tuNF90TFctY1ljLVFXOFN1aWJWbmFjUWNQTGRLQQ?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Investing.com Nigeria",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
   "id": "7eefabced826",
@@ -33957,6 +34137,18 @@
   "firstSeen": "2026-11-21T23:36:58Z"
  },
  {
+  "id": "8cc82e8e4dae",
+  "firm": "eqt",
+  "title": "EQT Infrastructure's Proposal Puts Cleanaway Waste Management (ASX:CWY) in Focus",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTG9kZTdpZVBDMks0YURLSkpQbmRSdERjX2t0X2pkQXlmZmVWWkI0alJEdmh4WV9UV3dpdkd1S2dLYnE5QzBESWhiMXp0d2g1alkzQnBWaGRzMGg2R2lLYS1uT3ZOLVp4bUVjcno2MTg1aVBpeEN4QzNlMmkyTzFlWk1pNHhHcGhLSnhTZVhBaUtSUy1vQ1daOGpLVTlYNV9aUDJuWVNRS19HYlRyQk1LVjUtWE9HSWs?oc=5",
+  "date": "2026-12-15T03:09:00.000Z",
+  "summary": "",
+  "publisher": "Kalkine",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "8ceba320356c",
   "firm": "kkr",
   "title": "KKR (KKR) Expands In Offshore Wind, Is The Stock Still A Bargain?",
@@ -34561,19 +34753,6 @@
   "firstSeen": "2026-11-05T23:37:14Z"
  },
  {
-  "id": "8f34c1657b25",
-  "firm": "ta-associates",
-  "title": "Sovos Acquires Blue dot to Expand VAT Recovery and AI Capabilities",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdmVJNkJNaXZKaWNBcFJmVVJqQ0NIWktsS1F4RGRlSDktZG1zNS13clI2RkxMNWJIWlhaU0pqbjFiSDdiTnN0NUhvLURmOEJNVi00bWVVWURDUEduMm1Nd2hZV0VSeU1WZW5lSjVodDA2UFNMQjdzMmJOWWR0bDNTMUVsVU1mckxlbms3U0VlRjAycWdnZTk2TXoydDF0VkNaNHV6cg?oc=5",
-  "date": "2026-09-16T15:11:05.000Z",
-  "summary": "",
-  "publisher": "sharedserviceslink",
-  "source": "portco:sovos",
-  "official": false,
-  "firstSeen": "2026-10-28T23:38:02.490Z",
-  "portco": "sovos"
- },
- {
   "id": "8f5dab4056bc",
   "firm": "kkr",
   "title": "Mizuho initiates coverage of KKR at Outperform, sets price target at $116",
@@ -34886,6 +35065,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-09T23:37:40.680Z"
+ },
+ {
+  "id": "903070c4ebff",
+  "firm": "sequoia",
+  "title": "Sequoia Capital dismantles permanent capital fund amid leadership overhaul",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1NtNmQxZElWVkpMWURTLWZWSG4wWWhXXzFVMTg2RjI3czZQNmNYWnRwS2lXZl81eUFWcS1DOVUwaFkwZ25kaEJ1TGstRWFydEFaZVZUbVVnOHJkajZyUE4xdDJuN1BuNWFVcFh3ZjZJVHI1OEpKclZZb2VxQ0lEYUFmVlIxUzV0SUtxUDJ3Tl9WYU1uNjZ0c3YtMERpb1NwdmdGeGR1ZnN6dzBvNVE?oc=5",
+  "date": "2026-11-09T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Private Equity Wire",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "9035016d3407",
@@ -36008,18 +36199,6 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-12-02T23:37:02Z"
- },
- {
-  "id": "95690ee53599",
-  "firm": "warburg-pincus",
-  "title": "Ingenia Communities Group (ASX:INA) Rejects Warburg Pincus Proposal",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOG0wTW5jcjF1bGZhcFJfdFkwLThQUjh0dUhsNUFzQ2VOUXBkVzNERnphV2M4Y00welVBNW1fTkZKcktJekpaTk9OX2tKbnRUR1p3VUFmamp5V25WX2hmUkQxckJFTFVQRUxUVGR4SmFjNWZVNUlBQUYyOGZudzBCbGtKWXNnR2ZiR01YY2ZTdElMajhwZzZTOU5sV01Ncms0d0xnMFdRNA?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Kalkine",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-08T00:14:37.721Z"
  },
  {
   "id": "957c67eb4e8c",
@@ -37216,18 +37395,6 @@
   "firstSeen": "2026-11-26T23:36:55Z"
  },
  {
-  "id": "99a10c5eaa66",
-  "firm": "kkr",
-  "title": "KKR enters exclusive talks to acquire Portugal's Logoplaste",
-  "url": "https://www.bloomberg.com/news/articles/2026-09-16/kkr-is-said-to-be-preferred-bidder-for-portugal-s-logoplaste",
-  "date": "2026-09-16T00:00:00Z",
-  "summary": "Bloomberg reported KKR is preferred bidder for Portuguese packaging maker Logoplaste, with a deal possible in coming weeks. Live process.",
-  "publisher": "Bloomberg",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-14T22:53:41Z"
- },
- {
   "id": "99a85a5e3021",
   "firm": "warburg-pincus",
   "title": "Warburg Pincus-backed MoMo explores Vietnam IPO",
@@ -38327,18 +38494,6 @@
   "firstSeen": "2026-11-05T23:37:14Z"
  },
  {
-  "id": "9e7cb61dfdfb",
-  "firm": "macquarie-capital",
-  "title": "Macquarie-backed xAmplify snaps up Perth tech firm",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMHA2amxxNEo5dlhiWTBiUFBwZ1U0aXYwYXhKbVFwcmxjTFUzX2NsTl9zYnNTZVlTZFdQaW9Ed0RLQ3FxS2lmeTkxMjZsRl9CVkxTSnpFTHJsOFlvNEZBMm1McHh1OV9fZzdXeTEtRVJMaE9XV3BXLWZ2TnBIUmoyZWpPWE1aY3RKRF9mbWlyT0oycUJZUnZCN0RMTm1pN3N0V2J1aENWYndSV3FXQ0J6VU9rYmhfaE83NWNPQlBwUlNJOG11RWZ3Yw?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "The West Australian",
-  "source": "backed",
-  "official": false,
-  "firstSeen": "2026-10-06T00:58:19.774Z"
- },
- {
   "id": "9e88079cff42",
   "firm": "tpg",
   "title": "TPG invests INR 525 crore in Kirloskar Oil Engines 's Arka Fincap",
@@ -38679,6 +38834,18 @@
   "portco": "boomi"
  },
  {
+  "id": "9fd900e6c29e",
+  "firm": "eqt",
+  "title": "EQT S-4 & SEC Filings",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tUUhyU1VvTTNOVHJkMGVRMnVEWVhjaDlUcnR5QnJxbjM4ZkhRcUhmbjkxWHNPVHdWNjlickpYX3gzYV9fRlAybExyOVg2NS04NFZWV3FCdW80LVAxakNaMjQzUDhmR2RJZlBuQ19pUFpIYjE1cWc?oc=5",
+  "date": "2026-12-14T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Yahoo Finance",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "9fda5c3f2ef3",
   "firm": "jungle-ventures",
   "title": "Atomberg IPO: A91, Jungle Ventures, Temasek eye up to 13-fold returns",
@@ -38703,16 +38870,16 @@
   "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
-  "id": "a003195bb3b8",
-  "firm": "kkr",
-  "title": "Flora Food Group owner KKR to kick off €7bn auction",
-  "url": "https://www.classicfm.com/radio/news/business/flora-food-group-owner-kkr-to-kick-off-7bn-au/",
-  "date": "2026-09-16T00:00:00.000Z",
-  "summary": "Sky News reports KKR plans to launch a sale process for spreads maker Flora Food Group within weeks, targeting a valuation of about €7bn. KKR and Flora declined to comment.",
-  "publisher": "Sky News via Classic FM",
+  "id": "a01af48315de",
+  "firm": "partners-group",
+  "title": "PGIM and Partners Group launch multi-asset private-markets fund",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcGQxRmp2VzNZb1ctMVNaWktxZXEtVUl2TEMxZE94ZDFEVElTMHAyVVk1WktxNkFJQktOcW1Gd25yTTlKYjZuUFRyYUpId0gtdXRjMXNfWHlpMldaeWRHb2VUNEJ6ZU13OENEemtYZEJiRXNEUkRnYkwxcTRWcTh2VW8xNWNqbm1JZkZR?oc=5",
+  "date": "2026-12-15T15:26:51.000Z",
+  "summary": "",
+  "publisher": "ROI-NJ",
   "source": "coverage",
   "official": false,
-  "firstSeen": "2026-11-24T22:54:04Z"
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "a031f3c8b847",
@@ -39534,6 +39701,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-06T00:58:19.774Z"
+ },
+ {
+  "id": "a342b666cd27",
+  "firm": "sequoia",
+  "title": "Sequoia’s Stripe Stake Gets a New Home as VC Giant Looks To Reshape Investor Exposure",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLTB3UXlUNjdaRnVQdExZMHdTTk9JbWRqOFd0aFBTTW9JemVUYnA4RXdxNUdrdzc3TWV4M2NXd3ExdlpMaldNVXdkWXZrNVEydUNZUWEtci1QQlB3WEFpajNINUxFNUFuNFIzLXRyN3JUaWhaSkFaTWFxMFJHSndaRWVndXpIeTlzTFRudlVyNDVMd0hlMm9ZTVN4YkRGVFFhNkxueEx6cTFtNUZnTlBZU2NQdmRMWkRCbjZhSG9HMTJaMExwbHBmeWRsZGJqZmNWaWpubHd0UnhpZHdtbmpNaUxB?oc=5",
+  "date": "2026-12-15T19:00:12.000Z",
+  "summary": "",
+  "publisher": "Benzinga",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "a35867e3c703",
@@ -40463,6 +40642,18 @@
   "portco": "groww"
  },
  {
+  "id": "a764e45c6804",
+  "firm": "partners-group",
+  "title": "Partners Group blames State Street for error",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORGY5YVQ5SFBLTk5PNXY2bjk0aTFoUGc0OW92SThKQjBuU1FMWGlKNXBjb0hmb3ZfUnlHUmFmQVQzYnRpTUlQNFlhRTFoeV9LRlpaUDVyNzdUanNrSVhhMk9rc1QxSXhYY3h1OE9JWk1NRFZacHhmZHZoVE0zdmhLRWJic3huZw?oc=5",
+  "date": "2026-12-15T09:26:19.000Z",
+  "summary": "",
+  "publisher": "Private Equity Wire",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "a7774fd855fa",
   "firm": "partners-group",
   "title": "Partners Group Trims Redemption Cap and Splits EUR 6.6 Billion Fund as Brokers Turn Cautious",
@@ -40860,6 +41051,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-05T00:18:25.007Z"
+ },
+ {
+  "id": "a8d961559f5a",
+  "firm": "kkr",
+  "title": "Deutsche Bank Adjusts Price Target on KKR to $112 From $115",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUt3T2c0LUNJM05aakh5MW1vY3IzZHljX1JSQXd6T1pqcHM0aXFhemhBV0E5YVl0elMxSkVnb28ybkJsTElObkpWdHFKd3RLSVU3ZE9mQ2ZXTW5EVXdDWVhOYWxscE9nUXBnWDBzcnFqeFZ5X3lSc3FNREdOazZWYnJMMmZOZl95ZVhhdFBUeUJ4ZVR1cnh2OHpiZHBzZWJtdU01OFZ0aXd6dWEtM1Yw?oc=5",
+  "date": "2026-12-15T15:01:26.000Z",
+  "summary": "",
+  "publisher": "marketscreener.com",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "a8da991b37ad",
@@ -42574,6 +42777,18 @@
   "firstSeen": "2026-11-18T23:37:55Z"
  },
  {
+  "id": "b04498f3d6fe",
+  "firm": "kkr",
+  "title": "KKR Considers Sale of Taylor's Schools Stake at About $1 Billion Valuation",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNXFid1I3MzNUMktvU1FmeUpyRm5QUjh5bXNSTEJ0V2lsYy1Qd3Z2RER0akNqYVZmb3N3ZVdpeHpISkk1Rkh5SzMyb0FIQmJ4X2w4OEVzTGQtMm9FWEsyc21mVUx3YkhJczVrVkVtRzBtb3N5bktYcXBPNkduUUtGTS10XzVCTWxYVkcyRmdVbEk1WkltM2xQaHNxZmIzWTd6aU9sTFZsYjVGNE91NjY4TEdtMDZnajBPaDB5ZlhVNEVKMmMzWWFWLWFOWFA0aFpzT0E?oc=5",
+  "date": "2026-12-15T04:13:00.000Z",
+  "summary": "",
+  "publisher": "TradingView",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "b046be918d12",
   "firm": "kkr",
   "title": "Diamondback, KKR to acquire Five Point’s stake in Deep Blue",
@@ -43224,6 +43439,18 @@
   "firstSeen": "2026-10-07T00:14:27.072Z"
  },
  {
+  "id": "b2e1b45e40cb",
+  "firm": "eqt",
+  "title": "Bain and LY Say They May Return With Better Terms for Kakaku.com. EQT's Offer Now Runs to Dec. 28",
+  "url": "https://www.financialmarkets.com/article/bain-and-ly-say-they-may-return-with-better-terms-for-kakakucom-eqts-offer-now-r",
+  "date": "2026-12-15T00:00:00.000Z",
+  "summary": "Bain Capital and LY Corp said they may return with improved terms for Kakaku.com, while EQT's raised ¥3,750-per-share tender offer now runs to 28 December.",
+  "publisher": "FinancialMarkets.com",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T22:53:30Z"
+ },
+ {
   "id": "b2e517adf1f5",
   "firm": "eqt",
   "title": "Perpetual receives ‘best and final’ EQT acquisition offer",
@@ -43549,6 +43776,18 @@
   "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
+  "id": "b44c682fb9cd",
+  "firm": "kkr",
+  "title": "KKR-backed InCred Holdings IPO opens today: Should you subscribe to the ₹1,494.05 crore issue?",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUlqaW1MSmh1dTF0ZUxNNVFOaW1KX2dEZUNOWTdzZnFhZG93Nk9TMWthYUQ4WGJSdW5CUGFXU2p1QVRFcEIySEZtNU1fcG9US0NHNWhoRkhsUGFkNHZ6dWxPQl9CUUstaW5fbHZvTDhMRVZTZkRyWTJiODJkTEtBNEl0WWR4OGRCUW1GM0RDYWlpM3NrYmpkV3NwYmhya05NWVRUa3RBQjhPSGRSTlJaa1F0cDdpLUR4WXlLNHpSMnItZGtFUmZHSF82OGZLSzTSAdQBQVVfeXFMUDhsY05QaXc4d1FSUXNEQXpYZnFKYkFkakltUWUtNGlpVEczZVFGT1Q4VVBDTGxHLWtOa2RCM043VllOQUxYeHZ3ZTN0dHR1TUJtZENORUNua3VNWG5GR1ZyZ1NsYlRSOVIwd0IwMEZQWlFOaHJISEdXZWtsWGJfUmp4T0hWN2F2cHVRQ1dpbFBIck1xZ29KOUtxaWJEUFNJbjVfVldmQ2h5YjFfLWpKRlhXU1M1UzZkdkZsYm1qQWlnWHQzbG5YSHpwRWRjVWdjbHFzUVI?oc=5",
+  "date": "2026-12-09T01:29:29.000Z",
+  "summary": "",
+  "publisher": "CNBC TV18",
+  "source": "backed",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "b454fbdeb509",
   "firm": "partners-group",
   "title": "Partners Group restructures executive team",
@@ -43644,6 +43883,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-15T22:53:57Z"
+ },
+ {
+  "id": "b51f27e7ec49",
+  "firm": "brookfield",
+  "title": "Brookfield Business Corporation (TSX:BBUC) Advances Its Industrial Services Portfolio",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2JHdWlBTHF3UXVEZllmS19MVDhlenRCQUR6eXV2a25mQjJUVFl6bUdtT2E0WXViNTQwODdPQWNXV29RdE94OXBVNGZxVFh3NDZzNE1DSmhubHZWQ1dwRnp5OS1JN2FuZ1lKSVZsdWxldGhldFVuSjR5YjYxOURveTVfUUdzTGJCc2JwbHBGT3NpODF4N3NYVUd1VkZsS1FzdlQ3S205cGNFMVJoU05yaGNoM2RObjQzNFVod2lpOGktQQ?oc=5",
+  "date": "2026-12-14T22:27:00.000Z",
+  "summary": "",
+  "publisher": "Kalkine Media",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "b52a30224bcb",
@@ -44820,18 +45071,6 @@
   "firstSeen": "2026-10-19T23:37:45.875Z"
  },
  {
-  "id": "ba1542629ad5",
-  "firm": "kkr",
-  "title": "KKR Is Said to Be Preferred Bidder for Portugal’s Logoplaste",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcFdfaEF0bTFGREJVcG40ZGVGaUU5cnRCT3BaVno3NW03eEFQUHg1R0RORzUwTTF6YkkwUG85bWlvd2RzSTF1TXpjQTBDeEJUY3BPcG4tX0wyMFIyWmE4bHpSTGhMZUUwVGVSaFFBMU4yc1oyRU8zaUt6aEdvTTNvWjhYYzJFdWhPOUh2Y0xFU2xPWnBiRzFETlJ0UlU1QUJpcUk1T1lybEJRZGpkZ3Z0Yg?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Bloomberg.com",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "ba2cc06cc998",
   "firm": "kkr",
   "title": "IPL 2027 Auction: Will KKR Give Mustafizur Rahman a Second Chance After Controversial Exit?",
@@ -45664,6 +45903,18 @@
   "firstSeen": "2026-10-15T23:37:51.023Z"
  },
  {
+  "id": "bd6b94eacd8c",
+  "firm": "eqt",
+  "title": "Atomico, EQT and Eurazeo back 'Startups for Europe' launch – but will another advocacy group move the needle?",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWjBjUjdla210MUZ0RldtZGdLd25oZ2ppLXRiRFRyTHRZMlZMbjNmbGdMdDB2WkR1Vi1XUU5WNndlYXA3RUdjSWZ5UlRrblBJUmRwRkR3R29pWC16cTgzRHR5Z2N4LWFNTVYyZVAyT0tpNlFsNUhOUmRaellPQV9UUUtDRXpRRmhUTHlQV1NqeVVPUnZYbWFpaEl6elNJcjNqbWRNdEh2WjUxMmNmYnkzeGloLTlyQ1JRZHctaWNxam5rVXpFLVl1NWVJR1NqWWdwYVhnNm8yTTczcjhLX1g2QjRn?oc=5",
+  "date": "2026-12-15T08:56:17.000Z",
+  "summary": "",
+  "publisher": "EU-Startups",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "bd6d0ea73381",
   "firm": "tpg",
   "title": "Boomi acquires Elementary Data, adds data observability, quality, governance layer",
@@ -45931,18 +46182,6 @@
   "firstSeen": "2026-10-17T23:37:47.707Z"
  },
  {
-  "id": "bee0573f93a1",
-  "firm": "eqt",
-  "title": "EQT leading Pickles race as first bids land",
-  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY0x5NTVocGIyVm9DWlV3T2ZiUlBEV2dRMndIaXFfUTNTNmdyeUxFSm5DUE9xbUxWZ2t3UzJ3UTJuMDEyODlrNVNwdjljQVNJQ1QxVUplWTFQemdxMHd2Rm1Sd1B1djNrUV9hUHRVYWxFemQtSGtad3pjbGc4U0JGQmRZMG5HRzFXX0s0dkxxNTNQXzk0alg4QldYLVdkZlQybXo5WFYtYVQxZGRPM2RZb3prZW8tNnJJZFZNclFFU29zb0dkbjctbjl6MHl6Q2xlMVJmZE1Obk9ZeENmZjBuSXNB?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "The Australian",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-06T00:58:19.774Z"
- },
- {
   "id": "bee8a22e61d1",
   "firm": "kkr",
   "title": "CSK vs KKR, Final, Indian Premier League 2021 - Commentary",
@@ -46026,18 +46265,6 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-12-05T23:36:36Z"
- },
- {
-  "id": "bf6f4f4faefd",
-  "firm": "kkr",
-  "title": "Apollo Global Management, KKR Finalize $3.46 Billion Capital Deal With Bayer",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc0wwalFBMzR6Tm1XeFVOc3EtOUpGQlVzQjNuQkRXSjM4VldjYTdHc0NubGE1ZG02OUlGRGJ0am1VMjZjektIa2RDblZnVzdUREIySlhrMWtoSHZpZ29wYW9zdmlCaFJaVVQwQjU1QjZZb0FuRXNNVWtENi1xRDZNVllWams2dmRDaERoWWNnV3N4VVhQR0FLalVaX3hSOXlNY1FFbA?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Yahoo Finance",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
   "id": "bf93bc9cc580",
@@ -46256,6 +46483,18 @@
   "firstSeen": "2026-12-07T23:36:29Z"
  },
  {
+  "id": "c0d787e40368",
+  "firm": "macquarie-capital",
+  "title": "Former Macquarie Capital chair pays $38m to join new tower of power",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN2NDOVZNRmFoRktJcXh4YUFzVjJKQWlXdnpWazItcVBNSGF1OHlKWF9uU05teWlRLVoybTBaeUlfU3pSa1hYU1E2eWtvQ2w4dVlrX1prNGJ0cVMyYkgxbTdERVFXNkVzMnFMWDVaaGthMkR4R0VYR2V2dGRtRzgtMXpmdmF3NUNYMk5rVXVGR240R2wzYUlzRWVWMWFmTnRPbTZfM1A0MmpvZVdMTFpMUFNRQzlFVnpXZjFfMHk1VU4?oc=5",
+  "date": "2026-12-15T23:12:00.000Z",
+  "summary": "",
+  "publisher": "AFR",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "c0d8f2e277a0",
   "firm": "warburg-pincus",
   "title": "Apax Agreed to Buy Out Co-Investor Warburg Pincus’s Stake in Dutch Telecom Operator Odido",
@@ -46388,6 +46627,18 @@
   "firstSeen": "2026-11-17T23:37:00Z"
  },
  {
+  "id": "c185136f9b75",
+  "firm": "sequoia",
+  "title": "Scoop: Sequoia raising billions for Stripe-focused fund",
+  "url": "https://www.axios.com/2026/12/14/stripe-sequoia",
+  "date": "2026-12-14T00:00:00.000Z",
+  "summary": "Sequoia Capital is raising billions of dollars for a Stripe-focused single-asset continuation fund valuing Stripe at about $159bn, letting LPs sell, hold or add exposure, Axios reported.",
+  "publisher": "Axios",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T22:53:30Z"
+ },
+ {
   "id": "c19449386361",
   "firm": "eqt",
   "title": "Vistra buys Cogentrix from Quantum in $4.7B gas-fleet deal",
@@ -46459,6 +46710,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-28T23:38:02.490Z"
+ },
+ {
+  "id": "c1fb53a52b70",
+  "firm": "kkr",
+  "title": "Most Influential People in Sports Business: Ian Charles and Doc O’Connor, Arctos, and Ted Oberwager, KKR",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbmhpVVBhaU1iVnNNMm05TFJNTzAwWXpSVFdYeTBjQ1U3b3NuOXk2OTA4MFo0RjB5TVJPMnJhaXVPVHoyU2xNZkN5WkwyMElkZmc0OU5nRXVHNFl0aUc5OHdWaVdZb1lKODgzd1YwV0hiV1hfY01ZZU9KbFhOck11R0ZBazZHYlZxRktoR0tROGZEX0o1aXFuSUUzSldvWkkyazJNSGVmamp6Q3gzalRlQThENFpmbHFzSjdTY1I1UWZVN2Y3a0hsU1E5bDNWNUZnRFlaSnRSdXlqb25CenpjZExleVJUMENCLTc4QUM1RQ?oc=5",
+  "date": "2026-12-14T15:23:41.000Z",
+  "summary": "",
+  "publisher": "Sports Business Journal",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "c20479c3dee0",
@@ -46568,6 +46831,18 @@
   "source": "backed",
   "official": false,
   "firstSeen": "2026-12-02T23:37:02Z"
+ },
+ {
+  "id": "c2bca9eaef05",
+  "firm": "tpg",
+  "title": "TPG Lends $157M on Stamford, Conn., Office-to-Resi Conversion",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNGd2RVRubmJxaWVQTVNuMGh1eDRQUk9FRXFDS051YXdTRHJSM0QtdUhnaXI5emhOZ1FmU2czVE05NzdOMGVTZF83VkJvQ1FRSU83TDc1eVdPeERXdUxiQWdGWlhPMUFzYk8wcVBpQjlEbzkzVEpNWVhNX1lBeEZrWXdUSGRkRnFvUDdZeWkwZm5UNE9LelBSMXRzeF8?oc=5",
+  "date": "2026-12-15T22:04:21.000Z",
+  "summary": "",
+  "publisher": "megaproject.com",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "c2e85ec3ba44",
@@ -47726,18 +48001,6 @@
   "firstSeen": "2026-10-13T23:37:51.052Z"
  },
  {
-  "id": "c807accb9587",
-  "firm": "eqt",
-  "title": "EQT to invest $50 billion in India by 2030, $30 billion in data centres",
-  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcGdISVdzSlc2N0ZaZ01aRVhGUm1XaHJVVTByck1vaFJqYllaQTV6U0MtUTExMlVFWXlaYlJwYnJqRVJOcFFnUlgwMTFKYUdxMWNTVnNsSWFLNDIwTFVrUHM0V0FrcUdfdXlGbUoyN0VPeWFvSW9kdmpvVlVYaENfMGtmSTRXbWlURGIyd3l4Njd2SGdMQlhqSW1kdHR6bHBFT3B1VFpkLVpPUFV5WXBMQmJ0Uy1UTTJ0Q0RCdFQyOGRtUGdiSi1hWllLYm5oMnIycnZj0gHYAUFVX3lxTE9fZFE1bmFMY3IzUG9md1R2dWhJOG13dXJvbmdGUTBFUUhIVVBnRlhuaWNNYksxLWNhVHlrdmoyYTdqa0k1WXlUdWlhMXl0TEZIeTJLWFpxME44b2xsNGxEcG43Q0k1Q25zZkM5a0ZrcGxXWVYzRjg2a012dmFvTlFneF9nanhHVUhqYW9ka3BWZHBoeWQ5eUxTMzBweU5XbmF6aWNYOVN3UHJ6aF9Fb2NycERaY09TZmhQZ1dNcGUtZlJ0eDNCRXljaHQ4emVXMW1MU3RTVmJqMQ?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Business Standard",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-06T00:58:19.774Z"
- },
- {
   "id": "c80be392f791",
   "firm": "brookfield",
   "title": "Brookfield sells NBS Technologies to Japan's Ai Holdings",
@@ -48642,6 +48905,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-06T23:38:26.940Z"
+ },
+ {
+  "id": "cc6921358f85",
+  "firm": "eqt",
+  "title": "EQT",
+  "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1SQi16WHBVMkpqWmszWVZOLV9xVXNNLVRTdjZlZnVyTlRFdkxsVUphaUVuNm41RjVENy11VFhZM2U3SEFuRVM4?oc=5",
+  "date": "2026-12-15T20:16:12.000Z",
+  "summary": "",
+  "publisher": "Ticker News",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "cc6c96b835c3",
@@ -49617,6 +49892,18 @@
   "source": "backed",
   "official": false,
   "firstSeen": "2026-10-05T00:18:25.007Z"
+ },
+ {
+  "id": "cf8c30a3d7a1",
+  "firm": "partners-group",
+  "title": "Partners Group stock faces scrutiny over State Street filing error",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSUZlbzJHOF9oc3F0OTUxZTd3SXZVaTNhOVVnbTk1NmdJM0k0Qm5VcVFsLWtSQmpBMkJDTzhBbjlVMVFpY2Z1U0xXS1NaLXBxdFl0cjFSbzRZejNlbjJ5N3VLSHRWQnVrX01PXy1qaGFtNDZUYTc3MGxXYUFlSVR0VGdqMEVnT3p2VjZmenVSMEhhZ1d4MWVQVjQ2ZS1qeG5KRFJpVFFXdVZPdEg3WmFiLWtPN05MeWJuU0VkYVN5OXFCUE02YlJkNg?oc=5",
+  "date": "2026-12-15T10:41:29.000Z",
+  "summary": "",
+  "publisher": "AD HOC NEWS",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "cf8f65753c86",
@@ -50693,6 +50980,18 @@
   "firstSeen": "2026-11-23T23:36:45Z"
  },
  {
+  "id": "d3b36e638be0",
+  "firm": "partners-group",
+  "title": "PGIM, Partners Group Launch Private Markets Fund",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT3BWZFdqQ1llczhKWVJZblhtb080M1Vvbm1VOEVHMUdadGhZNmkzWjg3VHVwUmp2RDEzQkF2ZHZDQjNnVXhUZ19vc1AwcjZSMDVxdGdVYm41QmN3dWtGazloSlRWRUdmTDJLb0JsbzZsc2dwbXhvNGlaY20yN3BMR3NB?oc=5",
+  "date": "2026-12-15T21:56:50.000Z",
+  "summary": "",
+  "publisher": "planadviser",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "d3b8908dfc7c",
   "firm": "kkr",
   "title": "Watch KKR Beats Estimates on 'Mini Berkshire' Profit",
@@ -51111,18 +51410,6 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-20T23:38:29.105Z"
- },
- {
-  "id": "d55918fad0cd",
-  "firm": "kkr",
-  "title": "Arctos Capital Solutions Executive Baecher Said to Depart KKR",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeEdkeGFwSjEwVWxVaFo3dHBSZi05VU5FWFpIaUNBY2hsYWZ4cjdBMEZFUjg5NUtuODhvQllXTGkwMERPX3l4dXZta1BHZ2cyaDktMFNTWnl6ZF80ZFU2eU84RktMOTBTbVBzX2Qwb1Qwa3daMkJia0tFNUM5dk1lMXM5ZlRSQTR2ZXFnczB5cGlTS0VxbG1mNVNabUdFbTJFdnZMczBZZmtNcFpWNUVpUlpR?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Bloomberg.com",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
   "id": "d567eb1bacc9",
@@ -52147,6 +52434,19 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-19T23:37:19Z"
+ },
+ {
+  "id": "da42b2b58772",
+  "firm": "peak-xv",
+  "title": "Peak XV’s Mohit Bhatnagar, Rohit Bhagat Resign From Meesho’s Board",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdlYwV0dfdzY2aTZzS291VDZkWklfMnE5MTRRdVFNblhYZGtFVEI4VlFLYVRPc1htWHpaYXp4aGpiYTVyYVVyYWt0T0piVnF4QXY3MXc0U3RyUmlNWjV0enVtMjRDdTJzTV9QNXcydFc1bllSSjVxejVfckktb29VWkYyWG8zd3JRckRETXg4NWo?oc=5",
+  "date": "2026-11-30T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Inc42",
+  "source": "portco:meesho",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "meesho"
  },
  {
   "id": "da43416ecbf2",
@@ -53187,6 +53487,19 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-21T23:38:08.642Z"
+ },
+ {
+  "id": "df5aed6940ac",
+  "firm": "eqt",
+  "title": "Virtusa buys P&C insurtech Yovant to deepen AI push",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHg1bTNyd1RPUDVIeEZGWWxDeUU1Y21KT3FUaTdhdjdNcFpBU1FtNDZuTVRXTU1DNHgzOVhXcHgzSTBZM0w1bkZ4VVNIMUNwWkNUNlhEXzBOYzdlcTBUc09KaGQxMkNLcGpCalFGVDZ4TmRlX2wwbzJTZkRPeDhHTThHYl9HQTF0Uno5cF9n?oc=5",
+  "date": "2026-12-15T13:20:12.000Z",
+  "summary": "",
+  "publisher": "Dealroom",
+  "source": "portco:virtusa",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "virtusa"
  },
  {
   "id": "df5e89ae971e",
@@ -54312,18 +54625,6 @@
   "firstSeen": "2026-11-19T23:37:19Z"
  },
  {
-  "id": "e3765b6581c0",
-  "firm": "eqt",
-  "title": "EQT to invest $50 bn; AI infra, renewables in focus",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRXpnUFBKRktleElQcmN4Wk50YkRaeEJBY0dhOGhyX3pRN255WXlQb3hyMTBmNWg1TlVMVGxhVUJicEpiLUdyZlMxUkZ4aEh0UmpRQnZ1MVRibXdYUGwxemNkR0lfTWxRbTEzLWQtRUZMdG5COExHU0ZoR2NQRy04SWhWWjk4am5mcEd4NGVKOTZRVThCWjhsYWdZdnV5NTRaeTBsM1Y3d9IBrgFBVV95cUxQZXBFc0NfSDdEaERXYTFUN2Y1Q2wwV2lOeU5PV2RYLUU5TFZDS29udWp0TkIta3RKRU5EM2pULUIzcXJNdXBuUHJOb1hNNnFFaF9lR3ZCMFJYOEYzN1NIMDB2UDU4eVVrWHV1dkxTOUx2NEc4NlE0ZXoyem9ObnRIQXJxb2l0eHBJcTZJTHJrMEVQcGNxWU1IT1Ffb3laNGFWZVI0VnBJU3h1WUZGWVE?oc=5",
-  "date": "2026-09-16T17:19:14.000Z",
-  "summary": "",
-  "publisher": "The Financial Express",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-14T23:37:43.978Z"
- },
- {
   "id": "e3a1a433fbf1",
   "firm": "eqt",
   "title": "EQT to acquire Flatiron Energy in US",
@@ -54490,18 +54791,6 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-15T23:37:51.023Z"
- },
- {
-  "id": "e420b41980fa",
-  "firm": "tpg",
-  "title": "TPG’s TECA smashes hard-cap target, rules off final close at $1.85b",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUGFVZEJHVFQ5RFo3RXE1X0VGRnl0U0F6UFMyRnFGTG9sd00wb1gzdnFsVGEtZDRVRHVlZGYtam0tZnBmRWYyc3VDdjVGNDdQU3pnMjNOQ1lUSm01czFCbmhiVE5wLUN1bnpEb1lsUUJRWHRjYnk2YkVSbzFLQndKcXBGMHp2VzRhN1pyak0tZ0J0TEpWemNkVkNIRnV3dFpVX3Y0UUxzN3JXQ0tpYWZabS1OQQ?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "AFR",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-07T00:14:27.072Z"
  },
  {
   "id": "e421de33040e",
@@ -55142,18 +55431,6 @@
   "firstSeen": "2026-11-22T23:37:10Z"
  },
  {
-  "id": "e6eeb5258512",
-  "firm": "eqt",
-  "title": "Media: EQT teams up with Norway’s oil fund for potential EUR 11bn bid",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9faGxHWTZBaWY3em1tMmJRNl9MN2hSWEJpeHhKQXlDUXNLNDIxN2ctUEhReVZTS2FHUlVuelphOG8wSWNPM2VwRGVjR1hqdHpMOU82MERZeE1IWEZCOUJlU3JqeHFVZnA5OW5wTmY0RQ?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "AMWatch",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-10T23:39:14.030Z"
- },
- {
   "id": "e6f9bffc14be",
   "firm": "kkr",
   "title": "Market Chatter: KKR Reaches Out to More Banks for Logisteed's Japan IPO",
@@ -55224,6 +55501,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-10-19T23:37:45.875Z"
+ },
+ {
+  "id": "e7285579f227",
+  "firm": "eqt",
+  "title": "Atomico, EQT Back 'Startups for Europe' Brussels Lobby",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmVoQko5ampuSWp0WGhnNlc0d2RtTWZrRnhTRDFWUms1ODdMelNQV0tydG5MdjJJS3NjckFES25ic01GR1NBaWViY1NVaTl3Mk80bW9lTkNtYmlJOGV2YkdsellDQjQ1emdZNW1QZzRScWV2NmI1TnVhanRmWmhpN1lhdFI?oc=5",
+  "date": "2026-12-15T12:29:40.000Z",
+  "summary": "",
+  "publisher": "AI Weekly",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "e7310d5222d9",
@@ -56248,6 +56537,18 @@
   "firstSeen": "2026-12-10T23:36:35Z"
  },
  {
+  "id": "ebcef14bc812",
+  "firm": "brookfield",
+  "title": "Private equity outlook: Unlocking value in the physical economy",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVFZmSGhFZEJZcHMtQWRNdlo5WEtmRGozTlVLNlFfVGNBWkxTek1VNlNmby00MmdpLXduRDE2UXdiUWVzX3dtb3FCaTRDVDhZU21mbTNmYW42Wi1VSnRPUGdlMHlWYWtGZGVrdnd3dGtvbFZ5NUhuMFZJbElGdkh5QzVtOTA3bWl3c3dyWkFR?oc=5",
+  "date": "2026-12-15T01:46:36.000Z",
+  "summary": "",
+  "publisher": "Brookfield",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "ebd2776d2c6d",
   "firm": "tpg",
   "title": "TPG Private Equity Opportunities LP - Sells U",
@@ -56272,18 +56573,6 @@
   "firstSeen": "2026-10-15T22:53:57Z"
  },
  {
-  "id": "ebd8d4b578d4",
-  "firm": "kkr",
-  "title": "KKR Weighs Split vs. Package Sale of Korea-Japan Tank Terminals; Preferred Bidder Selection Delayed",
-  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MbVE4TENURC1PbnE2cmVkdzIwN0pnSk9aQXA2bTd6Uno5VUZuclRWX0NfX0ZPVmdsMlMzQlViUS1nelJ3Vk91ZU03TC14ZTlOV0hOU2VfY1ZJR3BLTTU5bThzMnE4and3OGRvZDBXaHdnWWV4Z0E?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "finance.biggo.com",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "ebdff292558c",
   "firm": "warburg-pincus",
   "title": "Ingenia grants Warburg Pincus exclusive due diligence as takeover effort enters next phase",
@@ -56294,6 +56583,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-20T23:38:29.105Z"
+ },
+ {
+  "id": "ebed16701c8e",
+  "firm": "eqt",
+  "title": "CMS and Bird & Bird Advise on Bluehouse Capital's Logistics Center Sale to EQT Real Estate in Poland",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdnhSaTJjdll2dFktRmZqZTU0ZWpmRl9YVXE0dDVsR1FXYU1tVVZodFRPbWUtdXdGdWJhWWtpaUE5Vl9lVC1wOGgtQzVzVm4weDBVOTBKRVoxVzlZaWpTMS1IdUxKZElNVWJuVjl2NXZnWXZxRVMtX1hLY0VIQUdRYlRGQV9xOWR4Tms5YkVSa3E2bFNiWUZSd2pRNzR2eTAyWjYzT0JCNVRFLU1IdUNFNk1WcnFTSXEwa3BhZTdaRHNtcFROMzk1MVd2clFzRlJxaFk4ZU9XMmdodzQ?oc=5",
+  "date": "2026-12-15T15:59:29.000Z",
+  "summary": "",
+  "publisher": "CEE Legal Matters",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "ebf1bc4f4be5",
@@ -56537,6 +56838,18 @@
   "firstSeen": "2026-10-20T23:38:29.105Z"
  },
  {
+  "id": "ecf6771c00e4",
+  "firm": "kkr",
+  "title": "KKR weighs stake sale in Malaysia’s Taylor’s Schools at US$1bil valuation",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjdzcjdrUW9tTUY5VGpaVHNVbFVmTzdNazByUkRwNEF5Q0xOYUVBa0JsOVI0SEVNNWhsTnNndUJsQkxhRXgzQVg3YzdZUVZxQ3RlV1FXVHd3T1Bqdk41Q1pZbXhrQUxQblhvX1FvaThtT3VVRGN4d1Vlb1JreUNkcEVSeHZIRHZjY2hEeUpaOXVDN3N6bGdJa2xLdjBfVVVoeE9uc21MR0htU1VjbWRLSXQwRXhJMVpBR1ZQbDhvNUkxdENiaHhFR2N3OA?oc=5",
+  "date": "2026-12-15T06:54:00.000Z",
+  "summary": "",
+  "publisher": "The Star",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "ed0630d8d903",
   "firm": "eqt",
   "title": "EQT buys majority stake in Edinburgh specialty pharma Kelso",
@@ -56668,6 +56981,18 @@
   "source": "recent",
   "official": false,
   "firstSeen": "2026-11-10T23:39:37.245Z"
+ },
+ {
+  "id": "ed934b7d880f",
+  "firm": "partners-group",
+  "title": "Partners Group blames State Street for retail fund reporting error",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOa2hHcURZWjQ1ZUJ6eXBybDRXR3JNbUloTFZiVVV1ZjBhNFM2SlJfdmVEazQ3eER4OV9qUGFRRF9uYkU0S3pNU1hpaXlDeUlidXJQV2l6SXFjLThQa3hiQzNoblkzSVlrLUVILS10VVg0bHJWZkZpbUdoZlljVHpFbnVkRGFiMHdELWhmOTBLQVpBem1kU3FJWGxvb0VzQQ?oc=5",
+  "date": "2026-12-15T05:57:42.000Z",
+  "summary": "",
+  "publisher": "Traders Union",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "eda25d0be205",
@@ -57673,6 +57998,18 @@
   "firstSeen": "2026-12-04T23:36:44Z"
  },
  {
+  "id": "f1b51dccdfe6",
+  "firm": "partners-group",
+  "title": "Barclays downgrades Partners Group Holding AG (PGHN) to a Hold",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdkhjSkpxc0Z5eXA0TVoyU29OS0FDbVJjV3ZmWUVvM0F3aHJORmZLVGNzVWhFcm0tOGhGaE5LelBaU3RTTWE1WnZWQnlSa2w0TFI3V3paZEtPbWNXc1dIOG4tRHhFdDFsUS1yRmlUU1h0Yzh4V0tJODdlLU5xNFhUblVQanY2dmFBNlVsY2FFS3lqdEtzNDBYcS1lV1lDUXlKX1NTVnRVUmdTUnJLT0JHemVRNUZOY0ZpRkNBN0hWb1RSQkVBbmhvSnhVOWlEcWtCeWVUc0Jqdi1Bd3E3cW1Z?oc=5",
+  "date": "2026-11-25T08:00:00.000Z",
+  "summary": "",
+  "publisher": "The Globe and Mail",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "f1bd067bed41",
   "firm": "eqt",
   "title": "EQT And 2 Top Growth Stocks To Watch",
@@ -57914,6 +58251,18 @@
   "firstSeen": "2026-11-30T23:36:55Z"
  },
  {
+  "id": "f2ad72519b91",
+  "firm": "brookfield",
+  "title": "Brookfield Publishes 2027 Investment Outlook Highlighting Opportunities Across Infrastructure, Energy, Private Equity, Real Estate and Credit",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWHZZUS0zcDlOVG1NbGdHZndIbHg3V2tNVUJXLWdpRU80YkhQTmxxMWJoZ09tS2diWFBQWG9taWRVa25IRGJwTEJuWk9IR1M2MzVzdldNaUtudGw2Uk0tbFFUTUZmbUhJbVZwd1REcVBFdHVLR0ZENXBVUDlxRDRwamtqNVVVOU9kb2lIYUJoVEZDN1pOb0tkVkdHblRRUGJUXzVuY0c1emNXdXMxdDNVUGdGeG5tWlNReXBaeHZqdlcxM2tndnlRRmFBR0d3ajh5RFRpTFZlMUJ5MWxpUzlzUEVZUG5BbVNDam9hWUJsY2FSTTVkSnQ5QXoxcFhmWXpSUHR0d19KTUdYZlRL?oc=5",
+  "date": "2026-12-15T11:50:00.000Z",
+  "summary": "",
+  "publisher": "Quiver Quantitative",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "f2caf1a35dd3",
   "firm": "eqt",
   "title": "EQT hires JPMorgan to sell Parques Reunidos stake for €1.7bn - report",
@@ -58068,6 +58417,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-17T23:37:00Z"
+ },
+ {
+  "id": "f35faa843d95",
+  "firm": "eqt",
+  "title": "Atomico and EQT back new Brussels lobbying group for European startups",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2JBYlhHd0MwcXNhWTQ5eHBMNk5Kc2Z1Q0hZWHlWV2w3YWlrYTZ6Umd3WkRXNEtRVHZrdGtxSUtKM2htVV85dUptZG5ZSHpDbXI5TXBKQ09waVlPcmpOekJ3V2NjRmpjSWQ4dU93bUhiSHhyQVh4aGtHZVkxZlRxMXZpaG5aUWxzNUZKMGxYZ0ZhZzlUV3hzR3ZucUxndUE?oc=5",
+  "date": "2026-12-15T13:33:31.000Z",
+  "summary": "",
+  "publisher": "Tech.eu",
+  "source": "recent",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "f36583cb0c94",
@@ -59628,6 +59989,18 @@
   "firstSeen": "2026-10-05T07:17:26.548Z"
  },
  {
+  "id": "f9ec861f3ae1",
+  "firm": "tpg",
+  "title": "Davis Polk steers TPG’s tender bid for Korea’s Lotte Rental",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BUXhhcXRrRzduM08zTHRYYUt6UC1KNC1xSTdCNGRCLW92eldUZWZtOGtSeUpoTVZGT3Y3eGVsTGYzMmVlNVQ3YTVqX1NrTnFaTjBxa2Nqd1hJbVFYSUFqVVpIMUZCSFRGZ2c?oc=5",
+  "date": "2026-12-15T15:33:08.000Z",
+  "summary": "",
+  "publisher": "Law.asia",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
+ },
+ {
   "id": "f9f6860fcead",
   "firm": "kkr",
   "title": "KKR to Sell Infinity Transportation to Ares for USD 2.9 Bn",
@@ -60904,18 +61277,6 @@
   "portco": "meesho"
  },
  {
-  "id": "ff6bab819421",
-  "firm": "warburg-pincus",
-  "title": "Warburg Pincus, CVC Eye Stake in Orbicular Pharma at USD 1-1.5 Bn Valuation: Report",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTNmaHgwTi1HblI4SmtrQlBBb2txT1UzSDVvc0F0XzZwYXdCM1VEc2c3ZXk0RU5rVkQyMDBycjFEdG95OGRsR3FqSkQyQ3dzc1RZZ18xWlFNR2hCUkRyX0ttbVBMWFRubFZ0c2EwcDZVUlk5ZlY3WTRmNU92cUY3eVVXSm5rY0d5R2o4Z2pPaHBxeThvckZUVWZfenFEaWE5cGQ0NWlJOVlKZmV0dG5BNnhNYk0xcmw2NjNMS0dGSC1LNExaM21hTl9mTGpkcGFvZFHSAdcBQVVfeXFMUGRnRzNTeW5nbjlWaS0tLUFMS2I5bUlwbUtmMG1LcU5EeERHRUJ6Y3hReGtsS1JCUmFUM1pZS2lDbnc2LVNpMWprY1hMekh5dzBUS2V4dzFmUlhfcTA5d3NBOTlaVm9hVkFIVFNxLUJZODc2WEtXU0FUVmJMTFlnUDVpYjRJNHhXWTdBZFRRQnpndWNySUhxdTVkenNnSDdiWTBuc0dRbThWeGQ3aUJzeFpwRVNTM3dKYndSQm1Zd2FKRjZ4dDNwY2dHRWZPNE1kSGVHeXNoSHM?oc=5",
-  "date": "2026-09-16T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Medical Dialogues",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-05T07:17:26.548Z"
- },
- {
   "id": "ff6df055a29f",
   "firm": "kkr",
   "title": "InCred Capital acquires Quintessentially India",
@@ -60927,6 +61288,18 @@
   "official": false,
   "firstSeen": "2026-11-13T23:36:45Z",
   "portco": "incred"
+ },
+ {
+  "id": "ff72b813cc40",
+  "firm": "partners-group",
+  "title": "PGIM and Partners Group Launch Private Markets Multi-Asset Fund",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRUJVQlpySXZ3VkozaVU5ZmxWYTZRNDlCdFJxUU1oRTcwZDk2N1RuOXFGSFdHR3MwdDRFM1lXeHh3LWFIeFZVdDZFNDF2V3RSUHJsaWlmd2dNdjlIZ211RjdLTTMySHZzM0RDVHM5c1RTSUZkTHhIUmNibTRKbFFIWXdnRGpzT1hmZUFNRkRIeXNnallnU2k4R0xpYjJkckJON0xfd1U4bkhvWHdaNmJia1F6MzAzcjQ?oc=5",
+  "date": "2026-12-15T14:30:06.000Z",
+  "summary": "",
+  "publisher": "www.marketscreener.com",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "ff76d78cdb42",
@@ -60952,6 +61325,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-11-25T23:36:33Z"
+ },
+ {
+  "id": "ff8990e48d9b",
+  "firm": "kkr",
+  "title": "KKR reportedly weighs stake sale in Malaysia’s Taylor’s Schools at S$1.3 billion valuation",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbHJIa0pWQ0xGS18yaGQ4NTVTYkFaS3F6V2w2SWFhcVFVVkdaZ1V5OWlFUjZCSFJuS0JLeG9Oc3dSZ2R3M2hDT2VYUldMcHU5dDFrMTNxVmhBZl9yX1JTbzRoVFZIeElsaC1yLWZpOUJsdDV3MmxJSU9uOE9PaS1SRS1TSjN4Z0wtNDgxQXlVczctOENvSllZSjBabUtwNGViQ1QyVHJwaHo4U3RuYkhDX1N6Z2VELXJwZk9LYXJXNFM1aWhhYVpj?oc=5",
+  "date": "2026-12-15T14:58:11.000Z",
+  "summary": "",
+  "publisher": "联合早报",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z"
  },
  {
   "id": "ff8ceba159dc",
@@ -61074,6 +61459,306 @@
   "firstSeen": "2026-12-14T23:36:25Z"
  },
  {
+  "id": "15cd619db7a7",
+  "firm": "eqt",
+  "title": "Lotus to buy 325MW Chicago peaker plant from Vistra",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOUIzQ2lxYlRJczdLTXptY3BVZ2JyNDN0dTNzUm44MWFvbDkyOVAwcVJSdU02WmFCU0ZIWks1ZnhvanFGUVdhOHh6RGE0UklGc0F2b1hBQ1NCZV90bURiVnZubEt6bUlob2RTalhpVXA0YkFuR0dhQjdoMWpuZ1ZCdWNOQWVUWkxpSVBJR2dB?oc=5",
+  "date": "2026-12-15T18:29:16.000Z",
+  "publisher": "Dealroom",
+  "source": "portco:vistra",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "vistra"
+ },
+ {
+  "id": "2e1510193cff",
+  "firm": "partners-group",
+  "title": "He Called a $50,000 Excavator Attachment Stupid, So His Version Sells for $10,000",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2FHLVYxSE42bjV3UXhLV2s3bHotTU5tYnM3a2d6ZW5ZNUVtTmxPMXhiN2czM2g2YlhOdFRCNURvU0xVc2pXVUxGNUxaUzNXZUlmVVc0S1kzajl5RVV0Y29ITU1ybEJFakhmcjV2aGZWTlozeU9jNjA5QThRSDVmQTdxVFBIQjJMd1B1bUl0VW81Z19VR29qOFpfa2FhalMxandHd1pEbzdXM0lYTGpsTXlFaUY?oc=5",
+  "date": "2026-12-15T18:15:36.000Z",
+  "publisher": "Yahoo",
+  "source": "portco:version-1",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "version-1"
+ },
+ {
+  "id": "6aa5a864339d",
+  "firm": "macquarie-capital",
+  "title": "Rep. Brennan Supports Nearly $3 Million Investment in Ohio's Educator Workforce",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMG9Od191aWF2eXN4dzg2Q05aOC01R0RrLUhvdVVNVUJ1eHZFeDVxMko5akpkeGlCSm1TWGhzUENZN19QOEF1QXBmVVpZMWtzUGM2dWJHdy1rWGVhLXM1cW1WMXZyNHQwYTlrQmE4TGIzR29GTVBsaHhXR0RTcTNBeVVUVVpVVUY5RW13NE45ZC0wejNCTG1jVmwwUDJGa0RScERES0Q0R1dEWGh0RDYwNHVEeDdkbkg0VVVCOFplT2V3VXg1QmU0TlI3ZGg?oc=5",
+  "date": "2026-12-15T17:54:50.000Z",
+  "publisher": "Ohio House of Representatives (.gov)",
+  "source": "portco:brennan",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "brennan"
+ },
+ {
+  "id": "170767562357",
+  "firm": "warburg-pincus",
+  "title": "Council statement as Redwood Bank to be acquired in ‘significant step forward’",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPME03eGVIZzQ2RXE3eGNXbWp5eXRNT2dZRjJnNXEzX2NUbVFGeW9sVVY4c1V2NHhCRkR0SXBLalhxV1QyaFNVQXE5NHoyZ0h2b3Vab1RTUlVZLUNjeXJCb184V3FaalhCOTZiTmh6SHl3a3NNSHl6LV81TkgxSDFmbHpGVERzZkFqT0tlM2hETW56QlQxaC04MjJZbGhmcEE3bjZ6d0tB?oc=5",
+  "date": "2026-12-15T17:00:00.000Z",
+  "publisher": "Warrington Guardian",
+  "source": "portco:redwood-software",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "redwood-software"
+ },
+ {
+  "id": "cd51f010abc5",
+  "firm": "warburg-pincus",
+  "title": "Cambridge & Counties' acquisition of Redwood will create £2.5bn specialist lender",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdWJ2LUZUdHE5dnY2TjJPUk5Gd1BMQzZCS1JlRkU0QjZJNzV6bXBqVEtva29sdFZTNlMxMlNHcjliUGZXeXJ6UXpzNVNfRi0wNHQ4TEt0aUtnV1Q2NEZNLVJuc1dOZzVLOTBna240WjZFaWZhYlItTVJTWFNSdXBULWtENkEzNHB2UjFRcHpXaGpGbFRpUGRnbEh5a1lKZXZmai10RFhPZmlJcG5SZHBianBZUE42b050Mzk5WTRhd2tVdm1hdHpESzVmb1VJWHdnOUNRSl8zVl9kbWQ1cDF1LW9XdTFSWTZjOHVNRVlOMGRTRmx2Ync?oc=5",
+  "date": "2026-12-15T14:44:13.000Z",
+  "publisher": "Mortgage Solutions",
+  "source": "portco:redwood-software",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "redwood-software"
+ },
+ {
+  "id": "35b6601f5035",
+  "firm": "warburg-pincus",
+  "title": "Cambridge & Counties Bank to acquire Redwood Bank",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNclVFNDhnT18zMlk2SnBWYTFEVVFEcjIzcnZLX05XUjdPZHpBMDlhMFppWHpCQjFrWTMyWnRyNWdsZ3JVVFZWZlQ2eFU5VnRNWlkxZEE3T1lTaDRuWjdYck82Z1BwRzF5UUEzZjdILUoxQ0xyX0poX3VEUnNialRlNWxZOVVZT0VIckVjQ2l0QQ?oc=5",
+  "date": "2026-12-15T14:42:24.000Z",
+  "publisher": "The Intermediary",
+  "source": "portco:redwood-software",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "redwood-software"
+ },
+ {
+  "id": "f2d390aabbb8",
+  "firm": "ta-associates",
+  "title": "ReadyTech Holdings (ASX:RDY): Why Is Managed Payroll Being Divested?",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZkJuMFZrUXJTQ0kxb3FPZXFTMXNJYWZ0OERlOTRHcHg0Tnc5dlpTUVNpQjFWR29NbElUaVBHdjZENlFyNk1SaklVYW9OS2xxaGZYUFRIa05haGtTQmtwd2poUVRUVVdQUFJVVTJtbVRZNkRfbGZVZVlQaTZqdkZVQnJpdVJMTFRrREVicUdBVWdCNzdFeVBZYXgyQjk1Yl9QQjNuRg?oc=5",
+  "date": "2026-12-15T13:18:00.000Z",
+  "publisher": "Kalkine",
+  "source": "portco:payroll-inc",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "payroll-inc"
+ },
+ {
+  "id": "884a32b7ca4a",
+  "firm": "ta-associates",
+  "title": "PRO 7 raises alert status for Misa de Gallo",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVRuY3dBUEpuUzI4am8xN1p2Qng0XzJjQy1lYXZmcmRBdU4yVlg5RDlwMkRFaVdKLWdjX3RHangtY29lbUdqMjE5SEplQkVlS1M3RGV4eHB5YmFuWEdpSFZzY2EyeDN3ZWtvYTdIWElrUm43dDdWMmNmb1pFNXJCUtIBjgFBVV95cUxQai1Fc3Z0Wjk1X18tNlF1d05vUXlOMDlROW5oam1XTjlBY2FJTVVudk1GQkh4MF81M2FmcTdtVWpKSC12UnFROHJJTHNYaGNzUlZBMjFqRnFxUzM4M1BrTndEVEkyTVFNRklRd3lsUVBtTVMxTHE1ZGlfTnQ1Y0gxQWpkZG10Q054bTk0N1d3?oc=5",
+  "date": "2026-12-15T12:38:58.000Z",
+  "publisher": "SunStar Publishing Inc.",
+  "source": "portco:misa",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "misa"
+ },
+ {
+  "id": "33b1d06794e1",
+  "firm": "macquarie-capital",
+  "title": "Brennan Investment Group Promotes Fred Hicks to Vice President",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWnZpOU9IejlybjBpOU12dHo5UU9ZS09hUGdiSGhCT3k1Ykg3MlNTd3BIdjl6YTBMaHNFbXd1YnJ1ajZENUp6THZkM1c4bzh2bktvRUpXOHdtNmpZelBhVXg0S2hRVEJXSXFKcFVnQ18zRHR3LUNXOEpCYlFJV3d2alZ6SExmTjdCTVItOHQwdzVMNnFVMHFDX1BSMnplaVJ1MncyQWNNYmxLbDR3d2tLSFl4YTlxSWln?oc=5",
+  "date": "2026-12-15T12:21:38.000Z",
+  "publisher": "StreetInsider",
+  "source": "portco:brennan",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "brennan"
+ },
+ {
+  "id": "e7bb44f158bc",
+  "firm": "kkr",
+  "title": "InCred Holdings IPO Allotment Is Out With Three Issues",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbVhVODk3a190QjA5U0d1ek1UV1RGNVlJNGdfSE5WUE83cGlxa1BMYU5RV2QxWFp2NU81VmswNUZGUUdJcE9leGFKdGtsbDMzbzNOM3F3bGJjSDNUQmhURkFrSElzdUZEckdvMlREVWxzdjE3ekxTcHRXOU1SQTBESlFR?oc=5",
+  "date": "2026-12-15T12:01:12.000Z",
+  "publisher": "Multibagg AI",
+  "source": "portco:incred",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "incred"
+ },
+ {
+  "id": "15be9a35c1c1",
+  "firm": "ta-associates",
+  "title": "What Does the Betashares Australia 200 Fundamental Value ETF (ASX:QOZ) Name Change Mean for Investors?",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc0stRjBrd0laXzJTeFVkS2FWeUV1QV92XzRLVG9hZ3g5WXVhanBpa0toS1ZVdW95MEJ0b1ZRdmp6cmNtNXpQcTNaSkdabEFKTzY1UVRZRXVnVDZxUzhsd1IzMWdrd1R1T2lzWWxJMERSMjRwRjJaMkdQYVlFa1lMNWRzMDJfRWhWaktVWVI2RXZ0ejRiZ2tZN0xKWWpNcnpiUEl6bGdjWTQ0M2xhalVra1ZJTURMaFpFV0szN29QOEVSXzNBV0FVWVhyc1lGektKck4yVjN6QngzeTZSbnRUcFRB?oc=5",
+  "date": "2026-12-15T11:21:00.000Z",
+  "publisher": "Kalkine",
+  "source": "portco:betashares",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "betashares"
+ },
+ {
+  "id": "6fab72f58135",
+  "firm": "ta-associates",
+  "title": "What Does the Betashares Geared Bear ETF (ASX:BBOZ) Mean for Investors Seeking Magnified Short Exposure to Australian Shares?",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTlMwQTNRRjNlcjZac0xjaFlGMFRMeXZsRUZIU3k5MDVTb1p5TXM0eUprcEZOTnFzMWFORGRhODdadjF3OHl3LU56cmduN2xvZGhsYUJVejQzaG9HZ2JycUdRS2wtMlVEMmVwRE9jVGRIUTF2THFrOTM5UjFGS3hOSC1CNlNOZkxLNDNjV1RraUp1RVprdWc4b3NTWnpxOVB0TXN4UHYzNGRiWUFLdUhUbzlfeGp0OXloOHBfWEc3VTdWTktvVXYyVjBYVm91UnJ1ZXRySVFtR252d21sTUhVM1NRdXdUdDd4eDBFRGo2QU9qMW5OeHpTMnZpNDNVR0hx?oc=5",
+  "date": "2026-12-15T11:21:00.000Z",
+  "publisher": "Kalkine",
+  "source": "portco:betashares",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "betashares"
+ },
+ {
+  "id": "fdae6bdc7348",
+  "firm": "ta-associates",
+  "title": "What Does the Betashares Australian Credit Income Active ETF (ASX:HBRD) Name and Strategy Change Mean for Income Investors?",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWUhRVE5yNTg0S2xDUXdrZGVNdnFScG40UUdBZGVhYlI0dDFlc3JMcmNaT2xKanNJVFFUQlF1a3psQ2lMUmF6eGdPeFcxNWhRNTVRNWFTVm9pMldfU05Bb1F2T3g5cFd1MTFuc1pjdGtramtrQ1JiM2dPbjBlM1dMWG9QZUZKMlVVSkU0d3JrdFBULUU0NWF0c29qOExtUElxTlNQMTJmSkRZM0FOOVFpYkwtemdSLXlkY3FlOFp4ODk2TmpBTjhIZngzREdGR1pJelViVFpHWUllUlJpMkJzOW9sMWZGTWpRVzNHSEtB?oc=5",
+  "date": "2026-12-15T11:21:00.000Z",
+  "publisher": "Kalkine",
+  "source": "portco:betashares",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "betashares"
+ },
+ {
+  "id": "90c3062c8ee2",
+  "firm": "peak-xv",
+  "title": "Capillary Technologies India Ltd: Kotak MF Stake Reaches 5.09%",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03ZDl3X055V3ZxaFplSlctZG5ROVNTTU5EX1Y1SHhzemVMdDlGYXJ3clMwSUZPdW9JZFc2QlBDZlRxM0F0ZWI0aHVzZmg5RTJTNHkzOFd5NXE5RUlsdUNfQS1iSXdmdkNxSzFvUTdVREhuOXVjeWVPOVVYcw?oc=5",
+  "date": "2026-12-15T07:30:56.000Z",
+  "publisher": "Multibagg AI",
+  "source": "portco:capillary-technologies",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "capillary-technologies"
+ },
+ {
+  "id": "b5828443fecf",
+  "firm": "warburg-pincus",
+  "title": "Capillary Technologies India Ltd: Kotak MF Stake Reaches 5.09%",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03ZDl3X055V3ZxaFplSlctZG5ROVNTTU5EX1Y1SHhzemVMdDlGYXJ3clMwSUZPdW9JZFc2QlBDZlRxM0F0ZWI0aHVzZmg5RTJTNHkzOFd5NXE5RUlsdUNfQS1iSXdmdkNxSzFvUTdVREhuOXVjeWVPOVVYcw?oc=5",
+  "date": "2026-12-15T07:30:56.000Z",
+  "publisher": "Multibagg AI",
+  "source": "portco:capillary-technologies",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "capillary-technologies"
+ },
+ {
+  "id": "5c6742d0f9b7",
+  "firm": "kkr",
+  "title": "2026 in Review: Jio IPO, Airtel’s AI bets, regulatory modernisation shape India’s telecom sector",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS2FKTUFSaEFheDlEYU9qZ2R6bEQwZWx0djgxZ2RqT0Q0SEY3a0MzQXVNV0ZnZzR3STlqWXZKVVF6a1RaNmxqQlVFeEg0Mmctbk9kelhTbDN5RTF2Q3NEcTZtVkdDRExSSm5aY2c5Sjg5Q2dhWUdhb0ZIVTNsS1pWc3FYRk84XzR4U3hzUWwtZ0xreWxxdFhOaEYxdXZlUjF1VXZ5RU1NenFZZDBKZ3Yta014R3loU19LYllveTJrc2dPY0x5bVpxTzlEWVl5YjVaemt5dHpvbHVtd0JLeFYyM1ZseWtVd9IB9wFBVV95cUxQWm5VcGNfN3puV2N0MEtNTk51ZVQ5dHJxcWM4c0tITDBEVzI5MmRHSWlYbnE1RUlNb0lubGxWSU9XQmlGZU9wVVN1ZURJbUZRc2FTcXhVRWs4YklHU0hUOFVlUkxwbU5hS3pVWTZ5bXVWNWdQWEdxTHdtVHREZXZfWGpkWEFwT1FJeVY0bWtuWWNESDVIUFl4Wl9NRldwSjJRRGYxdl9RZnp3SWREMy10S05NQXdwaXRzMjU4eHRqVGNlb2hvSTRKbDBoazA2SmpkOElKQWxyMlBKblBjZmJNelh6OVZKWm1XaG5iOTc0Q1gzR3dfUjRV?oc=5",
+  "date": "2026-12-15T06:49:47.000Z",
+  "publisher": "ET Telecom",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "730d7589112f",
+  "firm": "tpg",
+  "title": "2026 in Review: Jio IPO, Airtel’s AI bets, regulatory modernisation shape India’s telecom sector",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS2FKTUFSaEFheDlEYU9qZ2R6bEQwZWx0djgxZ2RqT0Q0SEY3a0MzQXVNV0ZnZzR3STlqWXZKVVF6a1RaNmxqQlVFeEg0Mmctbk9kelhTbDN5RTF2Q3NEcTZtVkdDRExSSm5aY2c5Sjg5Q2dhWUdhb0ZIVTNsS1pWc3FYRk84XzR4U3hzUWwtZ0xreWxxdFhOaEYxdXZlUjF1VXZ5RU1NenFZZDBKZ3Yta014R3loU19LYllveTJrc2dPY0x5bVpxTzlEWVl5YjVaemt5dHpvbHVtd0JLeFYyM1ZseWtVd9IB9wFBVV95cUxQWm5VcGNfN3puV2N0MEtNTk51ZVQ5dHJxcWM4c0tITDBEVzI5MmRHSWlYbnE1RUlNb0lubGxWSU9XQmlGZU9wVVN1ZURJbUZRc2FTcXhVRWs4YklHU0hUOFVlUkxwbU5hS3pVWTZ5bXVWNWdQWEdxTHdtVHREZXZfWGpkWEFwT1FJeVY0bWtuWWNESDVIUFl4Wl9NRldwSjJRRGYxdl9RZnp3SWREMy10S05NQXdwaXRzMjU4eHRqVGNlb2hvSTRKbDBoazA2SmpkOElKQWxyMlBKblBjZmJNelh6OVZKWm1XaG5iOTc0Q1gzR3dfUjRV?oc=5",
+  "date": "2026-12-15T06:49:47.000Z",
+  "publisher": "ET Telecom",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "dab4e083ab2b",
+  "firm": "kkr",
+  "title": "Jio Platforms Limited sale proceeds unlocated after ₹16,860 trade",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1FMUGR2TVhUdHNHSXJCSVZyUXNRUXdMRDlaNTdCd2FRR29FUjFVTWp1LTI5WWx5dldYN0l2cFdrcElXS2Rhd2VyRW5kVVlZZVM1WV8xeU5kem1SVmlKOTZEaWhWbjU3dHNQZzNrLVZpaTBlYzVLZDN1bGY0M1liLQ?oc=5",
+  "date": "2026-12-15T06:00:44.000Z",
+  "publisher": "Multibagg AI",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "e1fd16216374",
+  "firm": "tpg",
+  "title": "Jio Platforms Limited sale proceeds unlocated after ₹16,860 trade",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1FMUGR2TVhUdHNHSXJCSVZyUXNRUXdMRDlaNTdCd2FRR29FUjFVTWp1LTI5WWx5dldYN0l2cFdrcElXS2Rhd2VyRW5kVVlZZVM1WV8xeU5kem1SVmlKOTZEaWhWbjU3dHNQZzNrLVZpaTBlYzVLZDN1bGY0M1liLQ?oc=5",
+  "date": "2026-12-15T06:00:44.000Z",
+  "publisher": "Multibagg AI",
+  "source": "portco:jio-platforms",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "jio-platforms"
+ },
+ {
+  "id": "d160bf6c69a0",
+  "firm": "peak-xv",
+  "title": "Cybersecurity stocks: Quick Heal, TechD Cybersecurity rally up to 10%; TAC Infosec falls after Vijay Kedia's stake sale",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORWxFb3ZHdXZ1YmVRMThuM0I2eG9GQTRBVEd5UFVLQWd2ekVmZ3ZDU2czalRwRWJteFJtT0hzWEdjMHhDS2t4Y2szbWxhcXRrS0swcnFMblN0Yk9YZUF0RE1Ic3BXY0NxemFqNjMtVEd4NVJYTEVPVGNFOVNxam83SkJxUEpZbU5uSXJ3Q1Jwb2Zvc3NwSWlCNWlva0t1ekZxenpPVVAxMlpFcWFnMlZyakRHYjJYbXRLWjl0UTl1UzhuRzVXZmJldV9uLWYyLXg1d2VYdjBkM2NZTGdVLXp3eEZfN0kyeTNRWTc5UVNWQl95YTVMV0VWZXJwNkowMEE2bzZMa05KdTV5dw?oc=5",
+  "date": "2026-12-15T04:16:00.000Z",
+  "publisher": "TradingView",
+  "source": "portco:quick-heal",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "quick-heal"
+ },
+ {
+  "id": "126fbf17b77e",
+  "firm": "kkr",
+  "title": "Infratil agrees to sell stake in PayGlobal to MYOB, reaping $9.2 mln",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEs4eFM4bkFBb0hyb1dlZS1pUHVIcXFXZERoRkpoQlQ2cWlXNjlBVVN4TjZlR1ZSRkRVU3U2Y1FrUHpKTkFuN1U1NnpMRVFhb0N3UXlzQlBpMVMxZ0VaSVJrRjg0NTREOW81TXoxSHpWdDF3Mi11LUhQTldYakZONDdSY0htMzBUcERRUzhSRXFHaHVBelRQZFI5cHBDN3dmMXpJUnVVOHdDUjVnZEE5R0V5QzJuNGU1MGFWMm8wbDJGZkdXVlpXbQ?oc=5",
+  "date": "2026-12-15T03:55:54.000Z",
+  "publisher": "BusinessDesk",
+  "source": "portco:myob",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "myob"
+ },
+ {
+  "id": "6dc3c7a0257b",
+  "firm": "eqt",
+  "title": "China's Xingye Technology and Chairman, Board Secretary Face CNY 9.3 Million in Fines Over Misleading Disclosures on Cross-Sector Indium Phosphide Acquisition",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGcFJSNWxIZnZsbE5SZzhRRUxLMFdmR0k3ZV9KeVM2OVRyVFBPcksxby1ZNmhpV1FxVUQwaUZ5Mk1iZ01QRHoyamswWE1fWVNQZlNqNWlobnViTWw1Uk5xdzJZbTNHQmhaR0VfOGM1emlPeFg5ZlE?oc=5",
+  "date": "2026-12-15T02:36:00.000Z",
+  "publisher": "BigGo Finance",
+  "source": "portco:indium",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "indium"
+ },
+ {
+  "id": "8f77d29bfbaa",
+  "firm": "kkr",
+  "title": "Samsung SDS Seen Benefiting From Expanded Security Investment Amid AI-Driven Concerns...Nota's Contract Prospects Rise on 'AI for Everyone' [Stocktopia]",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jSWNHaVpzMzRJUjMxLW15V3ZoN1lQN2lQS0RTdk9IY2h6N2pCaU5Ub1VKZGN2b2k3M3ZZMG9SM0ZyN1BkNmFmdkFtcUdiYkJ0Ui04Q3N0Y3U?oc=5",
+  "date": "2026-12-15T02:15:56.000Z",
+  "publisher": "파이낸셜뉴스",
+  "source": "portco:samsung-sds",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "samsung-sds"
+ },
+ {
+  "id": "4bb80a89789c",
+  "firm": "kkr",
+  "title": "AI Security Fears Lift Samsung SDS Shares 17% as Hana Raises Target",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zV0ltaDhhbHNHYzRDaWJ3QV9ENVdNSWJzS3BockR5VGxRR1FabWpkcTZDaEJ2N3EtbTRrcnJqZEJiYU9Benoybkk3THU4SXF3ODUwd3dLOU0?oc=5",
+  "date": "2026-12-14T23:45:15.000Z",
+  "publisher": "파이낸셜뉴스",
+  "source": "portco:samsung-sds",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "samsung-sds"
+ },
+ {
+  "id": "327a291ce688",
+  "firm": "kkr",
+  "title": "Hana raises Samsung SDS target price on AI security spending outlook",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQV9HcVVKcV9qYUlhdG1UTkltWUdvcTlUUlZHU0tNMG9IclpObWZ3ek5QeWNrNElaMF80SkE5NVY5MUpoTjZocTBrb1BacUg1VEM2NjB0Q1R2NTZCcy04U3BaNGpFRi1fT1ZKUDlycG9FaDlHWHlSZDVadGNUYUx2RNIBlAFBVV95cUxNTUlpX2dieVFmY290OVl3V0RmbFFaMHhNN2NRakdsT2hxb3NxaGxlWXZvRUxDUVIzcDRGWkRsOEtGV1AzVnF6cUtGVEtmc3UtUUp5cVJiOVpqUmxadTBuT09qZEU4WTlwVGFxdjAybjg5ekw4NmludnVITnRsTERsNjZRREVuSWNuZnJScXJXTzFhWTEw?oc=5",
+  "date": "2026-12-14T23:32:00.000Z",
+  "publisher": "Chosunbiz",
+  "source": "portco:samsung-sds",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "samsung-sds"
+ },
+ {
   "id": "fd1732dc641c",
   "firm": "ta-associates",
   "title": "Stablecoin payroll infrastructure firm PACT raises strategic round from Anagram, Maven 11 and oth...",
@@ -61108,6 +61793,18 @@
   "official": false,
   "firstSeen": "2026-12-14T23:36:25Z",
   "portco": "viridian-financial-group"
+ },
+ {
+  "id": "09c4b13a08fc",
+  "firm": "eqt",
+  "title": "Vistra Investors Sifting Through Regulatory and Political Changes",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZUhjYkg1OVNibnlUTFlFcUhGYTFFb1lpRG94VnNwYUxLc2lqdlprdGJDSGVZdWVtcGptczJfX0lhOHNhM3ZlLXNac21lY21RRmV1dU5iTHRYSWt3d3lMdWczRVJvTEY3RVJWcEkyNGVpM0hmNXl5SzFvZjZ1a2xlVnp3RkNZUHBRV3ZNOXBUd01IcVY5bFdhQnhVejY1LTlROG10VWh0cXY4VTFtdGN5aXNPdS1ZR19W?oc=5",
+  "date": "2026-12-14T16:52:06.000Z",
+  "publisher": "Morningstar",
+  "source": "portco:vistra",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "vistra"
  },
  {
   "id": "076c188ca1da",
@@ -61218,20 +61915,20 @@
   "portco": "incred"
  },
  {
-  "id": "6cf710df901d",
-  "firm": "tpg",
-  "title": "Jio, Eternal, Paytm, Bharti Airtel shares: Goldman Sachs decodes investor sentiment",
-  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOWpUSHBIVlVIdk9yeGMyWDI1bmFlTFBFWkJydU1UMURrOThMSTdNWmNrNTFCdTE4dFM1bHJHVzZvU0x0Q3dvejJQbmFIZjJqUEQyNml0eDFLS3k4NGVkSnFIbkFTNWd2RjBiR2ZXT0NyMEFnR0dkVl9ZZHppOGo1VVdjdC1JU2dSSnZQcTNaajJERUhDOGRmT3VXVWN6S3JKWF9UYTZnZWkzQmtIRGRRekQ2MEhUdmVDNkxPaEVxejF4ZV9LWEZhMUpsNFpfdmU0S0hfbjJVUUxOTTczOHlzetIB5gFBVV95cUxOdGRpOHJUWHFJWXlVZkY2M3FCSFhzWnhKZGxqakVlTFFfU2xMM0JKZjRGRkx5b1hDaHU1QV9oa1BOdXVDSl95VDUwVl9lODVGVjRtM1NIU0txekNic3NhWTZGZ3ZkSzdfZVBTdlB4QVBydVI2cEN5bzRHbTlKNHYxXzg1dzljUWl1dVBSbGw5MlM4LTFHNkQxMGRtT29JckVmcXFncGp4TE9QVFE5Mk5JTFpjbDhqZzNrdjRoMGlCX092RTdpdnRxcWZraDZYaC1ENkhUSmh5WkU4amFOZmptRUFOT3IyQQ?oc=5",
-  "date": "2026-12-14T07:29:38.000Z",
-  "publisher": "Business Today",
-  "source": "portco:jio-platforms",
+  "id": "091c632ca6a1",
+  "firm": "ta-associates",
+  "title": "Stablecoin payroll infrastructure firm PACT raises strategic round from Anagram, Maven 11 and others",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxWkdMdnVpLWpCbU9uY2dzeVBOX1lHV2ZwbG02UE1GNWVic19yOVBGQV9XbjVzbUQyYmNwYkdMOW5QMThDa3VzNW1HbFQ1N1lZeDZiZEV4REtLVUJzZ09wY0otY2x0UGR5RlU3RUhtUHZpRVZDMk1KQ3p3?oc=5",
+  "date": "2026-12-14T08:01:17.000Z",
+  "publisher": "CryptoRank",
+  "source": "portco:payroll-inc",
   "official": false,
-  "firstSeen": "2026-12-14T23:36:25Z",
-  "portco": "jio-platforms"
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "payroll-inc"
  },
  {
-  "id": "e5016798cdb7",
-  "firm": "kkr",
+  "id": "6cf710df901d",
+  "firm": "tpg",
   "title": "Jio, Eternal, Paytm, Bharti Airtel shares: Goldman Sachs decodes investor sentiment",
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOWpUSHBIVlVIdk9yeGMyWDI1bmFlTFBFWkJydU1UMURrOThMSTdNWmNrNTFCdTE4dFM1bHJHVzZvU0x0Q3dvejJQbmFIZjJqUEQyNml0eDFLS3k4NGVkSnFIbkFTNWd2RjBiR2ZXT0NyMEFnR0dkVl9ZZHppOGo1VVdjdC1JU2dSSnZQcTNaajJERUhDOGRmT3VXVWN6S3JKWF9UYTZnZWkzQmtIRGRRekQ2MEhUdmVDNkxPaEVxejF4ZV9LWEZhMUpsNFpfdmU0S0hfbjJVUUxOTTczOHlzetIB5gFBVV95cUxOdGRpOHJUWHFJWXlVZkY2M3FCSFhzWnhKZGxqakVlTFFfU2xMM0JKZjRGRkx5b1hDaHU1QV9oa1BOdXVDSl95VDUwVl9lODVGVjRtM1NIU0txekNic3NhWTZGZ3ZkSzdfZVBTdlB4QVBydVI2cEN5bzRHbTlKNHYxXzg1dzljUWl1dVBSbGw5MlM4LTFHNkQxMGRtT29JckVmcXFncGp4TE9QVFE5Mk5JTFpjbDhqZzNrdjRoMGlCX092RTdpdnRxcWZraDZYaC1ENkhUSmh5WkU4amFOZmptRUFOT3IyQQ?oc=5",
   "date": "2026-12-14T07:29:38.000Z",
@@ -61326,18 +62023,6 @@
   "portco": "viridian-financial-group"
  },
  {
-  "id": "21732b644b78",
-  "firm": "ta-associates",
-  "title": "Tether-backed PACT adds Anagram, Maven 11 to stablecoin payroll round",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUjhTODRFTThYcEJDZzlKdmFVTHpFWEdJZ2VxZFhkSHBReHdLaXRrajB5YVd3OEVLYk85VzBJaldpQXNneXVjWVRvbE5oRkEyVUdZT2dhLS10N3RlMUNvTjBVWnQtZk53OW5RNDIzNTROaGZWS0NKY2VTenFMU0F6Zl9ST2JXR2V2VUYyeW9mTjV2Ni1iVWF2ZjhzcUR6WkVlMmVzaQ?oc=5",
-  "date": "2026-12-12T14:16:04.000Z",
-  "publisher": "Dealroom",
-  "source": "portco:payroll-inc",
-  "official": false,
-  "firstSeen": "2026-12-12T23:36:40Z",
-  "portco": "payroll-inc"
- },
- {
   "id": "16f8a0f06c63",
   "firm": "ta-associates",
   "title": "‘Sold Out to BJP’: Rohini Acharya Demands RJD Expel Sister Misa Bharti, 3 Other MPs Over Cross-Voting",
@@ -61384,18 +62069,6 @@
   "official": false,
   "firstSeen": "2026-12-11T23:36:35Z",
   "portco": "vistra"
- },
- {
-  "id": "bf4173919a18",
-  "firm": "kkr",
-  "title": "Institutional investors push Incred Holdings' IPO past the line on final day",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa0h0NDRlN3NKc3ZuTEFZRnFSdWg3RlpZU0cwb2cxU2dvX2xvOHc3UGFnV0hqVWkxQ3RxYmw2SndaQ3Q0NWxQc3Q1X0ZPVERJUFBiZ2NtODBBVFpGMGllN09CUEt2Y040WjNtOXQyYm9xcVNMenh3TXdJTWkxdzVCMS1DZHBtNjJxSkc2NGI4NWNiUjZaX25ydGVUbXdOMWhVMThRQTgtOVBGRHNqVm5jTEV6VGJTUktX?oc=5",
-  "date": "2026-12-11T18:00:51.000Z",
-  "publisher": "Reuters",
-  "source": "portco:incred",
-  "official": false,
-  "firstSeen": "2026-12-11T23:36:35Z",
-  "portco": "incred"
  },
  {
   "id": "b84ff3eb82fb",
@@ -61480,6 +62153,18 @@
   "official": false,
   "firstSeen": "2026-12-11T23:36:35Z",
   "portco": "airtel-money"
+ },
+ {
+  "id": "8f9133452772",
+  "firm": "eqt",
+  "title": "Sagility India files draft papers with SEBI to float IPO; check details",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbDNTMWdIR00xa3cyVm5Bb2tYb3NremxBb1hJcE9id2M0VDdSZmU0MnVGdWp3dU9XUEZ5QkdadDd5d0lFSWtFdjNhNzI1dGxvd1JHUVdvVWp4WDBZaVRJeXBaYmJJVjZGNGVpcWRETnNzdGRINEFvTDNiYndsU2tSNEFBVTBRcVdCcDVvZnk3NDBXMElhaUJWd3duR0dkRjZzcnhxRVNyaGZpQ09rbDhYRnpSenpWaUJqdEZkR1I3b19QZHc?oc=5",
+  "date": "2026-12-11T08:00:00.000Z",
+  "publisher": "Upstox",
+  "source": "portco:sagility",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "sagility"
  },
  {
   "id": "c56afbabb145",
@@ -61578,18 +62263,6 @@
   "portco": "viridian-financial-group"
  },
  {
-  "id": "44ccd2bac10e",
-  "firm": "eqt",
-  "title": "What Must Be True To Buy Vistra Stock Now?",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3dLQnFCdVg1MHZvOEVhYThYNTRWeWhpbnFNX1NVMHlXRlRfdDFqMmxaSEg3bVJpVGoyWU82N3R3Vmt0eWNXSng3cXVmb0VFQUJib3psQ0IzWjhrdnN6RHRqVWl3WUJmeDN6NHBwSEYyYlo4MWNLejJHU2hXRnAyT1BqdEF3RmpDcXZ0aFREekFRMzViY19UaVNEcW1ROUYwZS1z?oc=5",
-  "date": "2026-12-10T12:34:22.000Z",
-  "publisher": "Trefis",
-  "source": "portco:vistra",
-  "official": false,
-  "firstSeen": "2026-12-10T23:36:35Z",
-  "portco": "vistra"
- },
- {
   "id": "ee75d19aaaa4",
   "firm": "ta-associates",
   "title": "Why Uranium Defines the Global Investment Theme at Betashares Global Uranium ETF (ASX:URNM)",
@@ -61600,18 +62273,6 @@
   "official": false,
   "firstSeen": "2026-12-10T23:36:35Z",
   "portco": "betashares"
- },
- {
-  "id": "25e96e241cd5",
-  "firm": "ta-associates",
-  "title": "What If Social Security Had Invested Your Payroll Taxes? Ron Johnson Says It Could Be Worth $14.5 Trillio",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTlOVjc1QlluVFkwY2pjQjV1Y1doMjFQWGZRRTN1aklMeEdjN0NGTjBXel9Yam95dXRMdkJLMXV1MjhSWVpVYW41ZWxCTXZhSmZZdEcwMzJwOXFGMzlWWG11RmpKdEt1TVVRdUhkVmQ5VkFOSzVPLWZLOS1VQmhDeXNXMWhWeE5wdHJpQWpoVWM?oc=5",
-  "date": "2026-12-10T08:40:56.000Z",
-  "publisher": "Benzinga",
-  "source": "portco:payroll-inc",
-  "official": false,
-  "firstSeen": "2026-12-10T23:36:35Z",
-  "portco": "payroll-inc"
  },
  {
   "id": "44109183d442",
@@ -61806,18 +62467,6 @@
   "portco": "equity-trustees"
  },
  {
-  "id": "f7375b1231c5",
-  "firm": "eqt",
-  "title": "Vistra Fund Solutions Unveils 2027 Private Equity Predictions: AI, Retail Wealth, and Exit Strategies",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRnRWNTBrWGg1YW5iVlZRbDYwdU9MUXZuVVVkOHhjX3FQaFZCS0ljMUNJX1lKVjZXM1FWNHdZN3I3MDU0Si1rbHVqWE9vVWtCcWlWN1o5bDVQalNMUWUzR1BjVl9Za3ZqSFY0YmtKUlRtWlZsWWJLVEJ6RGdCSVd0ZHViVVVOMGhWWDJwTDVvbG9Zc3ItWjU2M0RKUUQtY2tGSTJRUmtkLWN0ai1lVVR1eGtWNA?oc=5",
-  "date": "2026-12-08T22:26:32.000Z",
-  "publisher": "FF News",
-  "source": "portco:vistra",
-  "official": false,
-  "firstSeen": "2026-12-08T23:36:31Z",
-  "portco": "vistra"
- },
- {
   "id": "9768caaafea0",
   "firm": "kkr",
   "title": "\"I Should've Bought This Along With Samsung Electronics\"... This Stock Has Risen for 11 Straight Trading Days [Stocks to Watch This Week]",
@@ -61926,42 +62575,6 @@
   "portco": "tata-technologies"
  },
  {
-  "id": "67924c4d8c20",
-  "firm": "ta-associates",
-  "title": "What Does the BetaShares Managed Risk Global Shares ETF Offer for Risk-Conscious Investors?",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOejJ0OGlZZFlMWlhTdF9WZ3pDN3VFc1hxdERUQ2JfckM1ZjRKTkhMOU9KR3JvemdWTUNLejMyUlB2bzNZSHptejgtbkJIWGNPNndtRXQ1bTFEbmxucVR6RkUzZ1FlM29NQ2JpWjU1TW5waVZoNGRXRW12elF0LW4xdzlxaDlFbXpGZWZyTjllMUVaQlFqSFoyVVhiOHlQREMxblg0bE1ZV21taWxCRzVvQ3lFcDc0WjhsRk10T2dJdU5LMUVFYm4tLWYzcnozRzFra1E?oc=5",
-  "date": "2026-12-08T10:22:00.000Z",
-  "publisher": "Kalkine",
-  "source": "portco:betashares",
-  "official": false,
-  "firstSeen": "2026-12-08T23:36:31Z",
-  "portco": "betashares"
- },
- {
-  "id": "af268cc83235",
-  "firm": "tpg",
-  "title": "Jio Platforms shares up 25% from IPO price; HDFC Securities sees further 20% returns with buy rating; check target price",
-  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQQTJQbTFsTGZDRWN5V25xUm96OWZ3bzF5WWRnTnl5ajl6QlVSRk9WSzk4QzRkMTZ3eFRiRTNJOGxBdVBmTTJhMDJuMklDelJMSk1wMUZDSWdLUU1ZZnFSYlZlQy1paThmTWxhb3QxeHlueFJfSURaclVUY2pBaHdpTnlDNE9vZktHRV9DN1ZBc0FTNDhzeGNWQ0tFa3N6VG4tRnRGb2NXVjEzOHlCNXVQVm0wU2pUYlNWSUM0ZWF3dlExdUVwTjZqMmVTZ2Z1VVBBQ19KWHhqRDF2WktmR0w5X3hqYnVYc1VOV1lHVHg1WmFrSG5lb1pyRVV4SnFEaS1ZWEFJRFhJOUZsSUd4LWZZcVhya2LSAZoCQVVfeXFMT2Z6dHZySDJuMTVPb3ZoU1NTbHpZd2dObG9mcjEwM20tZ1NmdUc3T2dpZ0ltai1YMnExelRWc1p0dVZubERVSkVhbU9fVkR2ajVIMzg3a01BcHRYajhuSlNzT0NPWEp1RHpwdkZnalQwVEMxVTE5MXVzTm94SllqaXpkejRESW1LT2lKNVdFcTc3NS1DZ2VZRWUxaGNWQ2M0c3Iya2hFOElZcVotZFZhR3ROaVVFcnhLWDg5M3NvVU1tY2xWNHJyVkdiV0xXel9Fd2t1dTY4ajhJdDBvNEY2UWVrNmo0SEFVX3lsb0djSzZqUDQ3UmF4WDJQeEZXc19qVW82QkE2UUNYSkwwcHdPNS1YUHRFeHBkcUJR?oc=5",
-  "date": "2026-12-08T09:58:22.000Z",
-  "publisher": "Livemint",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-09T23:36:38Z",
-  "portco": "jio-platforms"
- },
- {
-  "id": "e9168f01c884",
-  "firm": "kkr",
-  "title": "Jio Platforms shares up 25% from IPO price; HDFC Securities sees further 20% returns with buy rating; check target price",
-  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQQTJQbTFsTGZDRWN5V25xUm96OWZ3bzF5WWRnTnl5ajl6QlVSRk9WSzk4QzRkMTZ3eFRiRTNJOGxBdVBmTTJhMDJuMklDelJMSk1wMUZDSWdLUU1ZZnFSYlZlQy1paThmTWxhb3QxeHlueFJfSURaclVUY2pBaHdpTnlDNE9vZktHRV9DN1ZBc0FTNDhzeGNWQ0tFa3N6VG4tRnRGb2NXVjEzOHlCNXVQVm0wU2pUYlNWSUM0ZWF3dlExdUVwTjZqMmVTZ2Z1VVBBQ19KWHhqRDF2WktmR0w5X3hqYnVYc1VOV1lHVHg1WmFrSG5lb1pyRVV4SnFEaS1ZWEFJRFhJOUZsSUd4LWZZcVhya2LSAZoCQVVfeXFMT2Z6dHZySDJuMTVPb3ZoU1NTbHpZd2dObG9mcjEwM20tZ1NmdUc3T2dpZ0ltai1YMnExelRWc1p0dVZubERVSkVhbU9fVkR2ajVIMzg3a01BcHRYajhuSlNzT0NPWEp1RHpwdkZnalQwVEMxVTE5MXVzTm94SllqaXpkejRESW1LT2lKNVdFcTc3NS1DZ2VZRWUxaGNWQ2M0c3Iya2hFOElZcVotZFZhR3ROaVVFcnhLWDg5M3NvVU1tY2xWNHJyVkdiV0xXel9Fd2t1dTY4ajhJdDBvNEY2UWVrNmo0SEFVX3lsb0djSzZqUDQ3UmF4WDJQeEZXc19qVW82QkE2UUNYSkwwcHdPNS1YUHRFeHBkcUJR?oc=5",
-  "date": "2026-12-08T09:58:22.000Z",
-  "publisher": "Livemint",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-09T23:36:38Z",
-  "portco": "jio-platforms"
- },
- {
   "id": "bfb5000a4270",
   "firm": "kkr",
   "title": "Solana price prediction: Latitude.sh incident raises risk of a slide toward $52",
@@ -62020,18 +62633,6 @@
   "official": false,
   "firstSeen": "2026-12-08T23:36:31Z",
   "portco": "kakao-mobility"
- },
- {
-  "id": "8eec4b419d9d",
-  "firm": "ta-associates",
-  "title": "What Does the BetaShares Global Uranium ETF Offer Investors Seeking Uranium Exposure?",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUEN6cTV1RjJUSGc2a3Rpdnd0NHlnZzJtVWI2RUJhaW1mQWhCZWJBRF9JcjljUWRnSkFRLXExZl9ua2tfQnJIZkI1dGtvVUFJaUk4QUNDclFTZXM0UC1LdG92WEw3aUxvZV9vcFM3LUtTcVdBVjhPUGJLSWlyWjVEUVZDOS10dzBlNzhwb2JIN3RJcmRTMUdHeXhhYjRkNkFpT0Y1WTk0ZVFrQWpfcDkxZDRZTnZyYWdKblNYcDVUWFN3X3RmWmt0VWVR?oc=5",
-  "date": "2026-12-08T00:47:00.000Z",
-  "publisher": "Kalkine",
-  "source": "portco:betashares",
-  "official": false,
-  "firstSeen": "2026-12-08T23:36:31Z",
-  "portco": "betashares"
  },
  {
   "id": "f146a510f481",
@@ -62178,54 +62779,6 @@
   "portco": "bfi-finance-indonesia"
  },
  {
-  "id": "af844add1373",
-  "firm": "ta-associates",
-  "title": "Betashares Global Shares Catholic Values ETF (ASX:GECV) lists with a Catholic values mandate",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc0M4QWxBMXV0MGJ2TVdTalh5aFhQeVFJWU9ia0ZCYk5nTTljX2VIYmppeF9ib1hLUnNEeTl4S21URUtzUVVhNk1DdUNCRjFDcUV4TjdXYklVYTlrSEhmNG9pVlFjcEExZVdKd1hhNnZhaFVKTnotUDVBVlpsQ2VOOGQ4X29zZzhGRlBtSmlUaHVZT3RKbVhhWW5TRUhyRzVhSEUtN2NWNHNHX1B2RlNuWnh1dVU0TFB1dktXMVRadWdNbUphWF9qYVVzTURSMGNq?oc=5",
-  "date": "2026-12-07T09:59:00.000Z",
-  "publisher": "Kalkine",
-  "source": "portco:betashares",
-  "official": false,
-  "firstSeen": "2026-12-07T23:36:29Z",
-  "portco": "betashares"
- },
- {
-  "id": "23535c9bb9d5",
-  "firm": "tpg",
-  "title": "Wall Street banks turn bullish on Jio Platforms after listing",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkpmVkZ3QV84dkloMnU0eUoxVWNvZXhLUm1fT1lXbXplVkRRcnhuNlBNcFBFRU5ncXUxclpma1pQeXJ6RHhUMi1DLWF4MFpJZFJoZVd6QW9hZU54S1k5RXhvSTRSWk5Ub0dISXRzR1Z6cXFYdkdfT2ZRSmZBUnpaOENBNm9JX3U2NmlyYmVnOU8tZFp0WkJqVnc2dVFqR2ZXV2c?oc=5",
-  "date": "2026-12-07T09:04:46.000Z",
-  "publisher": "Communications Today",
-  "source": "portco:jio-platforms",
-  "official": false,
-  "firstSeen": "2026-12-07T23:36:29Z",
-  "portco": "jio-platforms"
- },
- {
-  "id": "6fd6b365f6b4",
-  "firm": "kkr",
-  "title": "What Top Stock Investors Buy: Samsung Electronics, HD Hyundai Electric; SI Stocks Face Selling",
-  "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LN0dDWmtoRWlWcTc2a19YMWlJLVR5WE9zanZJU28tejl4V2N1UnBabVJZa25Ja08xRXRvNXEyMFlrVW9RUEtYV0tGUFZvTVE?oc=5",
-  "date": "2026-12-07T06:41:07.000Z",
-  "publisher": "매일경제",
-  "source": "portco:samsung-sds",
-  "official": false,
-  "firstSeen": "2026-12-07T23:36:29Z",
-  "portco": "samsung-sds"
- },
- {
-  "id": "dff9220a7984",
-  "firm": "kkr",
-  "title": "Samsung Securities Raises Samsung SDS Target to 300,000 Won on 2027 M&A Plans",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzZBNl9GM2MwTGItbDlnZHNyRkxNaTBWd1Z3ZGlMWElQWjJPNnVRV3RQZDZIeXpBdVc3ODVkODE2cDYxOG1IVUxIUlBvLUZkLWJqYlZXMGRveVgwN1pNeFJFWUExZTd6aHJrNFQ5UjA1czgybGxqQkVWYTJ4WV9yY0xtSHpJNHFWcGFYQjhJcnB2ZUl2blplcXBfSVN4YjVVTnNJaE40UDNBTGsyTGQ3SXM5UkdrRE1PYlZ6Zlp3bC1idlpLc2NSbktyVmhhTFAxRnB0d0xCTQ?oc=5",
-  "date": "2026-12-07T00:20:00.000Z",
-  "publisher": "TradingView",
-  "source": "portco:samsung-sds",
-  "official": false,
-  "firstSeen": "2026-12-14T23:36:25Z",
-  "portco": "samsung-sds"
- },
- {
   "id": "76e2bfd69930",
   "firm": "eqt",
   "title": "Douzone Bizon breach raises concerns over retention of former clients' data",
@@ -62260,18 +62813,6 @@
   "official": false,
   "firstSeen": "2026-12-08T23:36:31Z",
   "portco": "fractal-analytics"
- },
- {
-  "id": "10727b459422",
-  "firm": "kkr",
-  "title": "Samsung SDS Target Price Raised to 300,000 Won on 2027 M&A Plans",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPci1SaFdzSkY4aXQyMzl6QUJGY3d5aFVzUEF0ZW1lN0JycjVTb2F6eXcySV9JcUdwZ2dXbjVwRjM4V3o4OTIyZ0hQWDBmWE4tMzVFYmZLRlktOUlpTWlwWUVPeWZJYV9fb1cycElSVjhtaHFYVkxKaHdOOUlIbWl2WExZZDFkd0I4X0tyYmZmWkRmN2NxY0hfV0NR?oc=5",
-  "date": "2026-12-06T23:37:00.000Z",
-  "publisher": "Seoul Economic Daily",
-  "source": "portco:samsung-sds",
-  "official": false,
-  "firstSeen": "2026-12-07T23:36:29Z",
-  "portco": "samsung-sds"
  },
  {
   "id": "fe82858dafea",
@@ -62910,18 +63451,6 @@
   "portco": "caring-group"
  },
  {
-  "id": "4c46f8135709",
-  "firm": "partners-group",
-  "title": "Trader Joe’s Is Releasing a New Version of the $3 Find That Sold Out in Minutes",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX0pPUU9Zb0Z5aHVEX2NxSXNEUXF2U2Y4S1lkYTJSeTZUWXMxU2dIbmF0RzhsNnN5SU5PLU1NNk1wZmZRUXVUckR5NVRQQXVRWWx4QmpLb09OSU1QbTA0Z3RQS1pqSVd5ZGQwcTlWT1lfdi1NOGdERVc5eVgwb0hNTlRxQQ?oc=5",
-  "date": "2026-12-02T12:00:00.000Z",
-  "publisher": "Allrecipes",
-  "source": "portco:version-1",
-  "official": false,
-  "firstSeen": "2026-12-02T23:37:02Z",
-  "portco": "version-1"
- },
- {
   "id": "7a81b2104ef0",
   "firm": "eqt",
   "title": "Did SUSE Deal Just Shift EchoStar (ECHO) Investment Narrative?",
@@ -62992,18 +63521,6 @@
   "official": false,
   "firstSeen": "2026-12-02T23:37:02Z",
   "portco": "indostar-capital-finance"
- },
- {
-  "id": "4074988183f1",
-  "firm": "warburg-pincus",
-  "title": "Redwood Trust Series A preferred shares upgraded to Hold with 14.3% yield after 25% decline",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1A2Z1ZsdEhZSDhGYUI3QnFXRW5OTjd5dmtTRExuV3dJSjBsb1hnZ0dKaFR3U1dMa1AzZjJ1WmFfUTMwR0NxLVZDU0hSNWMzcnlfbHFnVjJZVXUwMk91bUNOVFItZDc1TUpVb2NXZnhIWVJvWjZSMU1HOFp4NVhUbU9nVmpJaTRIUEhRZzNKVmRTc2htbndScW4tNlF5VGFaT0owMTlOQUo?oc=5",
-  "date": "2026-12-01T18:25:41.000Z",
-  "publisher": "Pluang",
-  "source": "portco:redwood-software",
-  "official": false,
-  "firstSeen": "2026-12-02T23:37:02Z",
-  "portco": "redwood-software"
  },
  {
   "id": "f1145e94adf7",
@@ -63198,18 +63715,6 @@
   "portco": "waystar"
  },
  {
-  "id": "100a4c39d351",
-  "firm": "warburg-pincus",
-  "title": "Redwood Valley-Calpella Fire Department has sold Christmas trees for over two decades",
-  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb21HNzFyMHFTdEZtX1kxMkJiV2FWYzJZVlkxMDdKUDJtRkVaWjdMSlpwUURScjBCRUhoZzAySWlBeENJWFJOMjdrOVY1N2lnWFl2Nm9QUHpjZEMwQk1oWVdJUXZvR0FnMU12VTd2T3hHbGVabkxsc1RDRWpHMHdOU092TEk5YV9tdV9wQlJicUhGaFZLa3NydUdUdXpMUXRVSS1ZTDE4UXM5RUFQaEdUN0xKZnF0MHYy?oc=5",
-  "date": "2026-11-29T21:00:00.000Z",
-  "publisher": "The Mendocino Voice",
-  "source": "portco:redwood-software",
-  "official": false,
-  "firstSeen": "2026-11-29T23:36:53Z",
-  "portco": "redwood-software"
- },
- {
   "id": "4f5d9350f94f",
   "firm": "navis",
   "title": "Linklaters advises on Big Caring Group’s MYR 2.03bn IPO in Malaysia",
@@ -63232,18 +63737,6 @@
   "official": false,
   "firstSeen": "2026-11-29T23:36:53Z",
   "portco": "indostar-capital-finance"
- },
- {
-  "id": "24fe789ac86b",
-  "firm": "warburg-pincus",
-  "title": "Heritage girls basketball ‘sets the tone’ in season-opening win over Redwood; Roderick Ward Jr. wins debut as head coach",
-  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOX05nQ0Vla3lQcFpOQVJCbHh3ZXJXYTBTaWdpdFFhdFN1Wi1nZXY3YXVTUHNwWFJ6dFlyWVlFZnFDbVJwVkMzaGUzMUJGVDFydXlfVDhILWxZYmhJWnJPaVJZdGNTSmlzTVVwMlVReE5KcDdoRVBTbDU0TXhNZGFvcXBKTFVYNnhoQS1jSUF1d05xTm9RZU9hQmtjZktTQTQ2Ty1Wek91ZjdyZjl4T281TGdmQ3V6ajBpRHFjRWFYTFg5VVBTMms2WVBUa2JKOGp0Y0J4c1VWSFVtdksyd0QtVC1aY0duRUxLRkJLWFh2T1pUYTJDNlVJakxFR0ZYdTdQc2xV?oc=5",
-  "date": "2026-11-29T08:32:00.000Z",
-  "publisher": "thepress.net",
-  "source": "portco:redwood-software",
-  "official": false,
-  "firstSeen": "2026-11-29T23:36:53Z",
-  "portco": "redwood-software"
  },
  {
   "id": "c3e9b8c706d4",
@@ -63906,18 +64399,6 @@
   "portco": "craigs-investment-partners"
  },
  {
-  "id": "2c654aad3975",
-  "firm": "ta-associates",
-  "title": "MISA urges South Africans to walk 16km to raise awareness of GBV",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXRhN2NwdXpObkQzamFjcGhDVGNQTjZ6bVRXWFIxUktuSWlZTmdYNUtWMzVDU1dWTWRwSzJJSHdadFJNaFVxUk00R1N4cWV0RHJvSHB4N3ZmUnM5TUVKeUl1aThNeGRWMnJkTmVSODcyb3pIUFdzWGxZMlpFQXE5dGJiSkhyUG11cGFF?oc=5",
-  "date": "2026-11-18T10:02:03.000Z",
-  "publisher": "ECR",
-  "source": "portco:misa",
-  "official": false,
-  "firstSeen": "2026-11-18T23:37:55Z",
-  "portco": "misa"
- },
- {
   "id": "db359bc78e02",
   "firm": "tpg",
   "title": "CAM, Khaitan, Trilegal advise on USD75m Tessolve investment",
@@ -64028,18 +64509,6 @@
  {
   "id": "42a03a6328bb",
   "firm": "warburg-pincus",
-  "title": "Capillary Technologies: Can Acquired Clients Deliver the Next Leg of Profitable Growth?",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmVWQWx0U1Y1UHlQMjJqcUhFT3NPejdyZ3dJNGNIU0tYQVM4WENSMlpSM1JodFVWcUxhbVlZUk5CYjlxY1FFNTdfeDFKS1dES3ZkU2RHX2VvWGJCV2w0UTVfRHk4aEhPX292OGc0eVZnMzlHeHJIcm1xRldVVjlqOU1mRUlndFZOSFhxUXFmanktVE1MS0JvdGd5bTU1VWRPRFdNWEJvT1pGLWdya1NOSS1NTlpIRTEtYkRTZ3M4bXAwOVJsZk5nSw?oc=5",
-  "date": "2026-11-17T11:00:44.000Z",
-  "publisher": "Moneylife",
-  "source": "portco:capillary-technologies",
-  "official": false,
-  "firstSeen": "2026-11-17T23:37:00Z",
-  "portco": "capillary-technologies"
- },
- {
-  "id": "912cb9753fe3",
-  "firm": "peak-xv",
   "title": "Capillary Technologies: Can Acquired Clients Deliver the Next Leg of Profitable Growth?",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdmVWQWx0U1Y1UHlQMjJqcUhFT3NPejdyZ3dJNGNIU0tYQVM4WENSMlpSM1JodFVWcUxhbVlZUk5CYjlxY1FFNTdfeDFKS1dES3ZkU2RHX2VvWGJCV2w0UTVfRHk4aEhPX292OGc0eVZnMzlHeHJIcm1xRldVVjlqOU1mRUlndFZOSFhxUXFmanktVE1MS0JvdGd5bTU1VWRPRFdNWEJvT1pGLWdya1NOSS1NTlpIRTEtYkRTZ3M4bXAwOVJsZk5nSw?oc=5",
   "date": "2026-11-17T11:00:44.000Z",
@@ -64386,18 +64855,6 @@
   "portco": "ifs"
  },
  {
-  "id": "e8cf7ce70c94",
-  "firm": "macquarie-capital",
-  "title": "Brennan’s Centra among national awards finalists",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNODJJRHRnc1F2eFp2OEZlZHByRzlaeHkzMF9CX3ZOVnhGbnRkZkhHU0VzWkhJWGY5dlBYYVNDOEhfN0x6UUhCckdlODRxRm42RmM1MW1RdWlaV0VmbEc4UjllQUg3THBsRzg4VG5IbWEyTVRXRk12bHhiTTk4QVJOTg?oc=5",
-  "date": "2026-11-12T14:05:06.000Z",
-  "publisher": "Roscommon People",
-  "source": "portco:brennan",
-  "official": false,
-  "firstSeen": "2026-11-12T23:39:26.914Z",
-  "portco": "brennan"
- },
- {
   "id": "3964941cea7f",
   "firm": "tpg",
   "title": "Velotic’s Kepware Recognized as an Industrial Connectivity Leader by QKS Group and Frost & Sullivan",
@@ -64468,18 +64925,6 @@
   "official": false,
   "firstSeen": "2026-11-12T23:39:26.914Z",
   "portco": "orion-advisor-solutions"
- },
- {
-  "id": "484ee2951913",
-  "firm": "macquarie-capital",
-  "title": "State Rep. Brennan joins mission to bring 53 ambulances to Ukraine",
-  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYTNSVXd3ZXdjUndQQlVFWTV2UmZQSmREOGNIRWJoTjFIMWYwcXpRQUlLVnlrY1NCdl9nbHZua0RrTm52SU1QeVZmSS1JamFZNFRhNlE4eWY4UDljWDkzNmVPYUFIRm5RSVRtOEdOb3pRMmZOMklaM2cxTDBDczFFUEdpMC03MkxJdWNiNkU5YUdFaHZIZlZqa2U3TFJiaHRGN3BhaENSLWwwOUk1RGhYc1hsRlRSdDRUdHJCeTIwZTFiNHM5QWpV?oc=5",
-  "date": "2026-11-12T13:15:00.000Z",
-  "publisher": "Cleveland.com",
-  "source": "portco:brennan",
-  "official": false,
-  "firstSeen": "2026-11-12T23:39:26.914Z",
-  "portco": "brennan"
  },
  {
   "id": "105cbf914791",
@@ -64708,18 +65153,6 @@
   "official": false,
   "firstSeen": "2026-11-12T23:39:26.914Z",
   "portco": "jobkorea"
- },
- {
-  "id": "720333c99698",
-  "firm": "warburg-pincus",
-  "title": "Software Improves Capillary Refill Time Measurement Reproducibility in Critically Ill Patients",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ05qaG9wd1BmUlFvZDU4bHcxUG5ySmJ6RGJVMzQ4RVhicm5ILXZCY0dxNkJKMTRiN1cxZHhSbDZsa2lOZ2FvT3hRYktWQjNnaW56bmRwYmt1cVFFam5FVmladHRPTEZadGhKVmFWRkRjSW1TYzRyVVhVa2Y4eDRlSjRqLVlRVkxVb3QwbzZoMzl2Vm9zNW9xY0tMTjcxd242MWI0QnZWcnZJV0Q1TWpReVpJeGJHeHByUTRZ?oc=5",
-  "date": "2026-11-12T02:37:55.000Z",
-  "publisher": "Bioengineer.org",
-  "source": "portco:capillary-technologies",
-  "official": false,
-  "firstSeen": "2026-11-12T23:39:26.914Z",
-  "portco": "capillary-technologies"
  },
  {
   "id": "dbe12d4163a9",
@@ -66546,18 +66979,6 @@
   "portco": "canva"
  },
  {
-  "id": "343d5ba97968",
-  "firm": "peak-xv",
-  "title": "Quick Heal Technologies Limited (QUICKHEAL.NS) Seasonal returns chart - Yahoo Finance",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SUDBQRE9fZUZmc3FSMzRNbXJqTERvVThtcmJkX194aUZFQkhGSU1jbFhqNHhMcEI0YTh0Q2tVMGNQTXhvT1VPXzRVV29wZjNyRmFSYnRhVWplX1dseHpHZFdIWmtaZlIycjl2TA?oc=5",
-  "date": "2026-11-04T13:58:05.000Z",
-  "publisher": "Yahoo Finance Singapore",
-  "source": "portco:quick-heal",
-  "official": false,
-  "firstSeen": "2026-11-05T23:37:14Z",
-  "portco": "quick-heal"
- },
- {
   "id": "f09f25d0cff6",
   "firm": "eqt",
   "title": "Ohio Voters Back Data Center Limits and Reject EdgeConneX Agreement",
@@ -67314,18 +67735,6 @@
   "portco": "la-trobe-financial"
  },
  {
-  "id": "a9fd2a55b9e0",
-  "firm": "eqt",
-  "title": "【Flash | Jinmei Starts High-Purity Indium Refining to Support AXT’s Expansion】",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR3FOZG1aVTNDVmZHZF8zbElqM09PSUhyZDlsR0ZRckgydGVjam5ZZnR6V1hSeUVDeXFqTTFxWjdMdzNpakdTbTJHMVlYTzhxRlRicmcyUHhiSEpqNF92elF3ZGVXaHljdnJuVDJfbll4X0dYeFhuUHlwYWFQRmNoN21TcGxvZzZEOXYwSjFtMm91bWp4ek5ma1JXMlg3V2hZNXJMblhEZ09ZU241cHEtRkw0SDVVMFB6REE?oc=5",
-  "date": "2026-11-02T06:40:00.000Z",
-  "publisher": "Shanghai Metals Market",
-  "source": "portco:indium",
-  "official": false,
-  "firstSeen": "2026-11-02T23:38:36.994Z",
-  "portco": "indium"
- },
- {
   "id": "93a800e5038d",
   "firm": "warburg-pincus",
   "title": "MTN MoMo revenue jumps 102.2% as wallet balances hit N43.8 billion",
@@ -67372,18 +67781,6 @@
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z",
   "portco": "groww"
- },
- {
-  "id": "14bdf4d1a9c4",
-  "firm": "eqt",
-  "title": "Sagility Ltd Sees Sharp Open Interest Surge Amid Price Weakness",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbDJZcS15Vzl0bmdMNFMwYmYtZ3dBdHNadjNGT0NwV3d4VzFYeXZDMUtTSGRfa1JHb2EzNDB3S2ZzSWlBdndsRjFCVU5Wa1hqa3FhMmlIOG42U3VqU3JOakdubmF5cWdUMDdtbUZTck1xRFRzTGlSUHd1LTFweUJzWkNsendNeVlGQkl3Qk1kTnpqQ1VuUlNhMi1QMnJFNFdMeUQ2QmdNZUhkUmpwZ2R2Z0xwMk5wRmN2U1hUcmN3?oc=5",
-  "date": "2026-11-01T06:31:12.000Z",
-  "publisher": "MarketsMojo",
-  "source": "portco:sagility",
-  "official": false,
-  "firstSeen": "2026-11-01T23:38:18.779Z",
-  "portco": "sagility"
  },
  {
   "id": "927d37708028",
@@ -67560,18 +67957,6 @@
   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUS15MnFOa1dCcVFBRmRROE1CV21lM1NDT2lwbmdmcjdsTEZCanRIWEtHX3RhdXFRUGdKdExDLWpKbmFGTXRQazJsUlJHejdIRERmNkxfUGhTNTRhRV91b1Z5c1RTR2ZfbmpkSkwwRm1LS3NFRzRRemxsb1BlVnFfY0g1dzl2czI5VDU5eGFhTEEtZ3M?oc=5",
   "date": "2026-10-30T06:09:08.000Z",
   "publisher": "grafa.com",
-  "source": "portco:myob",
-  "official": false,
-  "firstSeen": "2026-10-30T23:38:31.089Z",
-  "portco": "myob"
- },
- {
-  "id": "0b15cf4e981f",
-  "firm": "kkr",
-  "title": "Why Has Butn (ASX:BTN) Received Multiple Non-Binding Offers Alongside Its MYOB Extension?",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQnlQR0dFeVV4RnZITWJFUm83Tkowcm5VSzF1WjV0LVdMcmJha2VwZjBtSWZDR3ZBdlNRS09pYloxS05pa2FtMnVwTE1aWEZNTUZvOGJSTENET3lGV3plaG5NVERQN1N4RmhXS2VhM005amZsTWlGS3diN1JSZVBtT205aXA3aXNVV29CYzg2dWtmU3N2b0U0Z3EtVzFHUzhsakNpVmFoeDlDRTREUkpaUzhJTldHSVVOWEY1Ti1pb25qWnhvZDRmV2JB?oc=5",
-  "date": "2026-10-30T04:53:00.000Z",
-  "publisher": "Kalkine Media",
   "source": "portco:myob",
   "official": false,
   "firstSeen": "2026-10-30T23:38:31.089Z",
@@ -67948,6 +68333,18 @@
   "official": false,
   "firstSeen": "2026-12-11T23:36:35Z",
   "portco": "la-trobe-financial"
+ },
+ {
+  "id": "8a4e75fcca2f",
+  "firm": "warburg-pincus",
+  "title": "Rappler. . Will GCash remove its P10 transfer fee? What the e-wallet giant says WATCH: GCash parent Mynt's head of investor relations, Jep Tang, responds to Rappler's questions on whether the e-wallet's P10 transfer fee could affect its competitiveness. On October 20, after Mynt’s historic IPO, Tang says bank transfers are not among GCash's biggest revenue sources, but discussions with the Bangko Sentral ng Pilipinas (BSP) over the fees are still ongoing on what the right fee level should be. | via Lance Yu/Rappler Read: https://www.rappler.com/business/gcash-transfer-fee-stay/",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOajVwTjRORUc4U2pYd0NGNGl5T0lfNDlETUx6Sk42T0I0QVMtS2kzNEdyRnpaWk92M05hRmtlajBUVm1GZFgxdFlDZFFiQ2xEdXBrWWo5M0J4QjZQTm1Bc05PdXdRVW1lcmtKUVhOMHp4RWJDNl8zcW1RWHdwclpxRE5ReWViNEhtdjJYUklqT01LbUVuWTVVSEtPRkpPMU9adnJJUllZVzNXMjAwUGZ1Q2pDQ2g1Zi1oVnY1QXBGWEx4aWFMYnJXcS1wUHpVYmkyeWJDeTA4eFlIUQ?oc=5",
+  "date": "2026-10-28T07:00:00.000Z",
+  "publisher": "Facebook",
+  "source": "portco:gcash",
+  "official": false,
+  "firstSeen": "2026-12-15T23:36:28Z",
+  "portco": "gcash"
  },
  {
   "id": "3a89d7685e95",
@@ -69340,18 +69737,6 @@
   "official": false,
   "firstSeen": "2026-11-05T23:37:14Z",
   "portco": "digit-insurance"
- },
- {
-  "id": "ddb8d97049bf",
-  "firm": "warburg-pincus",
-  "title": "DSWD brings UPLIFT financial aid straight to GCash wallets to help households absorb rising living costs",
-  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcG53NzVXT3ZWa1FEMGY5TnRCOGd1SE03RGxEa1lpRTE1ZGtCS1MtdTdRb2UydlhfaDRRN0FTT3ItUU0wZU50cWx4WGs0ZGt1Y0lENXFqMnVlNjNqNjVZQVM4dWNOV05sNmFTV0tqd01HVU5TNk5qZWI5Y0JZWkFlc0JNS1dwSmZyX0YtRlpfa0xTbGhHTXNobGMwNzNickIxZlBMRmZIODlvSXZJWVM0NS1GM1FReHZ0d2tRWmFQYXpKek9nTU5iV1Z2eDB0bHUxb0ZXV2VWNNIB5AFBVV95cUxPbU9KbXdab2ZyOW83aXo1elBkWkFXemJCWjRWUDRlVTZIbkNlMjIxRkZxbVV4X0xvcE8xaUFPeXNCbjVWWlJuMVFWQUttOUxDZHBUcHRCZHBBS0FTS1cwTWpZcU1iNzJkbTJaZ2JTODhkQmxVZGg1bmx3UkNLLXBxVTc2V0dyXzFRajNVcjJDcjVSdHpxZ3BTeDN3V2xNemtfUXJqNTNKNk5RSXg4WDcwOEpPNWpCc3dXenpvZ1JLaFljMVNRVHdSakFMX2w2UVJpNE1CbE5qa083VXAzUTdTUjczX2c?oc=5",
-  "date": "2026-10-15T06:50:13.000Z",
-  "publisher": "SunStar Publishing Inc.",
-  "source": "portco:gcash",
-  "official": false,
-  "firstSeen": "2026-10-15T23:37:51.023Z",
-  "portco": "gcash"
  },
  {
   "id": "20e42963eb8b",
