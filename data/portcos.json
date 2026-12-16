@@ -1828,6 +1828,12 @@
   "summary": "30,000-person IT services firm (BFSI, healthcare, telecom) with delivery concentrated in India and Sri Lanka; BPEA took it private from Nasdaq in 2021 and EQT is now preparing a US$1bn+ India IPO with Citi, JPMorgan and Morgan Stanley.",
   "signals": [
    {
+    "date": "2026-12-15",
+    "publisher": "Inshorts (citing Mint)",
+    "title": "US-based IT firm Virtusa plans India IPO at ₹64,000 cr valuation",
+    "url": "https://inshorts.com/en/news/us-based-it-firm-virtusa-plans-india-ipo-at--64-000-cr-valuation-1797334254745"
+   },
+   {
     "date": "2026-09-30",
     "publisher": "Mint",
     "title": "Virtusa seeks India banks for billion-dollar IPO",
@@ -1841,7 +1847,7 @@
    }
   ],
   "exit": {
-   "note": "Mint, 30 Sep 2026: adding domestic banks to IPO syndicate (Citi, Morgan Stanley, JPMorgan named in April); $1bn+ raise at ~$7bn; no DRHP filed yet, listing late 2026/2027",
+   "note": "Mint via Inshorts, 15 Dec 2026: Kotak picked to lead India IPO (Citi, JPMorgan, Morgan Stanley also on), ~$7bn valuation, listing targeted for 2027; no DRHP filed yet.",
    "status": "process"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
@@ -6346,6 +6352,12 @@
   "summary": "Mumbai-based tech-led NBFC (InCred Financial Services) lending to consumers, students and SMEs; KKR became a major shareholder in 2022 when KKR India Financial Services merged into InCred. InCred Holdings filed its updated DRHP with SEBI on 6 May 2026 for a Rs 1,250 cr fresh issue plus an offer for sale in which KKR India Financial Investments is the largest seller (up to 4 crore shares).",
   "signals": [
    {
+    "date": "2026-12-16",
+    "publisher": "Business Standard",
+    "title": "InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price",
+    "url": "https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html"
+   },
+   {
     "date": "2026-12-11",
     "publisher": "Inc42",
     "title": "InCred IPO Subscribed 1.12X On Final Day So Far, QIBs Lead Demand",
@@ -6374,17 +6386,11 @@
     "publisher": "Entrepreneur India",
     "title": "InCred Holdings Files UDRHP with SEBI for INR 1,250 Cr IPO",
     "url": "https://india.entrepreneur.com/business-news/incred-holdings-files-udrhp-with-sebi-for-inr-1250-cr-ipo"
-   },
-   {
-    "date": "2026-05-07",
-    "publisher": "exchange4media",
-    "title": "InCred Holdings files DRHP for IPO",
-    "url": "https://www.exchange4media.com/industry-briefing-news/incred-holdings-files-drhp-for-ipo-154463.html"
    }
   ],
   "exit": {
-   "note": "Inc42 / Investorgain, 11 Dec 2026: IPO closed 11 Dec, ~4.5x subscribed at close (QIB ~13x, retail ~0.9x); allotment 14 Dec, listing tentatively 16 Dec; KKR India largest OFS seller.",
-   "status": "process"
+   "note": "Business Standard, 16 Dec 2026: listed on NSE/BSE at ~0.2-0.8% below the ₹130 issue price; KKR India sold in the OFS and still holds.",
+   "status": "listed"
   },
   "firstSeen": "2026-10-26T11:44:27Z"
  },

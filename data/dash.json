@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15T23:36:28Z",
+ "at": "2026-12-16T23:36:37Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,10 +83,22 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17466,
- "candidates": 332,
+ "archived": 17562,
+ "candidates": 335,
  "fromSignals": 33,
  "boltons": [
+  {
+   "n": 2,
+   "date": "2026-12-15",
+   "month": "2026-12",
+   "firm": "eqt",
+   "portco": "virtusa",
+   "buyer": "Virtusa",
+   "title": "Virtusa buys P&C insurtech Yovant to deepen AI push",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHg1bTNyd1RPUDVIeEZGWWxDeUU1Y21KT3FUaTdhdjdNcFpBU1FtNDZuTVRXTU1DNHgzOVhXcHgzSTBZM0w1bkZ4VVNIMUNwWkNUNlhEXzBOYzdlcTBUc09KaGQxMkNLcGpCalFGVDZ4TmRlX2wwbzJTZkRPeDhHTThHYl9HQTF0Uno5cF9n?oc=5",
+   "publisher": "Dealroom",
+   "stage": "signed"
+  },
   {
    "n": 2,
    "date": "2026-12-10",
@@ -1284,7 +1296,7 @@
    "stage": "signed"
   },
   {
-   "n": 1,
+   "n": 2,
    "date": "2025-11-19",
    "month": "2025-11",
    "firm": "navis",
