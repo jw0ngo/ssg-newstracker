@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Thu 17 Dec, 07:50 SGT
-49 new stories since the last publish, 2 hot.
+SSG Newstracker · Morning Brief · AI & Tech · Fri 18 Dec, 07:46 SGT
+33 new stories since the last publish.
 
-1. [HOT 74] $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion
-   Targets · SecurityWeek · 16 Dec
-   Why: Funding raised a round in Southeast Asia ($1 Billion) in AI: a future target, priced today.
+1. [WARM 60] Temasek, GIC back $4B Databricks funding at $236B valuation
+   Platforms · TNGlobal · 17 Dec · 2 outlets
+   Why: Temasek GIC raised a round in Southeast Asia ($4B): a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxNeUNfWnlKSURYaGhaTnUtb0lvZkQxUVpyMWdFMHpjT2dnd1I3c21UMnJJTEVfWUx2TXgyWlE2TktTaUdQLVVSbE1HSl9BbEd1UFBtSW40V29WcGQzUnFRbllBNTZfU3lOckEzNm1VS1E0OVVlVnZBQV9XMjJkTHNLS3hwQnItQUx4TmFfWFpxa3FRZFRUZXVF?oc=5
 
-2. [HOT 72] Asia buyout investors prioritise adaptability as volatile conditions continue
-   Sponsors · Mergermarket · 16 Dec
-   Why: An acquisition involving a company in India or ANZ ($1bn) in AI: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://ionanalytics.com/insights/mergermarket/asia-buyout-investors-prioritise-adaptability-as-volatile-conditions-continue-2027-preview/
-
-3. [WARM 59] Databricks Valued at ¥38.3 Trillion, Raises ¥650 Billion to Strengthen AI Agent Platform
-   Targets · BigGo Finance · 17 Dec
-   Why: Strengthen raised a round in North Asia (¥38.3 Trillion) in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE5jbmtaMkhyWFZ4UjJEQVl2QzZUNDBRZEsyWm04Tm5nZmxLc1pzdWVJR1dvSm5HNDBmX2E1a3E0VmpjNDFlM0RDQ3RHV3M5dXQ4X1Fwd1JwREpCYnhEU21XRndfZEw0RVZRMDlmRGw3Ul9TT0NvYVE?oc=5
-
-4. [WARM 55] Accenture completes ¥108.1B tender offer for Japan's GSX
-   M&A · Investing.com · 16 Dec
-   Why: GSX raised a round in North Asia (¥108.1B) in cybersecurity: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://www.investing.com/news/company-news/accenture-completes-1081b-tender-offer-for-japans-gsx-93CH-5088887
-
-5. [WARM 54] Anthropic in talks to buy $17 billion in Nvidia chips
-   M&A · Yahoo Finance · 17 Dec · 4 outlets
-   Why: A sale process or bid talks involving Anthropic ($17 billion): an asset in play in a sector SSG diligences.
+2. [WARM 58] Blue Owl explores sale of struggling software business Pluralsight
+   Targets · Private Equity Wire · 17 Dec
+   Why: A sale process or bid talks involving Blue Owl in software: an asset in play in a sector SSG diligences.
    Call: Map which sponsors are natural buyers and get the tech view ready before they call.
-   https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxNSVFaV3p6eGF2dDZ1LUdxc3dPbUljVkx1U3g2WHg4RmF4VEVraHhxNTlieFVtQ0dRT3h0bWpzeGxqNGd4OExEUGhOQU1IRWV2T2hFUzI3NTlOelR5T2JISkZrdDlhMUtTU2VzS2NPMDFkWDB1eUlVZWVpQVpJS1BoLVdOVWdLdVRpaVRmWGFRcGVKU3d0dU05VGU5RkU0aS1na3Y4?oc=5
 
-6. [WARM 54] Indian healthtech firm GenWorks raises $7m in equity round
-   Targets · Tech in Asia · 16 Dec
-   Why: GenWorks raised a round in India or ANZ ($7m) in health IT: a future target, priced today.
+3. [WARM 54] TISI launches ¥46.5bn tender offer to take payments and security software firm Intelligent Wave private
+   M&A · M&A Online · 15 Dec
+   Why: TISI raised a round in North Asia (¥46.5bn) in software: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnNtMnl2cWlpanktck1HQjVJSWJPd1ktRGpSOWxQa05YSDJ3SE0taW1kSm9XaWl1QURBVEF0SC1SZHU3M3JMbmJUU3RuaFZWMUlScWtIcGVnUllDX0xtTE5jMlIxYXE0ZmJiSzBEYjRSemdDUGRCT1JZTUg0djJxc1ZfX1VOVkE?oc=5
+   https://maonline.jp/news/20261215m
 
-7. [WARM 50] Ramp's valuation nearly doubles in six months with $3B raise
-   Targets · TechCrunch · 16 Dec
-   Why: Ramp raised a round ($3B) in fintech: a future target, priced today.
+4. [WARM 44] Mistral takes aim at China’s open AI dominance with two new models
+   Platforms · TechCrunch · 18 Dec
+   Why: Mistral shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5
+
+5. [WARM 44] Fibe IPO Subscribed 33% on Day 2 While Retail Bids Stay Thin
+   IPOs · Journal Arta · 11 Dec
+   Why: Fibe has filed to list in India or ANZ (₹1,419 crore).
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://journalarta.com/en/2026/12/11/fibe-ipo-subscribed-33-percent-day-two-qib/
+
+6. [WARM 43] Interact Software agrees to acquire Haiilo to create a $100M CARR global intranet and employee experience leader
+   M&A · Interact Software · 17 Dec · 2 outlets
+   Why: An acquisition involving Interact Software ($100M) in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://www.interactsoftware.com/news/interact-software-agrees-to-acquire-haiilo/
+
+7. [WARM 42] Databricks Secures $4 Billion Funding at $236 Billion Valuation to Drive Enterprise AI Agents
+   Platforms · FF News · 18 Dec
+   Why: Drive Enterprise raised a round ($4 Billion) in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGZJTDcta2JMZ1hyZ3diemtSMTE3czRUY1JJdGVrZk9WM2VGX3hJUFZsc2RVaUNwSzdReFduRDhudDlvY0dLeFp5SmwteEZ3dkc3ZzZMcEVkVFNnSmRJWGdDUC0yc2RzV3lSUjE3T3hzZ0RnR2RRUzk1cXNoRERIVQ?oc=5
 
-8. [WARM 50] Former Peak XV partners launch Mettle Capital with $335 Mn fund
-   Sponsors · Entrackr · 15 Dec
-   Why: Former Peak XV shipped a platform move: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every target in the pipeline.
-   https://entrackr.com/news/former-peak-xv-partners-launch-mettle-capital-with-335-mn-fund-12913257
+8. [WARM 42] Databricks raises USD $4bn as AI push lifts valuation
+   Platforms · IT Brief Asia · 17 Dec · 2 outlets
+   Why: Databricks raised a round ($4bn) in AI: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMihgFBVV95cUxPUElJOTVsWFNhRmFUOWVaeHJHOFRKMl9Cb3BjYnk1a0JJZkJhUHI2SVZvSTk3SjNaUlNoMlR5TWsxQUZXOXlZem9wUXhzMlF6WWNfaElUV0wzcWE5LXVjMmJJYS1JYUFvUEZTOV9raEowbmJaM0dkOXVPcGdJNUItLXNKLTBUZw?oc=5
 
-9. [WARM 49] Cognition acquires Zellic, its second cyber acquisition in as many months
-   M&A · TechCrunch · 16 Dec
-   Why: An acquisition involving Cognition ($78bn) in AI: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/
+9. [WARM 42] Databricks raises USD $4 billion in AI expansion push
+   Targets · IT Brief Australia · 17 Dec · 2 outlets
+   Why: Databricks raised a round ($4 billion) in AI: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYTBoUjZRcXpzWm8yRnFSQjhOQVNDSkVjQWFLRVhrUmptbmpWd3Nhd0s3ZVJlNUt5QzU2Nnptb1kzYlFQUzhNZ080cWdiWmxWYnNMSGZnaEFvbTVoTUY1c3Ntd0ZOZDNqYlVuVEJscUd6NFdWVWluSHN6Y2RkU0FFa1F2ZF9LOFFG?oc=5
 
-10. [WARM 48] Informatica Launches India Point of Delivery on AWS, Bringing Enterprise-Grade, AI-Ready Data Management to Indian Enterprises
-   Platforms · Salesforce · 16 Dec
-   Why: Informatica shipped a platform move in data and analytics: it changes what a target in that stack is worth.
-   Call: Fold it into the tech view on every data and analytics target in the pipeline.
-   https://news.google.com/rss/articles/CBMioAFBVV95cUxPSFBDV1BkeVhWV1FUekg1YXdJTVdsN1ZKZU51SktoNVFYdThiLW5WZHRhajd4SDR1cGk0dTB1QzdGOGhIaDQ0MmExSGtHX055ZmkzcWpndEFrVEZJYVFTYWh0U252cVdhZTFpcXBKdUVDTnVsbmVyNWNTVFZzOHdCWlE1ckNzOXdaeFZHZF9PN0Nxb0Y3Q1UtejM4QkRpWTE4?oc=5
+10. [WARM 40] Progress Software (NASDAQ:PRGS) Releases FY 2026 Earnings Guidance
+   IPOs · MarketBeat · 17 Dec
+   Why: Progress reported numbers: the public comp for the sector moved.
+   Call: Update the comps set before the next pitch.
+   https://www.marketbeat.com/instant-alerts/guidance-progress-software-nasdaq-prgs-releases-fy-2026-earnings-guidance-2026-12-17/
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
