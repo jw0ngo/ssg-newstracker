@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · PE Clients · Thu 17 Dec, 07:36 SGT
-14 new stories since the last publish, 4 hot.
+SSG Newstracker · Morning Brief · PE Clients · Fri 18 Dec, 07:36 SGT
+23 new stories since the last publish, 3 hot.
 
-1. [HOT 74] EQT-owned Virtusa eyes $7 billion valuation for India IPO in 2027
-   EQT · varindia · 16 Dec · 2 outlets
-   Why: EQT is preparing a listing of Virtusa in India or ANZ ($7 billion) after 5y 10m, in the exit window: pre-IPO tech VDD and the equity story get scoped now.
-   Call: Call the EQT portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
-   https://news.google.com/rss/articles/CBMimgFBVV95cUxOLWx0bjFvdTlxYWE1d01IeGlwd0NjQ2hITWpHQUo4cFhONkJ4YzFzd3BGeHNVT29qWHdjZGg0Szl6RU9HZkw5Wml2aEZuR0VaYWdJZDk3aGdWcU5GZ3FzWGdvVTlOWDEzbXBqa0doWkJpMEJPaDFMZ1BHUDdNR2R1a292anIzVVlmOXJ1eGNvSDVzVEYwZlRTYkZn?oc=5
+1. [HOT 74] South Korea's KakaoBank to Acquire Masten Capital for approximately $17.9 Million, Launching Installment Finance Subsidiary Next Year
+   TPG · BigGo Finance · 17 Dec
+   Why: KakaoBank, a TPG portfolio company, is buying South in North Asia ($17.9 Million): the integration plan is the open question.
+   Call: Call the TPG deal team covering KakaoBank: stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMidkFVX3lxTE5sMFI4c1g2WjZudnVPUW9pcmFmMjFUUmw1ZmlYbDJxc0RZbU1tMWt6MG9teVFhQmFaUWN6ejdaR2V4TVFSakVsZWZyOTAtTkNfamxYZElUS1BVbjA1M1VMVjdZVmNYcG5vdHNZQ1R3TVpyMnBwdkE?oc=5
 
-2. [HOT 71] Investors in S.Korea’s top taxi-hailing app scramble for exit as TPG steps up pressure on Kakao
-   TPG · KED Global · 17 Dec
-   Why: TPG has agreed to sell S.Korea in North Asia after 9y 6m, in the exit window: VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMic0FVX3lxTE9ldmtvWGNSYTVCVFF3ZzR6blQ4dk5DTDQyWUdLTVh2Z0pXd21iTlQwcWpjcDZvRGNjVEFsTDh4Uk5pbVdQWjQ5dGxCTEs5SlFMZzJ2NTJ6elI2Q2VuZUZncTgxdXVranNVM2lIY08yWWhxZEU?oc=5
+2. [HOT 69] Japan, Australia drive Asia PE revival with surge in take-private deals
+   EQT · Reuters · 16 Dec
+   Why: A portfolio company, a EQT portfolio company, is buying a target in India or ANZ ($52.6bn): the integration plan is the open question.
+   Call: Call the EQT deal team covering A portfolio company: stack consolidation, data migration and product overlap.
+   https://kelo.com/2026/12/16/japan-australia-drive-asia-pe-revival-with-surge-in-take-private-deals/
 
-3. [HOT 66] Dan's the man for KKR! A huge INR 9 Cr bid for Dan Lawrence
-   KKR · IPL · 16 Dec
-   Why: KKR is reported to be moving on Dan in India or ANZ (INR 9 Cr): a buy-side tech DD is being scoped now.
-   Call: Call the KKR India or ANZ deal team today and offer to scope the buy-side tech DD before advisers are set.
-   https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlJSZm9OQXROdTZ6cWFnN1BkdWJXSjJpYmJQdmJxdE5KM0pWYkptaVh3WVdWNk1tYUN2ZFBQN25XM2ZSUVlzRngtV0otb3JWcXZUV0NyWldsc0d1NDlYMWQ3VjJxdE9VVjFFcXU2QTJaWldCcTRyOGtBRDR5Z2lUbmpDVlh4blI1X3BXV1hmS1E5YWZZOUhIdlhiZ1Y?oc=5
-
-4. [HOT 66] Goldman Sachs, Societe Generale buy Meesho shares worth INR 1,865 crore as Peak XV, Elevation Capital sell stake
-   Peak XV Partners · PropNewsTime · 16 Dec
-   Why: Peak XV Partners has agreed to sell Meesho in India or ANZ (INR 1,865 crore) after 8y 6m, in the exit window: VDD is spent; the buyer owns integration and Peak XV Partners has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the Peak XV Partners team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU19ERW04UzNfSzZxY2E2QUVnV3F6WWgtZF9wQnlPTXVxTHlCNjFid0QzcWxqMkJFVmprWkwwdkJzbDN1NkVnLVZ1enNERVV0eWg5bXZqNlpwUGoyejJCdG1aUHpkd0RGT094OVRseXhpRko0TjhnMHNiT3Z0QmhacnVxeTZtSjFqUm9vZzhjdmpkc0NUekZXcXZmSDFEOXEyd1k0SWZVN2VfXzUyN2Zzd3RkRHJnazNnRktfazZpOXNjRUxJN0RzdndzQ20tX1ZpQ01sZGhsandmaEtzSFQ3X25Id2Iwd2dreDFvdUVJdFBnYWNQ?oc=5
-
-5. [WARM 63] InCred Holdings debuts on a tepid note; lists at 0.8% discount to IPO price
-   KKR · Business Standard · 16 Dec · 2 outlets
-   Why: KKR is preparing a listing of InCred in India or ANZ (₹1,494 cr) after 4y 6m, in the exit window: pre-IPO tech VDD and the equity story get scoped now.
-   Call: Call the KKR portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
-   https://www.business-standard.com/markets/news/incred-holdings-debuts-on-a-tepid-note-lists-at-0-8-discount-to-ipo-price-126121600258_1.html
-
-6. [WARM 63] KKR said to weigh selling stake in US$1 billion Asian school chain
-   KKR · The Business Times · 15 Dec
-   Why: KKR is preparing to sell a target in Asia (US$1 billion): sell-side tech VDD gets scoped before banks are picked.
-   Call: Call the KKR portfolio team this week and pitch the sell-side tech VDD.
-   https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUU0S0xLU3IwNGFxcEVXLVB0RjVuLUU2b2RjRVNPNV85QnM4bTA0WWpvR2JlWkxfUXVQcEk1b0RmSnlBLTU5eThHZVh2SkJ3ZlhFOXNIRkhERzJndFRiYi1uU1JkeTNhNjNSUTdPNG1ZcTNxa01Lbjgta3pVWkxqcnlGOTBqZG13c2RJbHJQeXFwOFlGRDNldHRRYW9SUFlLMTBtSjdsVUlqMmEyRll0Mkl3?oc=5
-
-7. [WARM 60] LIVE! IPL 2027 Auction: Ben Stokes Sold To KKR For Rs 14 crore
-   KKR · Rediff.com · 17 Dec
-   Why: KKR is in a live process for IPL in India or ANZ (Rs 14 crore): bids are moving and the diligence window is open.
-   Call: Call the KKR India or ANZ deal team now: confirmatory tech DD, and a red-flag view on the stack if they are not yet in exclusivity.
-   https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaDRvUk1hNFZ5QjBLRmFmUmtUTGJJXzN4Zm0tWkRwVzBuUWhMNGQwRXBuZ2kyQjR2SkM2NzlZeEhReFNCZDRTTkRMQjVBSmlsdDVMY0JlT1QwVm1lZXhBcnhkZ1hFMTFHVTg2U3hPUVIyLWFwZnhRTlFkZUVreTJoSTItSVlHTEU2Y3RoWU1hMVhHRFkteHZHckJvdWFVNFZKSDVrRFlhWkJBZWZhVzNiSGh2LWR5dFFUQWNjUHd2elBwV2JsOTZDd1ktSzhpeDFVc1VsWHlTRkJNZGFGQlpHWQ?oc=5
-
-8. [WARM 59] Steadfast Group (ASX:SDF) Acquisition by KKR-Backed Starboard BidCo Enters Final Stage
-   KKR · Kalkine · 16 Dec
-   Why: A portfolio company, a KKR portfolio company, is buying Steadfast in India or ANZ: the integration plan is the open question.
-   Call: Call the KKR deal team covering A portfolio company: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMivgFBVV95cUxOTGR3cC1fM3RqR3hGMDZhMWw0eFEwUFdTWlVaSnBuOU5PUlo1azM4NmpyVm93TXRFWkNDZ2E1ek8wdVo5eFRoNnFQektjVDJVaWFjUUZqeUVxTXd2a2MwTEtVMlpUNVNzLThmVXNMeVpUT1VubWh6eEVpYW9aeWMwOFY3UTlCRG53NEpCX0NlM3l1d2l4OEZSbkY1Wmo4X3drN2FLdk5oRnRvR21BV2ZjWEF1TWJkYzFES0ZfOU9R?oc=5
-
-9. [WARM 57] Virtusa Acquires Insurtech Firm Yovant To Accelerate AI Native Transformations In Property & Casualty Insurance
-   EQT · Pulse 2.0 · 17 Dec
-   Why: Virtusa, a EQT portfolio company, is buying Insurtech: the integration plan is the open question.
-   Call: Call the EQT deal team covering Virtusa: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMiyAFBVV95cUxON2JxVmNybmZ2aFZtek8zWG5TRlpDTVdBaUFMWHN1ZW9SWFBZR05icm1FUHJIbjJiNFE2R2RIX0MtcklaSDdMOXRqSTlvNEd6RmxoSEZUVVczNDlYWXYwcTBaYkdfc1VZSi1PTy1aU3F4SDdfNE1DWGcxLUJyRnFRb1ZZMkhYWWVrWXllOTVOWEJUSk8yYUtRNDBBZDQ4eEQ1ejlGRHplV2Z0RzBnaGpwY3VTWklWQkp4QWhjZ0ZXRnpQWW9EeWZTaQ?oc=5
-
-10. [WARM 57] Fibe IPO: TPG Pockets ₹210 Cr, Chiratae Fetches 10.1X Returns
-   TPG · Inc42 · 16 Dec
-   Why: TPG is preparing a listing of Pockets Chiratae Fetches in India or ANZ (₹210 Cr): pre-IPO tech VDD and the equity story get scoped now.
+3. [HOT 65] TPG-backed Social Worth Technologies falls in India trading debut after $153.4 million IPO
+   TPG · marketscreener.com · 17 Dec
+   Why: TPG is preparing a listing of Social in India or ANZ ($153.4 million): pre-IPO tech VDD and the equity story get scoped now.
    Call: Call the TPG portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
-   https://news.google.com/rss/articles/CBMilgFBVV95cUxNSjc4ZXJ4SHhGS3hhRmRXSUE3ckpBYnV4YmxZV0pjcmFlVVp2V3RNd2tQaWhBWERiUUlsWnRfT0FTbVlVc0R0cE5YRGlkZ1VVMlVaeE4zQ2pjVjlRN2Q0SVpabHQzenZ6aUg1eERnTDhmcUFoV0VnNEdvQjcxa0VZX0Vwd2VLVlJlZko3Y1M3eXEzZ1VIQkE?oc=5
+   https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMFF5SnRvTnIwekZuRnU0T3NoWU1fVmY2ZXY5TEhrdGlaZng0ZUtGWl9fRUZvSzZMamt0a1RRQXEzTk5tbzZsdVNIUlJNeFVpczNlVmlkSUtHSHlxNUlfSGlYMFU2NWd2WW9MN2pMdDFFMkZ3S3J4VlZ5NGw3Z2FXcllkNFktRFo1SU9vR2lON200c2tKT2hzbm5jbWNhYUJpVHYyRXVQdHYxMDdmTEJ1ZU1EbnFVU0thSlZXa0NodHRXWmV0X2lPWVFGSHNneExpTWFzQ1VlaGVhdw?oc=5
+
+4. [WARM 62] Healthcare & Life Sciences Private Equity Deal Tracker: TPG Acquires Nextech From Thomas H. Lee For $1.4 Billion
+   TPG · Legal 500 · 16 Dec
+   Why: Equity Trustees (EQT Holdings), a TPG portfolio company, is buying Life Sciences ($1.4 Billion): the integration plan is the open question.
+   Call: Call the TPG deal team covering Equity Trustees (EQT Holdings): stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMiowJBVV95cUxNTldkVW16SDk5YlVVSElsOWI5TlBVcjhRcnNFUTl2T0w5N2tGZ1JWZmVsZTF0YmxRUEVoYXNHN1d0eHNkSS1JUnJwSXZKODVDaTVUU3ZqWEU5eGs0aUdiVEdiTkY2cTJzTG9zdGlnOW1VRi11QXZYR0VjUC05QXhKQ1k3WTNGTkN1enhuaWVjZ0gtTjVjbmtSZVBLWWlMVWhEUlE0ZWs3RnZwbHlvcFFveXBtOFl6cmV0czYzMldnMk9DLVJ2Si1LY1ZfOTZSWGlrSWdLN2xnRXBrajdmbW5FSXhYcTY5VDlvUnY0R3NFZVk3ZGZxUTQwNjBCRzhVMXN6bm9GaU1Hd0VDS2hvRHZ1OFQ5YTVmQmhBU2l4WUprX2hUTnM?oc=5
+
+5. [WARM 60] IPL 2027 Auction: Ex-England Captain Ben Stokes Sold To KKR For Rs 14 Crore, Nathan Smith Sold To CSK
+   KKR · NDTV Profit · 16 Dec
+   Why: KKR is in a live process for IPL in India or ANZ (Rs 14 Crore): bids are moving and the diligence window is open.
+   Call: Call the KKR India or ANZ deal team now: confirmatory tech DD, and a red-flag view on the stack if they are not yet in exclusivity.
+   https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVNsU1I2MEloMkh1YTcwenc5VVBfZEZxUW1uakNnc3JpQmJSY1VZekVMR3VDM2NTczl6Q3I0UFFxejItNHEzTWNRSjY2aUhyMjdHVnlrektMTkpJb2N2R1ZlSndBS3lLc0ZzWGt3amF6LVRlTkNNSGdpbGNEVmcyWUZHSnlPZlhDcXdsRUkyQVNVOUh3dHk5MzJ1Y2xOaEo0dWRQQTRuazctWkMxc0hOb2JNd05KOVI5cXl6S3Jtdl9lQUFodTBkbHc0bFJLa29yMXNZekZCNnh2QQ?oc=5
+
+6. [WARM 58] KakaoBank buys Masten Capital to enter $18M nonbank lending
+   TPG · Dealroom · 17 Dec
+   Why: KakaoBank, a TPG portfolio company, is buying Masten Capital ($18M): the integration plan is the open question.
+   Call: Call the TPG deal team covering KakaoBank: stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxNWWxFNm1oLUxfUG1FWUVvTG1jWmFzZG9WN2s0SUMzbV96Rjg4bEM5ZWFSMXdjcjVSVjlzdm54b3FUTUlLTE42MUFKdXN3VmZSY2xvdVRmZFJUbUtPa1hJMXBiTVJ1V1l5VjhyTkE5Z0xYdmEwUEN0MVFNbm9GdDVnU1BGVV9RQ3N5bVFqUk9VcFU4dlNKM25B?oc=5
+
+7. [WARM 57] Virtusa acquires insurtech Yovant to expand P&C insurance technology capabilities
+   EQT · Beinsure · 18 Dec · 2 outlets
+   Why: Virtusa, a EQT portfolio company, is buying Yovant: the integration plan is the open question.
+   Call: Call the EQT deal team covering Virtusa: stack consolidation, data migration and product overlap.
+   https://news.google.com/rss/articles/CBMibEFVX3lxTE1yczEyN2tkZEdZX3VwQUZKWHhzRWZDdDU1UUpfZE1xd1k5NzQ1X0d4elNYMk9WRTRWbkF1Mkk0OW9tR2JWd3dXQWx6a2JfSTQ0MllVc3pjenZGUWlqM3pBeHVyVnpDTzBQZkZCNA?oc=5
+
+8. [WARM 57] Ex-Peak XV partners launch Mettle Capital with $335M fund to back Indian AI founders
+   Peak XV Partners · Tech Funding News · 17 Dec
+   Why: A reported move by Peak XV Partners in India or ANZ: not yet an event, but worth a watch.
+   Call: Watch; no call yet. Re-read when the next report lands.
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxNekVxZTd3amhwNl9jRUF4UkhYeUM4bEpRZ2ZUY3c5akFza2gzOHNqQzFRUXYwMVlidWdLMmtsWVNUd0RYNVZVNHJUOWgwRkxETzBSWmRVUThadFZfUmVvNXRkcWlfTHFuS1hmdG4xNTl5Mi1kZzlPT2RUdGs0b0ZVRzA2Q2ktejVid2pGNThFcnVwaUVMOUZSclJ5d21DOGxxdThfZGdzbDlxM0IxUHcwd1ZB?oc=5
+
+9. [WARM 57] Advanced Navigation EMEA Looking to Acquire European Companies
+   KKR · GPS World · 17 Dec
+   Why: Advanced Navigation, a KKR portfolio company, is looking at Advanced Navigation EMEA Looking: tech DD on the target plus integration fit with the platform.
+   Call: Call the KKR deal team covering Advanced Navigation: offer target tech DD and an integration plan.
+   https://news.google.com/rss/articles/CBMikgFBVV95cUxPLU9rdUFObk1TYjNlMjNQVjRKU1hUYzZsUVlSWlpoV2IxdHpnS2taV2lRbGl2b2wxbjhWNWVJNlBuUFR2eGZyd2FKR20yWmVwcnZSYlp1bTFUNUphbEh2WEpjbjRtaVJQbHlxSGdDVHlaY2RqUFp5b1lucDhUcUk0bVdZRlRWMDA5bDhpM0RQdk4xQQ?oc=5
+
+10. [WARM 56] Peak XV Partners, Sequoia Capital Sell 9.8% Stake In Mamaearth Parent Honasa Consumer For Rs 1,636 Crore
+   Peak XV Partners · NDTV Profit · 18 Dec · 3 outlets
+   Why: Peak XV Partners has agreed to sell Sequoia in India or ANZ (Rs 1,636 Crore): VDD is spent; the buyer owns integration and Peak XV Partners has proceeds to redeploy.
+   Call: Two calls: the buyer’s deal team on integration, and the Peak XV Partners team on what the proceeds go into next.
+   https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFAxX2pPYmZpT05YMkRJWGVaSThJQzB6eTgzNHNMNVVvTFRHbXpwWUkzSENVVnJ4bWVqVmFOQVFlOWFJMmszcU9WUXV4TUVkMUYwZ2Q5WlItM0NCNzBUdjNrVV9yaG9fUy15dVNvMDcza0FucUNyY1hxd1hWNVVuVnRPUkFrMl9OaUoxb3BtNU82WmlnaWdOdVFfdURDSG9OVWRyeUJ0NHRvYjVScW82ZjkwcHRFVHM4aGk1MEo1eE1oNGN5cFpGNDNsYk5ZZGFRNktCT19jbU1NVnd3QnE00gHnAUFVX3lxTE1CclExTDkxbGJEampsYWFNV3FuVkNsVlBQVTFhcldQVjJ1a0htaGNDOGlmR012eFhhbUxWcVdURWpYNDB0bTFVYXhqWkJxTWY4andEdnQtcGVVZml6OXVXdTBKQ1I5TTh2dy00czVfSWJSVjM4OTNENEF6MUtSa0xMdlJEbk5ySkxLTEtjMXFFdmxWZ1g1dmU0c3M0N1p0eHVzRGZ4TmY1Vi1fMXZqYlBGa0xVSC1zQzlkYUYwMnc1Tms4U01FdkY1czBwTHRocUtyQ1h6bWZ5QlFTSV83VHNyNm9kX2hBSQ?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
