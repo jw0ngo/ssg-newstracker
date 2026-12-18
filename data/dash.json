@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T23:36:42Z",
+ "at": "2026-12-18T23:36:34Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,12 +83,36 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17709,
- "candidates": 335,
+ "archived": 17820,
+ "candidates": 342,
  "fromSignals": 33,
  "boltons": [
   {
+   "n": 3,
+   "date": "2026-12-17",
+   "month": "2026-12",
+   "firm": "tpg",
+   "portco": "kakaobank",
+   "buyer": "KakaoBank",
+   "title": "South Korea's KakaoBank to Acquire Masten Capital for approximately $17.9 Million, Launching Installment Finance Subsidiary Next Year",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sMFI4c1g2WjZudnVPUW9pcmFmMjFUUmw1ZmlYbDJxc0RZbU1tMWt6MG9teVFhQmFaUWN6ejdaR2V4TVFSakVsZWZyOTAtTkNfamxYZElUS1BVbjA1M1VMVjdZVmNYcG5vdHNZQ1R3TVpyMnBwdkE?oc=5",
+   "publisher": "BigGo Finance",
+   "stage": "closed"
+  },
+  {
    "n": 2,
+   "date": "2026-12-17",
+   "month": "2026-12",
+   "firm": "eqt",
+   "portco": "perficient",
+   "buyer": "Perficient",
+   "title": "Perficient Acquires Full Spectrum Software, Deepening Healthcare and Medical Device Expertise",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2MwUEtzcFp3R1ZzZkRwY1dYaGJyMDRIUWt2d0FmcWFCcjFUQ2czR21LX2FyY2pPcTNPalZaZ1k3dXpxcEVlTlQ1TFp4SnZ6YWhia2JuUUtOaTJ3RVY3ZUNiZGVyM3JVYVEtZkE1ZzBRSkkxcEs3bXRkUmQ5SmpzVktBRjBvNkRlTEhOakhJQVg0ODI5MUpUSlVGQWJwN3FwbTdUZ1N3?oc=5",
+   "publisher": "Yahoo Finance",
+   "stage": "signed"
+  },
+  {
+   "n": 4,
    "date": "2026-12-15",
    "month": "2026-12",
    "firm": "eqt",
