@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Sat 19 Dec, 07:46 SGT
-35 new stories since the last publish.
+SSG Newstracker · Morning Brief · AI & Tech · Sun 20 Dec, 07:46 SGT
+24 new stories since the last publish, 1 hot.
 
-1. [WARM 63] Japan, Australia drive Asia PE revival with surge in take-private deals
-   Sponsors · Reuters via 102.7 WBOW · 16 Dec
-   Why: An acquisition involving a company in India or ANZ ($52.6 billion): a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next pitch.
-   https://1027wbow.com/2026/12/16/japan-australia-drive-asia-pe-revival-with-surge-in-take-private-deals/
+1. [HOT 78] Cashfree Rejects Paytm Acquisition Talks
+   Targets · Elets BFSI · 18 Dec
+   Why: A sale process or bid talks involving Cashfree in India or ANZ in fintech: an asset in play in a sector SSG diligences.
+   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
+   https://bfsi.eletsonline.com/cashfree-rejects-paytm-acquisition-talks/
 
-2. [WARM 60] 19-year-old raises Rs 23 crore for his AI startup: His parents once hesitated to buy him a laptop, little...
-   Targets · Moneycontrol.com · 18 Dec
-   Why: An acquisition involving a company in India or ANZ (Rs 23 crore) in AI: a fresh comp for the targets SSG watches.
+2. [WARM 56] Electro Optic Systems to Acquire Drone Autonomy Firm ATS for €50m
+   M&A · StockWireX · 17 Dec
+   Why: An acquisition involving Electro Optic in India or ANZ (€50m) in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://stockwirex.com/asx-stock-news/industrials/eos-electro-optic-systems-ats-acquisition-december-2026/
+
+3. [WARM 53] Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise
+   M&A · Palo Alto Networks · 17 Dec
+   Why: An acquisition involving Clutch ($500m) in cybersecurity: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next cybersecurity pitch.
+   https://finviz.com/news/434764/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise
+
+4. [WARM 51] [Kakaku.com] Tender offer period extended through December 28
+   M&A · Japan IR · 15 Dec
+   Why: Kakaku.com raised a round in North Asia ($4.6bn): a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://japanir.jp/en/company/company-2371/ir/2371-20261215-01_wp_disclosure_update/
+
+5. [WARM 50] Japan's Connecty lists on Tokyo Growth, raising about $503K
+   IPOs · Dealroom · 18 Dec
+   Why: Connecty raised a round in North Asia (¥81m) in software: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://dealroom.co/news/183163-japan-s-connecty-lists-on-tokyo-growth-raising-about-503k/
+
+6. [WARM 44] Data Storage Corporation Signs Definitive Agreement to Acquire Nodeware, An AI-Driven Cybersecurity Company
+   M&A · Yahoo Finance · 18 Dec
+   Why: An acquisition involving Definitive Agreement in AI: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://news.google.com/rss/articles/CBMi8wJBVV95cUxPZGRTWWNabVVxM3pPNURXakhrVlRaOUd3Q04tX3E4VlUwczJ0RElxZUVjb1ZfVF9vbXpjRjhhQkV6aHZuX2tEVFFKdDdkVDdsaEREaS1WZm92R2dqa0lONVk5NmVDTXFtSzdwYndJUlhhakRuVjRzbThuZ011djVsREIxSUR0NDJlbnIwUkdZR3dfUjhJak1XbXdTV0g1ckNHZW5DUENhZ3NMcXZwTGR2WlNpTTFBNFV6dHMtcEU4Rk5LWlFVZmJpNFFxdVlsNmNUNXpqTU1LU01uU21PbnJSTkc4bWNTQkk1SnNsZ2dpUVpsQ0o3VXBuWUpMU2xmM2FDMFk4Umk5LWdJUkRycU54TW8wY1JlWjhvSUVJdWpSQ0J4VllDbl90dlhpRmg3MDRJSFpvMWh2d0d1TDA3dGQyVFlBUWdRM0xha3E4RkxfNUwxZ0pWVXpGclp3MVJfYWV4ZEliUXpKMUpISFVrTzFxVm04Y9IB-AJBVV95cUxPU2lzZnFSZm1LQkZQTHlMUkdZeTZEQTl1ZnRMR04zREo2U0dsd2NScHhkY1N3RGZXVi1zaDE1TkRvYUM4VWZnc2pCYzRBaExGRG9INXdPTHZQUUNoOU5Gc2ZiUTlkWXF0U0d4RGtZQVR0aHZmTFlmempMbkNid2NnVU1seEJBbXljYVh3TlVfU2dSTTdPRWU4MG1ZbFNyT2NhemNxRVZnWjFXVEtBcjhZd0ZVcmRIR19fMDFnTWppVWdOaWtMZ2pVQ29VYjVFbFJaemNRS0lfV2h4U0g5Z2ZTQ0huOEhoTjU1dGFCbUJsdEFWaTY0UDR1cjAwRXdpN2hkYXA0WURxOVpGOVJ4Q3ZUd3E4OURGZWFEdWtPRm5HZzVUZE9KOTJxTUlMdGZCNUtiNi1YUU5jV1kweEdya2dhaTc3dFZpelN2NlRzLXNMajNDODRKTGhsUmpSYkpqVEdndklvR1Z2SDVyR1h5YWVEcy1GQU5ENU1X?oc=5
+   https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html
 
-3. [WARM 59] Truecaller to acquire Indian AI startup TaskGenie, expanding into AI-powered phone calls
-   M&A · Storyboard18 · 18 Dec
-   Why: An acquisition involving Truecaller in India or ANZ in AI: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNk94MEpMb29fUVAwRWZKem1qc2h5eWlxeXRoYXJRaGI3Uk9ieUQxMTdDM19wZ3N4YTJWbV9kZWNZU2pZYjRUTTBGc0lLMGhSZ2lXQkx6alNTR1JnYVlfaXdCbzk4R29pNm9YbkhTQ0M3enNrZEk1am5GSkdGV21qVHYwdjY0RTJkNGRQQnI0cHgwcng4cEJxdzNGY3J1SHRrbEtva2xCNWp0Um04MGd4U2JCR2FWVmY3ODdtallrbmNqY3hic3h1VVNOZWgxX2p4YVFvZlRSZWdzanPSAeABQVVfeXFMUHhrT2JWV1VNNTBLUk9SeEVHZVNFa252NkFRY3dsTHNucUNMb0duWEprT2IydEJSdk5GbFBIWUFwYkU4UFAtU0ZKcDRTa0V5MGdnbFpqcUhieWdkTV9NQ2hqT2pyV3VUYjlOYlJBOURSdFRDaEU4VkJZcG03d3RlcHkxbzM5R0xyeXhBcHpFYzloS3FpajZfWDVsX2d2bW5ueEdlaDdDNHBLZVpOYVJBZU1temNBajM5Q09GMTdOZ25kYlc0b3lqd2kzMGdwRUs3YVdudXdZNFpPQS1HQldtbS0?oc=5
+7. [WARM 43] CGI agrees to buy French IT services firm Aubay in a €1 billion deal
+   M&A · Eurasia Business News · 17 Dec
+   Why: An acquisition involving CGI (€1 billion) in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://eurasiabusinessnews.com/2026/12/17/cgi-agrees-to-buy-french-it-services-firm-aubay-in-a-e1-billion-deal/
 
-4. [WARM 59] Physical Intelligence Raises RMB 10.1 Billion, Valuation Nears RMB 140 Billion
-   Targets · Gasgoo · 18 Dec
-   Why: Physical Intelligence is raising in North Asia (RMB 10.1 Billion) in data and analytics.
-   Call: Add it to the watchlist; a round that closes is a future target.
-   https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdXByN2I2QWVUdHFtVlVrSHJ3VjhfVHBSa1lfUDBOdVRHRURDeXd3akxhdHBfMVEwT3FYS3E4SG45dm5yeG9fVE1CbU9kbWFVWHhVVGdadGVuQTVFWUl5WmttSUVIaGdFUEVWSW5JSnREbFMtb1c3Nzkyb3hWR2p4WUkyRmdiQjhkaVVWM2hFelNoVWRGdENXM1pUQkFFdzd0RTA1SzhOZkJqWGRBMFhQSHp5RUFLZ0FyTTZoQlN0RVdSSVZwNWpoVWN4d2duOUpnRVpINg?oc=5
-
-5. [WARM 58] Supply chain startup Prozo raises ₹330 Cr in Series C round
-   Targets · Silicon Valley of India · 18 Dec
-   Why: Supply raised a round in India or ANZ (₹330 Cr) in a marketplace: a future target, priced today.
+8. [WARM 41] AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune
+   Targets · UA.NEWS · 19 Dec
+   Why: Instinct raised a round ($1 billion) in AI: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://siliconvalleyofindia.com/story/supply-chain-startup-prozo-raises-330-cr-in-series-c-round-e9678ba6-8b2e-4381-9180-3621b9a3a1e4
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnVTY1NGR1VtbmY2cTRpdFoxVklVR3BtOURWRGsydm9mUDJOTnRFalZ5UkRpUFhHVzdYUDRpRVRkQWQzMEZhclI3UkFQaUotLXZYTFBNX2ZhMThVd1lwcjRxdHNiTlRnOS1rdG5oZWFNaVlzRE5aRjN4ZHI0TDJVeEhvdkpCcTVpaG9uWHZpTktkVHlsS2E4Qy1IVGQ?oc=5
 
-6. [WARM 54] Former Tech Mahindra strategy head Jagdish Mitra's AI startup humanizetech.ai raises Rs 25 crore
-   Targets · Indian Startup News · 18 Dec
-   Why: Former Tech Mahindra raised a round in India or ANZ (Rs 25 crore) in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTHlCdFdBUExoNlhVMzVRNFRaTXA5TXBEOXpEVWRmT1U0b1F0bHhWS2xxdGo4VlVIY056QUgwUktxaHV6N05yZERreDVZdHFuWmV2OC1nQ2pqcVFSX05IZ09CZFd0WXh0d2FIRk1zWThGY2VHanNpWC1kSU9aaTh1NFZLTU9Nbmdrb2lTaTRqYkpxRVRBbnBjQnFBQmgtdmdRQ1pmMm1pLVZiaS15T18wbmpSUWcwWEx5bTZfd2o3aVN6LVk4Q3l0ZU5nWTVGWG4ydjhrT3pORW3SAdgBQVVfeXFMTUx5QnRXQVBMaDZYVTM1UTRUWk1wOU1wRDl6RFVkZk9VNG9RdGx4VktscXRqOFZVSGNOekFIMFJLcWh1ejdOcmREa3g1WXRxblpldjgtZ0NqanFRUl9OSGdPQmRXdFl4dHdhSEZNc1k4RmNlR2pzaVgtZElPWmk4dTRWS01PTW5na29pU2k0amJKcUVUQW5wY0JxQUJoLXZnUUNaZjJtaS1WYmkteU9fMG5qUlFnMFhMeW02X3dqN2lTei1ZOEN5dGVOZ1k1RlhuMnY4a096TkVt?oc=5
+9. [37] Norwegian Billionaire’s AI Bet Stumbles As Nscale Shelves IPO Plans
+   IPOs · Forbes · 18 Dec
+   Why: Norwegian Billionaire has pulled or delayed its listing in AI: the window is shut for now.
+   Call: A pulled IPO is a future sale: note the owner and the asset, and who the sponsors in the sector are.
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGljMnpUTzBBWWkyc1FqMjVBbWRzaW1jRzROanhMYmo3NXFzTXZ3RDQ4WWVIc2oyUjV3aXpmN2E1Nm9FR0Q0UWNEbEJUVzBGb3phOVJRWHYzZ3RicW9XVlpHNWtjZUREMVJmSGNHSk5xQy1ya05oZ2VTX0NGdGlPU2hiZFF1UWR3N0RwVDVON3o3ZG1fQ0lpRW5majktdXN6dWV3akwyckZ5TGRWaU1R?oc=5
 
-7. [WARM 52] SoftBank, Sony-backed venture develops sovereign physical AI models for Japan
-   Sponsors · Nikkei Asia · 19 Dec
-   Why: Regulation touching SoftBank Sony in North Asia in AI.
-   Call: Check which targets in the pipeline it reaches.
-   https://news.google.com/rss/articles/CBMi3AFBVV95cUxObjNIS2FlOWtSSjB6VEFvNzdTYk9aRG4wcmV0dV9hZXZBRjBGQ1J4NFEyZEVFY0JUX0hsR2xPTF9jTHZ6ZVBmUWYwWWphZFdnRnBVbjBuc1FheEpvc2FjTkJfZ3hjNFFTaTJ4Y3lEbkZ2UFU5MDB1REI2cEd1aDRDc05VRjdNT2pxWkxoSHE2OHljRmNZaVRmakdaZVZMVS1BbnU5TnNuQkpuM21GSEtUTkEzX0pXLURzY3JnZ1kwRmhnbzNHN3FSRVVjYXVBbURFRENtODNJbVJieTVw?oc=5
-
-8. [WARM 50] Japan's MEME raises Series A, bringing total to ~$4M for school-fee fintech
-   Targets · Dealroom · 18 Dec
-   Why: MEME raised a round in North Asia ($4M) in fintech: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjIyd0JyRVQ3Vzg0WUJfYXp4dWZLS0otdlcydkYwanF6dEV2SUh6R1dKa0pyS3NEZVlVMTB6cnJJUm00TUpHZFk0VnZpeVZtQWRRdnhsVlRteWh0My0xVmd5QXc5MjR2dlNjQ3ExR2ZXQ3BxYm9mSjZ6RmhRZjJTNWExRlp4VF92V20tV18zei1ZR1hnbjVNa1hwaEctVW1ZS2FrdG5PZkN4Zw?oc=5
-
-9. [WARM 50] GROWTH VERSE Lists on Tokyo Stock Exchange Growth Market
-   IPOs · Yomimono · 18 Dec · 2 outlets
-   Why: VERSE raised a round in North Asia (¥962.5 million) in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://yomimono.id/growth-verse-lists-on-tokyo-stock-exchange-growth-market
-
-10. [WARM 47] Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help
-   Platforms · Tom's Hardware · 18 Dec
-   Why: A reported development at Mistral in North Asia.
-   Call: Watch; no call yet.
-   https://news.google.com/rss/articles/CBMizAJBVV95cUxOdmRnRmpjelVaU3RHdks3UTFKZUJMUjFCNG0tVW1WSGNuRDVaZ3FZNDJsakhZa0NWekFCSmsyQ2YyUkZGazhLdGMxSjlBTkp5eHpEek4wMDV5RTN6TDc2anE4WjBqX2M1V0hSUmF5SlBJdkhDNWIteDFGTW9vWWhacm9sOW55YVN6S1RHdklzalFrdUd6V1Nxcmx6Y19pbG10TmVYYVVOb0x6cVpBMzVCZWgxbHhzQTFybkZZbDJJak1TWjY5a1hKdG5vWUZnYzl1d29aSUtNc2lTdzZOSVYxRUxjOW1qWTl5SUhXcVdvalVRbm9iSGRSTWRCdHV1LXZrY2VEY3ZwSV9WZ3V2cDVEX1dORlZEY2JoRnlSMXgzdEM3VVpnaFlsWUhnV2FEZDZicmpSa1ZSb253N0lTY2IzUklWa3AybnFScEdNSw?oc=5
+10. [36] Noveva Software Group acquires Primary Care IT, extending reach into general practice
+   M&A · HTN Health Tech News · 17 Dec
+   Why: An acquisition involving Noveva Software Group in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVhFOV9ubDk4ZjQwdkF2NHdxWU5sTFd1NDVBVEQxVEVjcjR5bmV0RlFSRExCaVB1V0tEREZRd1VSNGJLalFUcTVhN0l6aVRYbG9IWlpleEdrRDIzMVpfdXhkRjlMeWpPa2VBYm9Cc3FUWEhsQ1RsYW5kMlpkTmxabE52b29CX3JFcDF6a3FiZml2NGNUNk9sVmhfUU53MkJ4MEJ0VTl3cWo2M0ZDb1FiLXByTHk?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
