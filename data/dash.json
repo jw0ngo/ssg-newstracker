@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T23:36:27Z",
+ "at": "2026-12-20T23:36:29Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,10 +83,22 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17902,
- "candidates": 344,
+ "archived": 17944,
+ "candidates": 348,
  "fromSignals": 33,
  "boltons": [
+  {
+   "n": 1,
+   "date": "2026-12-19",
+   "month": "2026-12",
+   "firm": "eqt",
+   "portco": "remember",
+   "buyer": "Remember (Drama & Company)",
+   "title": "Remember when everyone bought Caterpillar stock as part of AI/datacenter trade, Lyn Alden says",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSnNkdEpsTDE4cFZ2bWY1dklHbjY2LTNjS19GQk5DbDR3VFFPenFYYVl3eXp1S28ySGxkMkszTUhWUER1TFloUXJQeHc3blZPZlV1d1p1aFFZUVdsenQ4SVRxWHBVcHNLemRSRzdmV1ktODNpcjQxOHB2bWlVVldJcEJKclVuVmVoM1pFRWZXX25RODQ?oc=5",
+   "publisher": "Traders Union",
+   "stage": "signed"
+  },
   {
    "n": 3,
    "date": "2026-12-17",
@@ -112,7 +124,7 @@
    "stage": "signed"
   },
   {
-   "n": 5,
+   "n": 6,
    "date": "2026-12-15",
    "month": "2026-12",
    "firm": "eqt",
@@ -1247,7 +1259,7 @@
    "stage": "signed"
   },
   {
-   "n": 3,
+   "n": 4,
    "date": "2026-01-20",
    "month": "2026-01",
    "firm": "tpg",
@@ -1872,6 +1884,18 @@
    "title": "Planview Acquires Plutora",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWlBDOTFLVkotQjZGY1RXcW9ycUtxQzREZkZjMTB1bHVaT0VEazdpT1E2Vkg3XzBpZFVvZFoyVkpWU1RMcUhOTGRrb0NaYU1uckhYdDNMN1pqU3hfODlvRHh1ZkhZQThUMWd3X211TDBKeW1XajJwTUV6YzF0dE04ME9oUVBnR3M5T0E?oc=5",
    "publisher": "Business Wire",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2024-09-18",
+   "month": "2024-09",
+   "firm": "tpg",
+   "portco": "planview",
+   "buyer": "Planview",
+   "title": "Planview Acquires Plutora",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VR2dTcmpsSFlBdkFwT2gwekxVdkpTTWROdUpzUGg2aGxCTkx1TEFwN3hJYkwyRk84VmVxNUl0V3diTXVsTlNqbWpEbWRIcGJIbURtcy1XeHB3OVpwaXVBS0ZLTDVISXhUODYyOW1rWmtJZw?oc=5",
+   "publisher": "citybiz",
    "stage": "signed"
   },
   {
