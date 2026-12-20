@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Sun 20 Dec, 07:46 SGT
-24 new stories since the last publish, 1 hot.
+SSG Newstracker · Morning Brief · AI & Tech · Mon 21 Dec, 07:46 SGT
+14 new stories since the last publish.
 
-1. [HOT 78] Cashfree Rejects Paytm Acquisition Talks
-   Targets · Elets BFSI · 18 Dec
-   Why: A sale process or bid talks involving Cashfree in India or ANZ in fintech: an asset in play in a sector SSG diligences.
-   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
-   https://bfsi.eletsonline.com/cashfree-rejects-paytm-acquisition-talks/
-
-2. [WARM 56] Electro Optic Systems to Acquire Drone Autonomy Firm ATS for €50m
-   M&A · StockWireX · 17 Dec
-   Why: An acquisition involving Electro Optic in India or ANZ (€50m) in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://stockwirex.com/asx-stock-news/industrials/eos-electro-optic-systems-ats-acquisition-december-2026/
-
-3. [WARM 53] Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise
-   M&A · Palo Alto Networks · 17 Dec
-   Why: An acquisition involving Clutch ($500m) in cybersecurity: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next cybersecurity pitch.
-   https://finviz.com/news/434764/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise
-
-4. [WARM 51] [Kakaku.com] Tender offer period extended through December 28
-   M&A · Japan IR · 15 Dec
-   Why: Kakaku.com raised a round in North Asia ($4.6bn): a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://japanir.jp/en/company/company-2371/ir/2371-20261215-01_wp_disclosure_update/
-
-5. [WARM 50] Japan's Connecty lists on Tokyo Growth, raising about $503K
+1. [WARM 50] AI agent maker GROWTH VERSE raises $6.81M in cool Tokyo IPO
    IPOs · Dealroom · 18 Dec
-   Why: Connecty raised a round in North Asia (¥81m) in software: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://dealroom.co/news/183163-japan-s-connecty-lists-on-tokyo-growth-raising-about-503k/
+   Why: VERSE has filed to list in North Asia ($6.81M) in AI.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMilwFBVV95cUxQalJaVnVpU003RndpaHVWbDNycFhrcHF3MmFmTmFjUHRTbld1bHZjaU5tVFdQLUZuQU1kLVpUV3dYd0E3VTI3bTA3WG5KanU0czU1MW8taVhtVXNCTUpCZWd6aUh6R1R6S3FxM2E3aUpIQ0lIVEZCbURjY0RLS2FSOXFzeFlMVFlpR0M1ajBxMkZTR0ltd1RV?oc=5
 
-6. [WARM 44] Data Storage Corporation Signs Definitive Agreement to Acquire Nodeware, An AI-Driven Cybersecurity Company
-   M&A · Yahoo Finance · 18 Dec
-   Why: An acquisition involving Definitive Agreement in AI: a fresh comp for the targets SSG watches.
+2. [WARM 50] Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India
+   Targets · Entrackr · 18 Dec
+   Why: Sugar.fit raised a round in India or ANZ ($17 Mn) in health IT: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433
+
+3. [WARM 42] Xplor Technologies to acquire Golf Genius, expanding its golf club technology portfolio
+   M&A · BeBeez · 17 Dec
+   Why: An acquisition involving Xplor Technologies in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://bebeez.eu/2026/12/17/xplor-technologies-to-acquire-golf-genius-expanding-its-golf-club-technology-portfolio/
+
+4. [WARM 41] Databricks raises $4B, Launchpoint lands $45M, Renesas to buy Aras
+   Targets · Axios · 19 Dec
+   Why: An acquisition involving Launchpoint ($4B): a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next pitch.
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxOemFWdjNTamFfNC1DWXFxRGRFYkZJeFVmUFhZYkRDS3BhSHpfaHBpTVJIM3FmVDhCNERlRHJvY3NQWkt4X21Hc3Y3UzJTRktqU2dyTl9mSlotWFJsYVI5eDAyMkJaR3JqNW8wVVRaZ1E2VzJOLUY4bUpVSzZUN0xGUngxLWdKTEt5dk9PWndsSF93Q3ZJRWU2OUQyc0JmOUQycG0ySVVvNGpkalA1b1E?oc=5
+
+5. [38] Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting
+   IPOs · Bloomberg.com · 20 Dec
+   Why: Boom has filed to list in North Asia.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NxT0NCNDgzc21ER0JWaGx5OWhfampEZGNrOVhkMjdNcEZLdWdNNENUNThhSUZQMm5mTS1qdWNUUTlXRU9aWVNMVkV1ZjNBbF8wbV9EbjVxWjB1M1QwY0FMOUFjYk9pVXBocUxqZmJ1ZUMtNnVLdUlXLXh4Z0JoSjVoWm12YWdEMHJxRmdCZG1qV3FCT1pWTmh1bXFYZzBWQmN6QllTSUVjOW81VFE?oc=5
+
+6. [37] Go.AI to acquire Choji.ai for on-premises AI agents
+   M&A · TechEdge AI · 17 Dec
+   Why: An acquisition involving Go.AI ($85m) in AI: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://finance.yahoo.com/technology/ai/articles/data-storage-corporation-signs-definitive-134500295.html
+   https://techedgeai.com/go-ai-to-acquire-choji-ai-for-on-premises-ai-agents/
 
-7. [WARM 43] CGI agrees to buy French IT services firm Aubay in a €1 billion deal
-   M&A · Eurasia Business News · 17 Dec
-   Why: An acquisition involving CGI (€1 billion) in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://eurasiabusinessnews.com/2026/12/17/cgi-agrees-to-buy-french-it-services-firm-aubay-in-a-e1-billion-deal/
+7. [28] Anthropic releases Rattle, a Rust-like language, for when AI writes most code
+   Platforms · Help Net Security · 21 Dec
+   Why: Rust-like shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://news.google.com/rss/articles/CBMihgFBVV95cUxOck03bmlRMVVjZUIwendacGtEWDlVaFNLd3Z4cEZ5cno3YzY4dTd4b1RNRzYxSE5tT3JkWjRSWC02TkxyN19wUEloY2ptVDZaa0NUNU5yVFl6cGFEMGJGcG8ycFI2UlR3R0RhbmpEZWdtaGVIWVpRYW5ia0hVVXZEeHpoaDMzQQ?oc=5
 
-8. [WARM 41] AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune
-   Targets · UA.NEWS · 19 Dec
-   Why: Instinct raised a round ($1 billion) in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnVTY1NGR1VtbmY2cTRpdFoxVklVR3BtOURWRGsydm9mUDJOTnRFalZ5UkRpUFhHVzdYUDRpRVRkQWQzMEZhclI3UkFQaUotLXZYTFBNX2ZhMThVd1lwcjRxdHNiTlRnOS1rdG5oZWFNaVlzRE5aRjN4ZHI0TDJVeEhvdkpCcTVpaG9uWHZpTktkVHlsS2E4Qy1IVGQ?oc=5
+8. [28] OpenAI Launches ChatGPT for Marketing Beyond Enterprise
+   Platforms · https://www.thekeyword.co/ · 20 Dec · 2 outlets
+   Why: ChatGPT shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://news.google.com/rss/articles/CBMia0FVX3lxTFBnT3JrVzBKdnBTQU1GTTFDeUhjWi1LNzY1c1pKaWZ0b2xpSHB1bVMxSFV1dDlWSEFSeHd6SEVBeW52RFNnZklBMm1mRWhaZDFuZ3dUNjJURVp0YThyNG5FNHlUdmZBUHZHRW8w?oc=5
 
-9. [37] Norwegian Billionaire’s AI Bet Stumbles As Nscale Shelves IPO Plans
-   IPOs · Forbes · 18 Dec
-   Why: Norwegian Billionaire has pulled or delayed its listing in AI: the window is shut for now.
-   Call: A pulled IPO is a future sale: note the owner and the asset, and who the sponsors in the sector are.
-   https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGljMnpUTzBBWWkyc1FqMjVBbWRzaW1jRzROanhMYmo3NXFzTXZ3RDQ4WWVIc2oyUjV3aXpmN2E1Nm9FR0Q0UWNEbEJUVzBGb3phOVJRWHYzZ3RicW9XVlpHNWtjZUREMVJmSGNHSk5xQy1ya05oZ2VTX0NGdGlPU2hiZFF1UWR3N0RwVDVON3o3ZG1fQ0lpRW5majktdXN6dWV3akwyckZ5TGRWaU1R?oc=5
+9. [28] OpenAI Releases Model-Generated Proof of BSD Rank Conjecture
+   Platforms · Unite.AI · 20 Dec
+   Why: BSD Rank Conjecture shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://news.google.com/rss/articles/CBMiigFBVV95cUxNUVNaUXNNMHBCbS0zRUhMMnpodmdXQ1Y5Qm1zTDFQZUJFekh1NF9jcndJNnNNUE8wX09mTDVqRndMQmIyWlp5aUEtTEQwZWdMV0FwMHhyV2FjcHFmVmp5S2xrUmVQUnd3OWFGMmxrZ3hIeDZqT25PZWtmaFF6TGZDZHFPZmhVVkxBV2c?oc=5
 
-10. [36] Noveva Software Group acquires Primary Care IT, extending reach into general practice
-   M&A · HTN Health Tech News · 17 Dec
-   Why: An acquisition involving Noveva Software Group in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxOOVhFOV9ubDk4ZjQwdkF2NHdxWU5sTFd1NDVBVEQxVEVjcjR5bmV0RlFSRExCaVB1V0tEREZRd1VSNGJLalFUcTVhN0l6aVRYbG9IWlpleEdrRDIzMVpfdXhkRjlMeWpPa2VBYm9Cc3FUWEhsQ1RsYW5kMlpkTmxabE52b29CX3JFcDF6a3FiZml2NGNUNk9sVmhfUU53MkJ4MEJ0VTl3cWo2M0ZDb1FiLXByTHk?oc=5
+10. [26] Google Gemini Helium AI Model Launches With Lower Coding Costs
+   Platforms · ClashReport · 19 Dec
+   Why: Model shipped a platform move in AI: it changes what a target in that stack is worth.
+   Call: Fold it into the tech view on every AI target in the pipeline.
+   https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW5VcTBZak9wYnRsZmhuRnpDSFM2blhZV1BKRUNtNVZIVkd1Z0tRYWxyaXZURE9OR3pYbG5LSVJFRl90MzBmMGNWcEhQQ29aU3BUeW1Xa2I0ZzhRd1dRN2ozMF94akkxV1Z3OEVLOXhINUlyLS1SNFRnSHNiSHlYYWIydXBrOE9TZmFRRTh3Y2szenczeWN0THJta0hJZGdKRHFkV09POUlxVm0yNTJWS2NxTDdydmRfSVk4?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
