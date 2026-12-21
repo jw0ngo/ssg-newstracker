@@ -7665,6 +7665,12 @@
   "summary": "ASX-listed forensic data-processing and investigative analytics software sold to regulators, law firms and enterprises. Macquarie Capital remains Nuix's largest holder (~29.75%) after selling down from ~76% at the Dec-2020 IPO; a legacy principal position awaiting full exit.",
   "signals": [
    {
+    "date": "2026-12-21",
+    "publisher": "Kalkine Media",
+    "title": "Nuix Extends Exclusivity Period with Haveli Until 31 January 2027 for A$2.75 Per Share Acquisition Proposal",
+    "url": "https://kalkinemedia.com/au/news/announcements/nuix-extends-exclusivity-period-with-haveli-until-31-january-2027-for-a275-per-share-acquisition-proposal"
+   },
+   {
     "date": "2026-12-10",
     "publisher": "Kalkine Media",
     "title": "Nuix (ASX:NXL) Confirms Haveli Will Not Walk Away From Its Proposal or Cut the Price",
@@ -7696,7 +7702,7 @@
    }
   ],
   "exit": {
-   "note": "Kalkine Media, 10 Dec 2026: Haveli holds A$2.75/sh proposal; exclusivity to 23 Dec, Macquarie (28%) supports",
+   "note": "Kalkine Media, 21 Dec 2026: Haveli exclusivity on A$2.75/sh proposal extended to 31 Jan 2027 or scheme deed",
    "status": "process"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
@@ -15567,6 +15573,12 @@
   "summary": "Razorpay transforms online business finances in FinTech, leading innovation in money management.",
   "signals": [
    {
+    "date": "2026-12-03",
+    "publisher": "TradingView",
+    "title": "India's Fintech Firm Razorpay Software Files Updated Draft Papers For IPO",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdzhNV1F3WXZJRzVxZWEzVWwzV0JUaV9BTlRuM2ZVb0gwNTdYdUVKYUhUTmhDZjU4emV2LVRLdnl1MGlUaFlrMGdSY0xUWnVsbm1BS05JdmZCWjFKV3Q0NlIwaFlSRTRnQW1pY3lISjRpT0czWEFvYjR5Wjl4TUc4b2RZM3lEU2dvNkNrUEF3UW9weHU4QTZPY2VQMEZ6cGdUYkUtOVVIX1hTLUdQd2NiUEI2V25rcWVyc01tVUVSeGlFMFRqT0FRdDhOSjM0VURjRV82UG9faFlVbEk?oc=5"
+   },
+   {
     "date": "2026-11-05",
     "publisher": "Peak XV Partners portfolio page",
     "title": "Razorpay on Peak XV Partners' portfolio page (partnered 2019)",
@@ -15574,8 +15586,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "TradingView, 3 Dec 2026: updated draft IPO papers filed; Inc42: Rs 2,700 cr fresh issue plus OFS, Peak XV holds 10.11%",
+   "status": "process"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -17237,11 +17249,17 @@
     "publisher": "Peak XV Partners portfolio page",
     "title": "Zetwerk on Peak XV Partners' portfolio page (partnered 2018)",
     "url": "https://www.peakxv.com/companies/zetwerk"
+   },
+   {
+    "date": "2026-10-23",
+    "publisher": "5paisa",
+    "title": "Zetwerk Manufacturing Businesses IPO Shares List at ₹159 on NSE and BSE, 5.30% Premium",
+    "url": "https://www.5paisa.com/blog/zetwerk-manufacturing-businesses-ipo-listing"
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "5paisa, 23 Oct 2026: listed on NSE/BSE at ~5% above the Rs 151 issue price",
+   "status": "listed"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },

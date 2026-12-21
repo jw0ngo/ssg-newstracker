@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T23:36:29Z",
+ "at": "2026-12-21T23:36:35Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 17944,
- "candidates": 348,
+ "archived": 17984,
+ "candidates": 349,
  "fromSignals": 33,
  "boltons": [
   {
@@ -1737,7 +1737,7 @@
    "stage": "signed"
   },
   {
-   "n": 4,
+   "n": 5,
    "date": "2025-02-10",
    "month": "2025-02",
    "firm": "kkr",
@@ -1746,7 +1746,7 @@
    "title": "Cotiviti Announces Agreement to Acquire Edifecs",
    "url": "https://www.businesswire.com/news/home/20250210247496/en/Cotiviti-Announces-Agreement-to-Acquire-Edifecs",
    "publisher": "Business Wire",
-   "stage": "signed",
+   "stage": "closed",
    "fromSignal": true
   },
   {
