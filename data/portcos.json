@@ -489,10 +489,17 @@
    "url": "https://www.angelone.in/news/market-updates/blackstone-leads-bid-for-eqt-owned-ags-health-in-1-1-1-3-billion-deal"
   },
   "summary": "AI-enabled revenue-cycle management for 150+ US hospital systems (~12,000 staff in India/Philippines/US, ~US$60m EBITDA); BPEA bought it in 2019 and EQT launched a sale via JPMorgan/BofA in early 2025 with Blackstone the frontrunner.",
-  "signals": [],
+  "signals": [
+   {
+    "date": "2026-09-16",
+    "publisher": "The Ken",
+    "title": "How Blackstone went from buying AGS Health to cashing out in a year",
+    "url": "https://www.alpha-maven.com/story/private-equity/how-blackstone-went-from-buying-ags-health-to-cashing-out-in-a-year-the-ken"
+   }
+  ],
   "exit": {
-   "note": "Sale process launched early 2025 (JPMorgan, BofA); binding bids received, Blackstone frontrunner at US$1.1–1.3bn vs TPG–General Atlantic, Frazier, Vitruvian; no signing reported in results",
-   "status": "process"
+   "note": "SOLD: MarketScreener: Blackstone completed the acquisition from EQT's BPEA VII fund in Aug 2025; Blackstone now owns ~98.5% and is running AGS Health's India IPO.",
+   "status": "partial"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
  },
@@ -1627,6 +1634,12 @@
   "summary": "17,000-person data-operationalisation and AI services firm serving financial information, media, edtech and life-sciences clients; BPEA EQT bought it from Partners Group and is running a buy-and-build (SG Analytics 2025, NextGen Invent 2026).",
   "signals": [
    {
+    "date": "2026-07-07",
+    "publisher": "StartupWired",
+    "title": "EQT Plans Straive IPO to Raise $400 Million in India Soon",
+    "url": "https://startupwired.com/2026/07/07/eqt-plans-straive-ipo-to-raise-400-million-in-india-soon/"
+   },
+   {
     "date": "2026-06-22",
     "publisher": "Bernama / PRNewswire",
     "title": "Straive Acquires NextGen Invent To Boost Data & AI Operationalization Capabilities",
@@ -1640,8 +1653,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "StartupWired, 7 Jul 2026: EQT planning ~US$400m India IPO at ~US$2.5bn; no SEBI filing found, and PitchBook lists the IPO as cancelled (seen 22 Dec 2026).",
+   "status": "rumoured"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
  },
@@ -6028,6 +6041,18 @@
   "summary": "Australian superannuation, funds-management and wealth platform (~A$170bn AUM). KKR bought 55% from Commonwealth Bank for A$1.7bn (agreed May 2020, completed 1 Dec 2021), with CBA keeping a 45% minority; CFS still describes itself as majority owned by a KKR affiliate (Feb 2026).",
   "signals": [
    {
+    "date": "2026-10-23",
+    "publisher": "Finimize",
+    "title": "Commonwealth Bank May Buy Back Colonial First State Stake",
+    "url": "https://finimize.com/content/commonwealth-bank-may-buy-back-colonial-first-state-stake"
+   },
+   {
+    "date": "2026-10-22",
+    "publisher": "The Australian",
+    "title": "CBA mulls reclaiming stake in Colonial First State",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTEx5OGlaX0hyMGJnRFJvaUdsdVVvTWQ5V0lkRkQ4cmZEZ1Mwc3NXdUpzTnpXUUcxeW9oVm40cWp6SEwwUlRGdTdTQWZMQTY2MXU0bXo4UTlnOTJadVlfT2JTM2phMTlMWkFOME5pUUFSbXBZU1BXdTZid25kZ1FTSUdDSkZ5NlVmRElkWFVYWGE4OEFOR1pMdHlONjFhTXZ0a2h0Mm9Oazd4d2g4T2l5N3NWSlg5UlhzUldhOVdraU9NeWc4S1B3UzltNG41T3FUdlhjWWk5c2dvOVdHanNRbFNHWVVYZ21jQTd6M1BPYy1xRkx3OTU4VnFmbEJaWDduOVpWNHo3NXRXRjM0?oc=5"
+   },
+   {
     "date": "2026-07-20",
     "publisher": "Colonial First State",
     "title": "Colonial First State named among Australia's top-performing super funds in FY26 by Chant West and SuperRatings",
@@ -6047,8 +6072,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "Finimize citing The Australian, 23 Oct 2026: CBA in talks to buy back KKR's 55% after a planned A$5bn auction reportedly collapsed on price.",
+   "status": "rumoured"
   },
   "firstSeen": "2026-11-02T07:33:26Z"
  },
@@ -6808,6 +6833,12 @@
   },
   "summary": "Accounting, payroll and business-management software for 1m+ ANZ SMEs and 10,000+ accounting practices. KKR took it private off the ASX in 2019 at A$3.40/share; a 2022–23 ~A$4bn sale to ANZ collapsed and KKR has since focused on reinvestment and cloud migration.",
   "signals": [
+   {
+    "date": "2026-12-15",
+    "publisher": "BusinessDesk",
+    "title": "Infratil agrees to sell stake in PayGlobal to MYOB, reaping $9.2 mln",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeEs4eFM4bkFBb0hyb1dlZS1pUHVIcXFXZERoRkpoQlQ2cWlXNjlBVVN4TjZlR1ZSRkRVU3U2Y1FrUHpKTkFuN1U1NnpMRVFhb0N3UXlzQlBpMVMxZ0VaSVJrRjg0NTREOW81TXoxSHpWdDF3Mi11LUhQTldYakZONDdSY0htMzBUcERRUzhSRXFHaHVBelRQZFI5cHBDN3dmMXpJUnVVOHdDUjVnZEE5R0V5QzJuNGU1MGFWMm8wbDJGZkdXVlpXbQ?oc=5"
+   },
    {
     "date": "2026-11-09",
     "publisher": "Capital Brief",
@@ -8510,6 +8541,12 @@
   "summary": "Thai digital wealth platform for investors and advisers (THB 68.6bn mutual-fund assets under advisement, Q1 2026). Openspace co-anchored the US$10m Series B with Gobi (Jan 2020), its first Thai deal, and led the US$5.5m Series B+ via OSV Multiply with Krungsri Finnovate and Gobi (Jun 2023).",
   "signals": [
    {
+    "date": "2026-12-22",
+    "publisher": "Mitihoon",
+    "title": "SET ต้อนรับ บมจ. ฟินโนมีนา (FINNO) เริ่มซื้อขาย 23 ธ.ค. นี้",
+    "url": "https://www.mitihoon.com/2026/12/22/706447/"
+   },
+   {
     "date": "2023-06-02",
     "publisher": "DealStreetAsia",
     "title": "Finnomena raises $5.5m in Series B+ round led by Openspace",
@@ -8523,7 +8560,7 @@
    }
   ],
   "exit": {
-   "note": "Mitihoon, 2026: Finnomena has filed for an IPO and listing on the Stock Exchange of Thailand",
+   "note": "Mitihoon, 22 Dec 2026: IPO priced at 22 baht (60m shares, ~1.32bn baht); trading on SET starts 23 Dec 2026. Openspace held 14.8% pre-IPO.",
    "status": "process"
   },
   "firstSeen": "2026-11-05T02:23:36Z"
@@ -17388,6 +17425,12 @@
   "summary": "Sydney-founded online design platform. Sequoia Capital Global Equities joined the Sept 2021 round led by T. Rowe Price that valued Canva at US$40bn (with Franklin Templeton, Bessemer, Greenoaks, Dragoneer, Blackbird, Felicis, AirTree). Earlier 2018 and 2020 rounds were from Sequoia China, now HongShan. Aug 2025 employee sale at US$42bn; reported to be redomiciling to the US.",
   "signals": [
    {
+    "date": "2026-12-10",
+    "publisher": "The Manila Times",
+    "title": "Canva unveils ‘anti-slop’ AI model, eyes return to growth and IPO",
+    "url": "https://www.manilatimes.net/2026/12/10/business/foreign-business/canva-unveils-anti-slop-ai-model-eyes-return-to-growth-and-ipo/2487040"
+   },
+   {
     "date": "2025-08-22",
     "publisher": "Fortune",
     "title": "Canva's billionaire founders are minting overnight millionaires with employee share sale",
@@ -18422,10 +18465,17 @@
    "url": null
   },
   "summary": "Independent Australian equities and fixed income manager created through the TA-backed management buyout of Goldman Sachs Asset Management's Australian business; later absorbed Nikko AM Australia and Tyndall funds. TA SVP Lily Xu sits as board observer.",
-  "signals": [],
+  "signals": [
+   {
+    "date": "2026-12-16",
+    "publisher": "Pulse 2.0",
+    "title": "Royal Bank Of Canada Completes Acquisition Of Yarra Capital Management To Expand Asia-Pacific Asset Management Presence",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRGc4ZDU5QmJVdkM3Tnl3alZIZkwwdXVSVF9YcW56TzVUeUY5MF96NEZ3R2ZiWFBBQXlUSXJ2RnJ4bHR2b0dHdGtHQlJtSTNaLWRnZndRMWYwUy1vcGh0S3VpU0JZTmtoTXBfVDdKcXhDQ085ZlFjYkUzdnRoUUJGd2RTelB3bk9xQXBSTUo2WndtT3pobVdZRmthNEZ4aHprb3FRMWdja2lnTnZfMUtocUpwZGEwdm1BdlpPeEZTbVMtQnhNRTEzZzZWRmx4Vm5RdmZ4OVJB?oc=5"
+   }
+  ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: RBC completed its acquisition of 100% of Yarra (announced 15 Dec 2026); TA Associates and Amova have exited.",
+   "status": "partial"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
  },
