@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T23:36:38Z",
+ "at": "2026-12-23T23:36:41Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,9 +83,9 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 18073,
- "candidates": 350,
- "fromSignals": 33,
+ "archived": 18165,
+ "candidates": 353,
+ "fromSignals": 34,
  "boltons": [
   {
    "n": 1,
@@ -100,19 +100,20 @@
    "stage": "signed"
   },
   {
-   "n": 3,
+   "n": 4,
    "date": "2026-12-17",
    "month": "2026-12",
    "firm": "tpg",
    "portco": "kakaobank",
    "buyer": "KakaoBank",
-   "title": "South Korea's KakaoBank to Acquire Masten Capital for approximately $17.9 Million, Launching Installment Finance Subsidiary Next Year",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sMFI4c1g2WjZudnVPUW9pcmFmMjFUUmw1ZmlYbDJxc0RZbU1tMWt6MG9teVFhQmFaUWN6ejdaR2V4TVFSakVsZWZyOTAtTkNfamxYZElUS1BVbjA1M1VMVjdZVmNYcG5vdHNZQ1R3TVpyMnBwdkE?oc=5",
-   "publisher": "BigGo Finance",
-   "stage": "closed"
+   "title": "KakaoBank secures approval to acquire Mastern Capital",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOalpvRmVvVHZHOEJKZGlYZ1dtejZXeDhZOHd1QXJqYU5tNjA2bFczRU56MlMyZHpxZS00Y2NIS0MzMkcyVjF5OC1NaUxxOHpzcW9mSUhHUjB6UEotdExlajM0MGYxc0I3QkFIQm91bjZQVnU5b2dtNjJldFZJdG1scNIBlAFBVV95cUxQM0ZNQno1RHlfQ0xEVEpFSzhscm1aNHplUjg3bV9HbHctUnF3dS0zbHBham5fQ002c0lTdXVnSWNQc1ZyZFR3cU02b3dUQXM1RU96UWVzbUZFa2hlbU4zVHlFQ2gzR0VrcDNyYS15ZFNycUs4TmlhS0lDaFk1ZWl1aVJxOG5NUUQ5R2pqYzRzbm51c0t3?oc=5",
+   "publisher": "Chosunbiz",
+   "stage": "closed",
+   "fromSignal": true
   },
   {
-   "n": 2,
+   "n": 3,
    "date": "2026-12-17",
    "month": "2026-12",
    "firm": "eqt",
@@ -1603,7 +1604,7 @@
    "stage": "signed"
   },
   {
-   "n": 3,
+   "n": 4,
    "date": "2025-04-28",
    "month": "2025-04",
    "firm": "warburg-pincus",
@@ -1627,7 +1628,7 @@
    "stage": "signed"
   },
   {
-   "n": 1,
+   "n": 2,
    "date": "2025-03-26",
    "month": "2025-03",
    "firm": "warburg-pincus",
