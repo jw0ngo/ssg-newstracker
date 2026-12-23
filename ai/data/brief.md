@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Wed 23 Dec, 07:46 SGT
-90 new stories since the last publish, 8 hot.
+SSG Newstracker · Morning Brief · AI & Tech · Thu 24 Dec, 07:46 SGT
+91 new stories since the last publish, 3 hot.
 
-1. [HOT 79] ChrysCapital Exits Nuvama Wealth Stake Race, Leaving EQT as Sole Suitor
-   Sponsors · ByteWire News · 22 Dec
-   Why: A sale process or bid talks involving ChrysCapital in India or ANZ ($1.86bn): an asset in play in a sector SSG diligences.
-   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
-   https://bytewire.news/chryscapital-exits-nuvama-wealth-stake-race-leaving-eqt-sole/
-
-2. [HOT 78] 3P Learning (ASX:3PL) Brings Strategic Review After A December Market Update Into Focus
-   Targets · Kalkine · 22 Dec
-   Why: A running sale involving Learning Brings in India or ANZ in software.
-   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
-   https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbmRkMXMxbFVZcERaRThHX2tPekR2YnF3dktoWXFNQXQ4RDVvcTlVT0hEZV9teGFabVJTOTUwcTF0TUNtbEM0Q09nSmk2NDBJV2pYb3JDUk42X29ubUMxYlZZc0ZZVUswa3lYUlBKbmJQajJjTENxZnlwNTJIZ01helZMTTB0LVB4bHVkcTJqNnhyVmZ0ZnFNRzR2WnNhSS1BRnJmM1lRZDFHbUxBeHN3WGdmNTM0ejMxcmVZMW9mYnM?oc=5
-
-3. [HOT 77] Vietnam's Volvo distributor acquires Google search rival Coc Coc
-   M&A · Nikkei Asia · 22 Dec
-   Why: An acquisition involving Volvo in Southeast Asia in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://asia.nikkei.com/business/business-deals/vietnam-s-volvo-distributor-acquires-google-search-rival-coc-coc
-
-4. [HOT 69] NVIDIA acquires 14.04% stake in L&T’s AI arm
-   M&A · MediaNama · 21 Dec
-   Why: An acquisition involving L&T AI in India or ANZ (Rs218.6 crore) in AI: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/
-
-5. [HOT 68] Telkom Divests 70% Stake in Collega to Vela Software for Rp 304.9 Billion
-   M&A · Investortrust · 21 Dec
-   Why: Telkom Divests raised a round in Southeast Asia (304.9 Billion) in fintech: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://investortrust.id/business/126346/telkom-divests-70-stake-in-collega-to-vela-software-for-rp-3049-billion
-
-6. [HOT 65] PB Fintech Acquires Jaipur Hospital, Eyes Pan-India Expansion
-   M&A · Rediff MoneyWiz · 23 Dec
-   Why: A reported deal involving Jaipur in India or ANZ in fintech: a comp in the making.
-   Call: Note the mooted multiple and who is bidding; call any sponsor in the frame.
-   https://news.google.com/rss/articles/CBMisgFBVV95cUxNTmtzanJ2MXNsVE4tUklnQVVJTFR4NFkzanFRUktuMHY0eEF1ZW56Y2dpc09MblIwSzNnekxycGdiaU9GRmRUdDgtUGVLOW1IM0tJcHBBU0MtTzBqcEZqd2hSd09DWnlxSkNpeXMwWHc4US1ENG1YaTBMaG5pYjBIOGZ5U0ZjVnhQeEN6RTlidklsejg2VktBYkdLQmlDdkhpT25QZ2xlT0FuLXBqemtOMmN30gG3AUFVX3lxTE1pWlMybjAwTk9SQVZaVEp3RFJaUGQ4TzBJM0oxTk9RWGtBNTFySHpZaU1VMDhBNkhRLTVMX2syRFNBSnl2T2J2RExIb0NLV2Njc2hQSkRvU1VQb05ERjUyOWRzRkVNQWVYOTlPLXVjc2hNN0FiZ1NpXzN1SmM1bWVjdDMzV05xMmFNVHJVSEFlNUZRZDZfaWJLVmxGd0lHcFkwTzhIc2RxQUl4TkFrLTRaM21zSHVVVQ?oc=5
-
-7. [HOT 65] Acko files draft prospectus for Rs 3,000-crore IPO; seeks Rs 15,000-20,000 crore valuation
-   IPOs · The Economic Times · 22 Dec
-   Why: Acko has filed to list in India or ANZ (20,000 crore) in fintech.
+1. [HOT 71] Jungle Ventures sees Atomberg's $1 billion IPO as blueprint for AI startups
+   IPOs · Business Standard · 21 Dec
+   Why: Jungle Ventures has filed to list in India or ANZ ($1 billion) in AI.
    Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQW13d1JwRkFSWmc2eFU2dll0emxrUlQwZ1ZrTFI5U215ajBRTzNkRW0zTWc2SmszTUU2TFVBaEczRGM3cUdvRUFUUUJkWUl1Z0NTZi0xanZiSS1LMnNaMTBTakw0enNlaDA2MF95b3ZwdE85c1dnY0JVdWVXNTM3X09iUXJZcXhFOVFQR2ZiRHZSUHBaVXhndV9vWVJCUHJHSUVFLTVFQkV5ODlGTnlGN2ZHOUdOX0M2ajEyT2FTWnBfM3lfb2lqZmJic2Uzb1FETUpCUU1MOE5pU0RobWVOdmluLXlIMmxoS1HSAe8BQVVfeXFMUEJJWEdpV3hrRjh3RENLeEJCVjFudzBmWS1sTHYwYXV5a21sbWlCVmNEUi1IajZGTk94NVRuVzlIVmNCVzI0RXFDTU1pV0FoOTlPOW9TN2wzWHFJdzh0XzVJc2Z3VXZLRmRvQXhpUWNza3d6b1RzbW5Mc2JoM0ZIX0xiZmVHdGFsRVhrcXhfV2pJcHFrVm5aemkxYXRKcmJxNzJUV0ZBUzJ4OVZUQmNldmhiOHU0Q2FyOS00YXVDalhIanNNcWlmMF9jaW1BejEtaFl4ano1bDBrYndaZDFJWFduR0xOTWEwaTVVT09iT1E?oc=5
+   https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMFVIcHMzc2lmcG5fY2NmM011X01ZQjBNU0NydTlXOGZ5WXBvWlJHNXg2NTliSGEzc1ZuemNqa1JRb0pwRGdVSnRYaGJMSU54VWxTQThCZjhCOGF3ZFRJV1F0SmNCX2JocHdZWDBGR2RXZDRrdFhWaWFEOURnMU90NEJKYXBYQWYwd0o2ank2T3djT1RQNmk3TktFamlZbnFxVml6cE9YU2hKQ1ljUjFrWDB5WkI1anR6UER1MGhYVWFFUW80dGtNR2ZZcUtZTHZVNU5vb1VwRGpZUXJMZ1h3TjhJdW9idWZ2cHNn0gHwAUFVX3lxTE1RUXV6dE12dTd4V3lpbl9hZXRQdlhXRUQxTGRSOXE1cF9jeF9JQllSVS1ab3lpOUt0V3pLZTVpUndId241Y25NRjRlYTlTb3BTcUVCOVRjUllDVHRXQ1cyRW9VTFpRYS02NEZ3OFBnU1VPdXp0UndBZ1hQOWRHLVdyVDVtYkM4WVpMei1UbG5zWXVHUnNoMzZBMXFQQllRakltQmJvREktY005QzVPcHhpcS1XcFVCdVhCTTBFX1BDNWE4VE5VVUR3UDhDZGp4LWRuUUpVREl6SkIzVWRzTEJUX3h4YXVjQzV6NGxLUmw4dw?oc=5
 
-8. [HOT 65] Ramssol unit set to acquire 48.997% stake in Geekstart for RM35mil
-   M&A · The Star · 22 Dec
-   Why: An acquisition involving Ramssol in Southeast Asia (RM35m) in AI: a fresh comp for the targets SSG watches.
+2. [HOT 68] Nomura Halts Most Trading at Laser Digital and Weighs Sale After Crypto Losses
+   Targets · Medium · 21 Dec
+   Why: A sale process or bid talks involving Nomura Halts in North Asia in fintech: an asset in play in a sector SSG diligences.
+   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
+   https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMVFXVkRLTkdJWnVOQkl1V042MVNRRnQwZTMyY0xFYjVmeS1IeEVUV05abXZEbGRDbTBLLVlpMWxHYUN5V2RDb2pHSnVsU3pPVXhMYl9RcnlfNnd1SjB6NUNlRS1jNmhVdm5ySzVwYUlqQk5fcjJiR19ZLWVnVkdVbE55Zkh0REFyVlR2d2w5V3ItekpyYjVtbzFSRXNGcFNDdzlzSVcyVExCSG8tX0locUxIc2xIaFdZVHhDb1RtVjR6dw?oc=5
+
+3. [HOT 67] PE giant KKR sues Perpetual for killing $2.2b buyout
+   Sponsors · AFR · 23 Dec
+   Why: An acquisition involving KKR in India or ANZ ($2.2b): a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next pitch.
+   https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlhvZGctWXlMdlpNeW9Wdmx5aWk4c0xsN2gtMHM2dXBTbmFXeHlHclFGalhpYUJMbEN2c1lUNTlWdWR3TFVJRU9FcjJsWUNEVU1VMUJHWXEtY3NfQ0xDZEFjR19iUVZmMG1jaWhOMDR4Y3kzeVRha2VSVVhZVGVBMGtDYW80LTFLb0tpOHdQeUJXRVVaeGtoSWdYUHQ2bzJGYnZ3WEt2MDdOV0Y2YmZGNUYtUWhxVTQ?oc=5
+
+4. [WARM 64] NEC Software Solutions India completes acquisition of A5E Consulting to enhance SAP Services and Digital Solutions Portfolio
+   M&A · Yahoo Finance · 22 Dec
+   Why: The A5E Consulting deal has closed in India or ANZ in software.
+   Call: Record the multiple; the buyer now owns integration.
+   https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTh6VmtxZm4wbl94UGJGLUNNSU5vNElkN2JSN1JQb0ZlN3dELU8tREtxLW1EaUdJdVNZWnlCYkk0QVBqTVVRNUdpZHFHVWxBaUM4cktNdGpYZ2dHdHlBMWl6cjNpZnhUNzUzMG1TcnNLckl4cm9taHV3bmtwU3cwUFJaNTVvLXFFZzlyZWRWcUlEQ2xIQkRtYnY3TDJ2bW85?oc=5
+
+5. [WARM 63] GTCR nears deal for $10bn insurance software business Applied Systems
+   Sponsors · Private Equity Wire · 23 Dec · 2 outlets
+   Why: A sale process or bid talks involving GTCR ($10bn) in software: an asset in play in a sector SSG diligences.
+   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
+   https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzhwcHJBc0ltLUpVTjJpVXF5dHFVV0J0R05UTFZ0d2ZpVkNLSEVQR29SSnczRDBmVFlxM0tZd3NBQXdzblc4Z0RvdkNwYmlpZFlzdld5cXJ5bWhDRVV2RHk1RmV6M2JEemtNM1ZocEp4cXVTQTd3bmdCUDloZ0hYSU42RkFDeWl4bmFMM1N5WWZSeEdEN2FnRVpHMFNaX09HVnZlSnVB?oc=5
+
+6. [WARM 63] Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr
+   Targets · Inc42 · 22 Dec
+   Why: Acko raised a round in India or ANZ (₹550 Cr) in fintech: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxNRUd5ajZqT2g4MjFMVVZvcmF5dVZIMENWejdSLWpWWUs1akc5c0RLX0kzbklyaVllTF85eHNVRzVMYzluTGF1Q1BLVGZ2MVZRVk1TTEdsdHJmdFVyYmhSUEhxMWszX0FIT3c1aTlRcUd2dmpNeXhEal9Bekg2T3hMOGN6YUprVkNCY2d2RThUaVhFa1FUSkotbmxjTlFDbWtaY2ZpYy1ickZYOEc3ZXVSSEg2MXo?oc=5
+
+7. [WARM 63] Cyient acquires Tao Digital for US$218m to boost AI capabilities
+   M&A · scanx.trade · 22 Dec
+   Why: An acquisition involving Cyient in India or ANZ (US$218m) in AI: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
-   https://www.thestar.com.my/business/business-news/2026/12/22/ramssol-unit-set-to-acquire-48997-stake-in-geekstart-for-rm35mil
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxNdmk1czRpdmFGNnlXUWJWOS1OY21lMzROa2JJVDNpUjZudlByblUxeGlwVDROZGNwdjN3bVhDel9tZ1BhbXk3dm8yb1M2bFV6R3lqXzZ0ZUlHa1kzalMwdWtPVUdiU2FPVDN2dV84YUdZd1dDWVpDcUlpeWQwb0hvckRpUFY0bWY1ak5LMXdCWVRnU19heUt2Z3NQbXl1NU1lTUVGRw?oc=5
 
-9. [WARM 64] Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs
-   M&A · DIGITIMES · 21 Dec
-   Why: A reported development at Ooredoo in Southeast Asia (US$2bn).
-   Call: Watch; no call yet.
-   https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html
+8. [WARM 62] Thai startup Finnomena slips after debut in country's biggest IPO of 2026
+   IPOs · Reuters · 23 Dec
+   Why: Finnomena has listed in Southeast Asia ($38.8m) in fintech: a public comp from today.
+   Call: Update the comps set; tell the sponsors holding similar assets.
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxONEZmWmhBTFA4Mk00WE9UQzA5QW14SUdRTk1Udk1ieEVnSWp2aFE3My1MNklGc29lY3M5M3h4OGtFU2I2ZDhLdFlKZ1hLc2xUbzFDNHJ6dXBSUUxibXRvdm0tOThrME9rVkV0eVhEdnA0ejB2T2IwY1gzc3VUYVB2a1lVWUl4SGUwY3YwZTV5eDhhMUxRX2M1RzhwMXhJMkFMUHNZZElTcEllS2x6WmlR?oc=5
 
-10. [WARM 64] Pemba-backed ctrl:cyber caps off year of M&A with new acquisition
-   M&A · AFR · 21 Dec
-   Why: An acquisition involving Pemba in India or ANZ in cybersecurity: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next cybersecurity pitch.
-   https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1RiSHl0MjYxS1BxWGlBUE43NjhyLUl4M3BDOHhZU2gtNVpUTENDWmIxZjVFa2VPelU0c0V3SFZNTVJnVnFlN3ZOZE5VQ0Q5MGdJWURtd0VKSDhNTEEzN0o2VGlkVGdaZW9NUXRlQ3Z5MUNtQXlDX3gzVm9YZ1QycDUxbER5RHVIVnJ5aGNXc3VJYWYweHlLWHI5R1dxU24yekd2Z1UxODVFLUdPTUkxTTQ4UjBmYTBE?oc=5
+9. [WARM 62] Razorpay’s Pre-IPO Year: When AI Became The Other Side Of The Payments Giant
+   IPOs · Inc42 · 22 Dec
+   Why: Razorpay Pre-IPO has filed to list in India or ANZ in fintech.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxOR0hOd2xPbDN0STlNZFBsVFVoRE5CTVdBaG9Xd0ZzcUd5UHU0NDhWTUU0NWpGdmhSczBqeUU0Z2tvTDM1ejJoUnVkNzVwbTlVWVRvZDl2MlZFUFRzanZVZWUyZEJ3VGpZbkpZRTlNSXcxUUZ2S1BrSkZ6enJVQWlzU0pNeHZkVEo5WUt4QVVZSVlkVk9mV1NGUm44eW50RTZXVmV4MA?oc=5
+
+10. [WARM 61] Varonis shareholders approve $6.3 billion Proofpoint acquisition after challenge to sale price
+   M&A · CTech · 23 Dec
+   Why: An acquisition involving Varonis ($6.3 billion) in software: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
+   https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUzkwdGltMWd3YnhibEsyN19uRzRTYk83UHp3ai1FTWRVYVhtQmZoZVp6MkN5ajVRZnY4Y2JqWWhlNmdlZjdOOV9GOVAzYU5tbU1yeTktRWVJSHhNb0NxSVZmWUdqWEk?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
