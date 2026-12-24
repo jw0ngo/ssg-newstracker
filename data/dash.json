@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T23:36:41Z",
+ "at": "2026-12-24T23:36:47Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 18165,
- "candidates": 353,
+ "archived": 18252,
+ "candidates": 354,
  "fromSignals": 34,
  "boltons": [
   {
@@ -1604,7 +1604,7 @@
    "stage": "signed"
   },
   {
-   "n": 4,
+   "n": 5,
    "date": "2025-04-28",
    "month": "2025-04",
    "firm": "warburg-pincus",
