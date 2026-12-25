@@ -1634,6 +1634,12 @@
   "summary": "17,000-person data-operationalisation and AI services firm serving financial information, media, edtech and life-sciences clients; BPEA EQT bought it from Partners Group and is running a buy-and-build (SG Analytics 2025, NextGen Invent 2026).",
   "signals": [
    {
+    "date": "2026-12-24",
+    "publisher": "Political.org",
+    "title": "EQT-Backed AI Services Firm Straive Files Draft Papers for Up to Rs 3,000 Crore IPO in India",
+    "url": "https://political.org/2026/12/24/eqt-backed-ai-services-firm-straive-files-draft-papers-for-up-to-rs-3000-crore-ipo-in-india/"
+   },
+   {
     "date": "2026-07-07",
     "publisher": "StartupWired",
     "title": "EQT Plans Straive IPO to Raise $400 Million in India Soon",
@@ -1653,8 +1659,8 @@
    }
   ],
   "exit": {
-   "note": "StartupWired, 7 Jul 2026: EQT planning ~US$400m India IPO at ~US$2.5bn; no SEBI filing found, and PitchBook lists the IPO as cancelled (seen 22 Dec 2026).",
-   "status": "rumoured"
+   "note": "Political.org and other reports, 24 Dec 2026: Straive filed a DRHP with SEBI for an IPO of up to Rs 3,000 crore, all offer for sale by EQT-linked holders; no price band or dates yet.",
+   "status": "process"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
  },
@@ -7484,8 +7490,14 @@
    "basis": "reported",
    "url": "https://techcrunch.com/2024/05/02/permira-to-acquire-digital-fraud-detection-company-biocatch-in-1-3b-deal"
   },
-  "summary": "Behavioural-biometrics fraud and account-takeover detection for banks. Macquarie Capital, an existing shareholder, increased its stake in Permira's May-2024 majority buyout; Permira agreed in Jul 2026 to sell BioCatch to Visa for ~US$2.4bn, implying a Macquarie exit on close.",
+  "summary": "Behavioural-biometrics fraud and account-takeover detection for banks. Macquarie Capital, an existing shareholder, increased its stake in Permira's May-2024 majority buyout. SOLD: Visa completed its ~US$2.4bn acquisition of BioCatch in Dec 2026, ending Macquarie's holding.",
   "signals": [
+   {
+    "date": "2026-12-02",
+    "publisher": "Biometric Update",
+    "title": "Visa completes $2.4B acquisition of BioCatch",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE9Ra0hrYURjYXMxYWlzMTg2ZkcwbDlQU0ZKc2gwMG05d0dDdFhLZUxFY0RINmNsQUdXZ2F3UjMxaWwxVXprWWlQVE5icTFQdHhwQUx3SGFJeHJ3ZFQ0aTZuOGl0T1NoR0YyT01JWkRVWEY2NlhrU1duNTZqNnM2dFhUUU4tdjhnTWc?oc=5"
+   },
    {
     "date": "2026-07-16",
     "publisher": "Permira",
@@ -7500,8 +7512,8 @@
    }
   ],
   "exit": {
-   "note": "Sale to Visa announced 2026-07-16; completion not confirmed in sources",
-   "status": "process"
+   "note": "SOLD: Biometric Update, 2 Dec 2026: Visa completed its ~US$2.4bn acquisition of BioCatch from Permira and other shareholders.",
+   "status": "partial"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
  },
