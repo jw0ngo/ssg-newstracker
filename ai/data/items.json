@@ -1020,6 +1020,18 @@
   "firstSeen": "2026-11-19T23:46:57Z"
  },
  {
+  "id": "04b1b8bec256",
+  "theme": "listings",
+  "title": "Anthropic IPO Share Orders From China Are Said to Be Rebuffed",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSXR2WDdyNDdpUjZDdi16dlZpZ2MwSmZGZkFCbUtueHlhMlF1Y0RnZ2V4VGNfX2NucnhQbjVaSWlFa0hteUZ5TEQ1QmRRdmhMdHFhZ01IOHVvdUxhSUFjbTZUWlZmNHV2SWtCcmxHdktzd0s3SG52NVJFc3RlWGdiOWc4SXJ3c2o5VmI1Ry1WUXFpd2tfTURzTW13TW1OS2JEeXcybUJmVkJYOV9EM28wTDF3?oc=5",
+  "date": "2026-11-13T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Bloomberg.com",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "04b27df00493",
   "theme": "enterprise",
   "title": "Software Stocks Surge Back as AI Sell-Off Reverses in Q3",
@@ -3984,6 +3996,18 @@
   "firstSeen": "2026-10-29T23:48:27.049Z"
  },
  {
+  "id": "127964ff657d",
+  "theme": "listings",
+  "title": "Scripbox files confidential IPO papers with SEBI",
+  "url": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808",
+  "date": "2026-12-24T00:00:00.000Z",
+  "summary": "Indian wealthtech platform Scripbox filed a confidential draft prospectus with SEBI on 22 Dec for an India IPO, per a public announcement dated 23 Dec; the fintech bought Bluechip Capital's mutual fund distribution business in June 2026.",
+  "publisher": "Entrackr",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
+ },
+ {
   "id": "127c412a20c4",
   "theme": "listings",
   "title": "Youibot seeks $72 million in Hong Kong IPO",
@@ -6072,6 +6096,18 @@
   "firstSeen": "2026-12-20T23:46:27Z"
  },
  {
+  "id": "1cd647c0fa0c",
+  "theme": "sponsors",
+  "title": "Marlin acquires occupational and employee health software provider Immuware",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc25NYUp1Z3l1aXZGVVREQUxpcFktZVlIV0NDLWRralFyZFgyb1VfYkxQaHJhUUxzeGw2MWlySEhsTXNWTjJHVzNRS19jOHNwYnRnSHgxSGlGYWhTQUw2ODI4a0NMb1JqbDA5V2tiY25GZWVwckRFQWVCampvX2hOLUYybEhfaEFBOUMzQTNwNmRvakRyWm9RR1lrWkhBZ2Q1eUVVMjFWTF9HWDFKbXFvQkFLY0tRSXV3ekFv?oc=5",
+  "date": "2026-12-14T07:00:34.000Z",
+  "summary": "",
+  "publisher": "PEI Private Equity",
+  "source": "pe",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "1cea0fac0d85",
   "theme": "listings",
   "title": "Ambani’s Jio seeks to raise $3.2B in what could be India’s biggest IPO",
@@ -6912,18 +6948,6 @@
   "firstSeen": "2026-10-27T23:51:51.619Z"
  },
  {
-  "id": "21713e6c5dd6",
-  "theme": "ma",
-  "title": "Diversis Capital acquires inventory software maker Fishbowl",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQUt5NlRIVS1Mcm1CYnFYVG12S0VVVmtOMV9sZ3p1V2ZmZHRFdUFEOUVHZUFmQURSOGNyZEZ4MkNac2tEMEhMYTNjVktId1pOLUF3dlpSTnlhV2E0M0ZGbTZ0bGRqWHpGYjZfeU5aejFmUU5TT3d0Yk0tZFBZbGIyNE1MYmxHTU9UdWZ3aTF5dDVHV0F2STRQcg?oc=5",
-  "date": "2026-09-26T22:36:09.000Z",
-  "summary": "",
-  "publisher": "Dealroom",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-26T23:51:11.810Z"
- },
- {
   "id": "21722866188e",
   "theme": "infra",
   "title": "China may allow ByteDance, Alibaba to buy Nvidia RTX PRO 5500 chips",
@@ -7318,6 +7342,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-12-16T23:50:56Z"
+ },
+ {
+  "id": "232f39c14f7f",
+  "theme": "listings",
+  "title": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHRrdkxsXzhVUUtVWGpQS1l6YWJMckpSUThnZ09vVVAtQjBBbktyNEhmczBzU0RMcnRjSUM0ZHh2c29WWk5zUG5ZLV92NjlFREotUUM0NFMydlVYa2lKd2JROVVZNV83dHJQdF9fRDAzT3lJdFItUHFHbXVNUlV5RHo5c2h0cFlaazNja0lWUnRRbDVlclQ4VlpxenBTbGc3a1NvT1FCVGZqZE40U095Wk54REk0STFfeWZNRklSNi1PX05oeGhab0pSRzVuWmlaTEJZVGxn0gHbAUFVX3lxTFBUdlFwbEFMWWtseFVDdVlLaENxQ1UzblhwdjRybmpKbFUtblZ2Y3IxNmhoSUVqVGEyQmFHQTRQX0ZFQjVZSTdFaWZkU1dtSnpuMFhJU0VkUWtwUk11NlNoZFhmaVc0dHBlWkJnUkZ0RzZuY2pLT0diVE9CZU9vLWpfaWMxYU9oUHl4LUdkSy11aGZ4SVppYXdQWWFSX2Nma05TTlVNSVp4ejVyeWhTTHVTbXFmQ3FkaFhrWmxPSWp6ODlkbVBpR2ZCUmczaHl6Rmk3OWxEZ2NwdlNOaw?oc=5",
+  "date": "2026-12-25T07:09:58.000Z",
+  "summary": "",
+  "publisher": "Business Standard",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
  },
  {
   "id": "237b7c149dee",
@@ -8458,6 +8494,18 @@
   "source": "official",
   "official": true,
   "firstSeen": "2026-12-19T22:51:30Z"
+ },
+ {
+  "id": "27b19de1e4a7",
+  "theme": "listings",
+  "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYW42X2diMTRCaVJqVjV1cklOQWF0aXZ2TWlyMHBXM0c5bGw2QUdDblFXeUpTbVFkd1B6emJ4LXRZVlhVRjVIZXpGNFRuMzh6UmpIMHF5V0FHd0lmZ3FjR21CV1VweDg2MlhYcDI3dHJwQlBhZ0tPVFZfaGNESGYzaFRocWdyVjFldzdXYzhrWXlfNVVVbjFRQlZCbHIyeTI4QjAwRlJkNTk0b2lPcHlxZy15UDdCSW52TV9pSGVzM3NScnVhQmlILVh0azNJQ0pYZ2ZJZFZhZ0dySUU2NGdBVXBR?oc=5",
+  "date": "2026-12-24T22:32:17.000Z",
+  "summary": "",
+  "publisher": "IndiaIPO",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
  },
  {
   "id": "27b53c534854",
@@ -10260,6 +10308,18 @@
   "firstSeen": "2026-10-18T23:48:05.410Z"
  },
  {
+  "id": "31aae42256c5",
+  "theme": "sponsors",
+  "title": "TPG and Corpay to take BILL Holdings private for $6bn",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTmh1NEpYSmQ1emVQbGl5M0o0UF85dXdydkZpRUVaMzRrems0ck8zc1VPYmNESktZM3phQ1R2V0Jad1A3cWJEUmFJYjVVdVJfRkNPREhCWTllSnBzQldsZUJzYXg3c3pxQXFkNXJZWjJGZHR1RlBCY0tLQUtQVE9DX3lUS2tDSWpDTlF3V3Vvelc?oc=5",
+  "date": "2026-11-20T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Private Equity Wire",
+  "source": "pe",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "31acd2640f1f",
   "theme": "platforms",
   "title": "Gemini Launches 0% Stock Trading in Push for 'Super App'",
@@ -11220,6 +11280,18 @@
   "firstSeen": "2026-10-05T07:46:33.871Z"
  },
  {
+  "id": "37d564728b05",
+  "theme": "platforms",
+  "title": "OpenAI releases photos, details about its AI group wedding",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5KcEJtejVIaExpQ0JLTm9UdzhtelJzVFhGV3pZNzdYN01UU2VSUGtqakd5X1ZIZ3NZYlAtS1htR3AwdmQzQ0pjLXN1U0JrWFNoYzQ3MnNNbG1JQ2ZaWnJ4VzNhNVhzTHFLdHl6cTlWaS00VWdvSHc5NVJtcVVpWnlLbmxlZ0VoeHltdkpPM0tLdw?oc=5",
+  "date": "2026-12-24T22:08:00.000Z",
+  "summary": "",
+  "publisher": "USA Today",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "37e8c7f71ce2",
   "theme": "targets",
   "title": "Databricks Valued at ¥38.3 Trillion, Raises ¥650 Billion to Strengthen AI Agent Platform",
@@ -11710,18 +11782,6 @@
   "source": "official",
   "official": true,
   "firstSeen": "2026-11-18T22:51:48Z"
- },
- {
-  "id": "3aefd6107c62",
-  "theme": "ma",
-  "title": "Diversis Capital acquires infrastructure construction software provider Infotech",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSnhvelFMNWVFbE5rNHRnd3lKbW05Tmo0bjlveEl5Z0k3RDNMQjJwQmZlbG0tbVhtUExIU3dRRTUtZFZlaDJEdnBFQjUtdFNNYnNkZ0ctUDhONW5QUjItRk1xY2xMUnpSNzIyckRWMXp3VlpqSGJZRUtTLTdnLW10alNSbTNXMlpoM1NPSmhrTExqdjR3azR4Wlc4OF8zdnFMa0dIcGR5QzFxS1hpRHhteUhsT3c?oc=5",
-  "date": "2026-09-26T19:12:59.000Z",
-  "summary": "",
-  "publisher": "Dealroom",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-14T23:46:58.861Z"
  },
  {
   "id": "3afaf1eb7c77",
@@ -14220,6 +14280,18 @@
   "firstSeen": "2026-11-18T22:51:48Z"
  },
  {
+  "id": "476a42609ae7",
+  "theme": "sponsors",
+  "title": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHRrdkxsXzhVUUtVWGpQS1l6YWJMckpSUThnZ09vVVAtQjBBbktyNEhmczBzU0RMcnRjSUM0ZHh2c29WWk5zUG5ZLV92NjlFREotUUM0NFMydlVYa2lKd2JROVVZNV83dHJQdF9fRDAzT3lJdFItUHFHbXVNUlV5RHo5c2h0cFlaazNja0lWUnRRbDVlclQ4VlpxenBTbGc3a1NvT1FCVGZqZE40U095Wk54REk0STFfeWZNRklSNi1PX05oeGhab0pSRzVuWmlaTEJZVGxn0gHbAUFVX3lxTFBUdlFwbEFMWWtseFVDdVlLaENxQ1UzblhwdjRybmpKbFUtblZ2Y3IxNmhoSUVqVGEyQmFHQTRQX0ZFQjVZSTdFaWZkU1dtSnpuMFhJU0VkUWtwUk11NlNoZFhmaVc0dHBlWkJnUkZ0RzZuY2pLT0diVE9CZU9vLWpfaWMxYU9oUHl4LUdkSy11aGZ4SVppYXdQWWFSX2Nma05TTlVNSVp4ejVyeWhTTHVTbXFmQ3FkaFhrWmxPSWp6ODlkbVBpR2ZCUmczaHl6Rmk3OWxEZ2NwdlNOaw?oc=5",
+  "date": "2026-12-25T07:09:58.000Z",
+  "summary": "",
+  "publisher": "Business Standard",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "478632b96cdb",
   "theme": "targets",
   "title": "Sentra Raises ¥24 Billion, Betting Capital on Data Defense in the AI Agent Era",
@@ -15348,18 +15420,6 @@
   "firstSeen": "2026-10-07T11:38:17.671Z"
  },
  {
-  "id": "4e593ef46514",
-  "theme": "listings",
-  "title": "Anthropic's IPO is a $300 billion test for Amazon",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMDJ6SlViYVdlaWtOZlJCRjRPQjJmdWRORFQ2cmZWdk9rTVhYcWdLaWdpZzI0OTM2RDJRVDlLWk5QQ3JaWXhfQS1renp6Tk1JNDNiUmFkZWNUdlZfN3JjYWZkb2QzRnZOM2xHU0xneTZucXpzZkdrTDRnR2t5OHowUm4yQ0dhVVhMZUZnN2ExMWJ4eTdGbi1ZMEQ1TQ?oc=5",
-  "date": "2026-09-26T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Yahoo Finance",
-  "source": "ipos",
-  "official": false,
-  "firstSeen": "2026-10-11T23:47:58.451Z"
- },
- {
   "id": "4e5b87ad452a",
   "theme": "platforms",
   "title": "OpenAI launches Images 2.6 with GIFs and SVG export",
@@ -15994,6 +16054,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-11-18T23:46:43Z"
+ },
+ {
+  "id": "50f861c9677c",
+  "theme": "sponsors",
+  "title": "EQT-backed AI services firm Straive files for IPO in India",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPblI1YTc3RHNTckNjRlQwUlJVVklOOGo2SzI0LVFRU2VneWlIM1ZDS0lfZ1ZBd21ScUpMQVBSc0Z3cno1NnNxWkYzOTJuR1FTUlpUVnBVOWJ1alFLT1E0WFNqQzVwV25HZllVenltMEZSbG9Cb0ZmYWdLMmpLdURwNWwzUEJDalF1amZpRldZOGRyU1NOWnprcmEwYUlMZE1WcG1lcER3?oc=5",
+  "date": "2026-12-25T05:43:18.000Z",
+  "summary": "",
+  "publisher": "CNA",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
  },
  {
   "id": "50fd69a80667",
@@ -16870,6 +16942,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-11-26T23:47:02Z"
+ },
+ {
+  "id": "5518a26442bd",
+  "theme": "ma",
+  "title": "Goldman Sachs Alternatives buys Korea's TMAP Mobility in $449m deal",
+  "url": "https://www.dealstreetasia.com/stories/goldman-sachs-alternatives-tmap-mobility-505018",
+  "date": "2026-12-25T00:00:00.000Z",
+  "summary": "Goldman Sachs Alternatives signed on 24 Dec to buy 81.5% of Korean mobility and navigation platform TMAP Mobility from SK Square for about 600bn won ($449m); SK Square first buys out Affirma Capital and EastBridge's 21.7% and keeps 10%.",
+  "publisher": "DealStreetAsia",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
  },
  {
   "id": "5545f737aca8",
@@ -22956,6 +23040,18 @@
   "firstSeen": "2026-10-27T23:51:51.619Z"
  },
  {
+  "id": "75055ebc763e",
+  "theme": "platforms",
+  "title": "Nine AI models launched in December. Four of them kept their predecessor's exact price.",
+  "url": "https://certain.substack.com/p/nine-ai-models-launched-in-december",
+  "date": "2026-12-24T00:00:00.000Z",
+  "summary": "AI API pricing note: from 20 Nov to 23 Dec no indexed model got cheaper; five dated price changes were all increases, including Google's flagship Gemini moving from $2/$10 to $4/$20 per million tokens and OpenAI ending a launch promotion.",
+  "publisher": "Certain (Substack)",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
+ },
+ {
   "id": "7507380c169a",
   "theme": "platforms",
   "title": "DeepSeek releases Super-Agent, an autonomous AI agent for programming",
@@ -25584,6 +25680,18 @@
   "firstSeen": "2026-11-25T23:47:00Z"
  },
  {
+  "id": "816d21541df2",
+  "theme": "listings",
+  "title": "EQT-backed AI services firm Straive files for IPO in India",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
+  "date": "2026-12-25T14:29:35.000Z",
+  "summary": "",
+  "publisher": "Reuters",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "816dfd5419c8",
   "theme": "sponsors",
   "title": "SoftBank's AI Ambitions Face a Balance-Sheet Reckoning as Quarterly Results Land",
@@ -26818,6 +26926,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-26T23:51:11.810Z"
+ },
+ {
+  "id": "87d3a078dda7",
+  "theme": "listings",
+  "title": "EQT-backed Straive files for $323m India IPO as AI services revenue grows, but profit declines",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVJFa04zWXVyOEJFZkpaR2tSMVduSm1STmR4aFRZZFVfaHdTNUlrcmROMkJkUFRYblRqRnVacldrQl9UZE56Y2Fjek1lWWYteHpEX0FVaV9XQlkzLVN6UW9zcDJobDZZX3JPbW42ZkpwY05ZWDRiRThqY1dQQVRPMFZNNHZSeHhDWE5pSmlTeUhESEw2TDJXZzdTM3ZMOHVrQ0l5X1ZvZjFfUG1kdTJuTUJYZGNEMUl5?oc=5",
+  "date": "2026-12-25T14:09:17.000Z",
+  "summary": "",
+  "publisher": "Tekedia",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
  },
  {
   "id": "87dd6997369d",
@@ -37476,6 +37596,18 @@
   "firstSeen": "2026-11-16T23:46:53Z"
  },
  {
+  "id": "c0e2c223d9a9",
+  "theme": "ma",
+  "title": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZXFMdGFUc2ZvVUYtZlJQUlRrNkhZbGhrUVQ3RVF2cGxZem1pOTQtRzRlaThKMmM2UkFJYjhRN1laMVZ1MzJLNGRybnNodEdNWDdJaHJqZHFnOFVPZ2paQ2JxWTRSQ2kxb3IwTkc5QnVWMHJHRk5wT0M2ek1kMndwMmxOdVpBZzVmcDd4cS1XX2VwQmZucVowU3QxMUJLZ1ZQa3RnZWZTc2g4cHN1RnJfbEhrUFZwUjY5NlNueC1pR3IzdnBSX1Rmc3NFOUJLTW45NWRJMTlRU3I?oc=5",
+  "date": "2026-12-25T21:56:15.000Z",
+  "summary": "",
+  "publisher": "TIKR.com",
+  "source": "strategics",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "c0eaeb1aa3e6",
   "theme": "ma",
   "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
@@ -38796,6 +38928,18 @@
   "firstSeen": "2026-12-23T22:51:35Z"
  },
  {
+  "id": "c7a4b6248f6b",
+  "theme": "listings",
+  "title": "XTX Technology launches $90 million IPO",
+  "url": "https://thebambooworks.com/xtx-technology-launches-90-million-ipo/",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "Chinese fabless memory chip designer XTX Technology opened a Hong Kong IPO to raise up to HK$708m ($90m), offering 13.8m H shares at HK$34.40-51.40; pricing is due 28 Dec and trading starts 30 Dec on HKEX.",
+  "publisher": "Bamboo Works",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
+ },
+ {
   "id": "c7b08f3c1323",
   "theme": "listings",
   "title": "StepFun and Infinigence AI reportedly suspend Hong Kong listing plans after Chen Jining’s downfall",
@@ -38914,6 +39058,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-12-15T23:46:28Z"
+ },
+ {
+  "id": "c82858dc105f",
+  "theme": "platforms",
+  "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPek81QTNkQmlPY3pEV2FLM0QyS2xidENNLW4xYUN0QjVGbkRsR2twRktSZy00NHhOb3VQUUw5c3Z2ZlUxY2ZQeXQ2V0g1WHMwUHFvWjEwTXdjMmJPa3hfc2ctM19aTmdjQjJjXzlncVRBVUZFa0FIcHdEU0ZzbG5OVktEOThFWk5iTEF2SndCMGNlenZYM1gtZ01LVTZZenZubXl6OHdKMEloWFg1RzQzLU55d2hwSmtzZHhpNGhXSnlRZDBWUURHTjVKNTFWZw?oc=5",
+  "date": "2026-12-21T19:21:48.000Z",
+  "summary": "",
+  "publisher": "Reuters",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
  },
  {
   "id": "c8582ea53b60",
@@ -39934,6 +40090,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-11-04T01:29:25.534Z"
+ },
+ {
+  "id": "cd5e43a1422a",
+  "theme": "listings",
+  "title": "Wrtn selects Morgan Stanley as joint lead manager for IPO",
+  "url": "https://www.digitaltoday.co.kr/en/view/134907/wrtn-selects-morgan-stanley-as-joint-lead-manager-for-ipo",
+  "date": "2026-12-04T00:00:00.000Z",
+  "summary": "Korean consumer AI startup Wrtn Technologies added Morgan Stanley as joint lead manager for its IPO alongside Mirae Asset Securities, with NH Investment & Securities as co-manager, to reach overseas investors as overseas revenue grows.",
+  "publisher": "Digital Today",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
  },
  {
   "id": "cd80f8becd1f",
@@ -42492,18 +42660,6 @@
   "firstSeen": "2026-10-19T23:46:50Z"
  },
  {
-  "id": "da7706c3e721",
-  "theme": "ma",
-  "title": "NetApp (NTAP) Acquires AI Storage Software Firm To Expand AI Infrastructure",
-  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmxrLXZKUlYyX2x3T1ZuTTAyWjlDektlbU9ETk5TZ2JoVjQyWFdRR1B5UG81b2J6YjlNbTlEZDNtNGMxVndnd2lhTUpOM1hPQ2ZRS0ZoSW53Z3RIbHRfd2lEeGdsOFBBLXQtUWt4S2haejZSUGxJNzRFQVRNbzM4YUF5bXpMNTZZSWJveHJKNUVwdFZWWGp4OVhQdw?oc=5",
-  "date": "2026-09-26T07:00:00.000Z",
-  "summary": "",
-  "publisher": "Yahoo Finance",
-  "source": "coverage",
-  "official": false,
-  "firstSeen": "2026-10-07T11:38:17.671Z"
- },
- {
   "id": "da89c3787bef",
   "theme": "capital",
   "title": "OneByZero raises US$20 mil Series A led by Jungle Ventures to scale enterprise AI across Asia Pacific",
@@ -43008,6 +43164,18 @@
   "firstSeen": "2026-11-05T00:01:43.824Z"
  },
  {
+  "id": "dd0c8c18c287",
+  "theme": "sponsors",
+  "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWMweDYtQndtZWZFVHQ5OVJOcWIxaVBrYmdNUkx5MEVZUEdvcWt5eUlHdjNxcGZTS2VISHh6OFRHbk1IOVRISnFXSDhVMDAtekUxaUxvQURqb25lNnFHR1ExUGpRQkJkalZIVlQ2VzlLc01NVGg5QzFfcktmR3hoR0dvc0UtY2tKR3N0ellqV0lXQmZJSVEyNVU0UER3RlkzcDNtczVWOEFFRFZZM3FuSTBKX3F0bzhjdDhqaWZyQUV5VnFvOFVITXVnczJZRkNaVkE?oc=5",
+  "date": "2026-12-25T03:53:48.000Z",
+  "summary": "",
+  "publisher": "Investing.com",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "dd106119de82",
   "theme": "listings",
   "title": "Anthropic IPO Reportedly Oversubscribed 7 Times – But Will The AI Euphoria Survive The Stock Market Debut?",
@@ -43162,6 +43330,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-12-01T23:46:40Z"
+ },
+ {
+  "id": "ddec4ef5bcf1",
+  "theme": "platforms",
+  "title": "Microsoft warns AI agents are making cyberattacks cheaper, more scalable",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUXNKWUJzZkkwazZkOFBKSWY1aDVyc3E2SzNWY1hLelNUTFhjNjF5RGF6Qm5saHREVUlhOW9FWjhaTWhLRFZ5Y3c3VjBSQnJ3eEd4TWdqV09tdndFRmYyenlZdE5XRTZyWEdjTkNhLWVHSkZFRU9fX1YzOUNnRWw2bnhDcG1Mbkgtc2t4WmwyUUxOc0pVSk92Uko1TVM1SlZDWGhfd0xlejMtRGJvSndndC1DUThTbjVfU000?oc=5",
+  "date": "2026-12-24T10:15:24.000Z",
+  "summary": "",
+  "publisher": "NewsBytes",
+  "source": "incumbents",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
  },
  {
   "id": "ddf0ea2bb5a7",
@@ -43582,6 +43762,18 @@
   "source": "rounds",
   "official": false,
   "firstSeen": "2026-11-12T23:48:01.628Z"
+ },
+ {
+  "id": "e06f81c59f0e",
+  "theme": "listings",
+  "title": "EHTech's Hong Kong IPO advances with CSRC registration",
+  "url": "https://thebambooworks.com/ehtechs-hong-kong-ipo-advances-with-csrc-registration/",
+  "date": "2026-12-21T00:00:00.000Z",
+  "summary": "Chinese network chip developer EHTech, whose chips speed data transfer between servers in AI computing clusters, completed its CSRC filing for a Hong Kong IPO on HKEX.",
+  "publisher": "Bamboo Works",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
  },
  {
   "id": "e078b94ce7f2",
@@ -47712,6 +47904,18 @@
   "firstSeen": "2026-10-14T00:26:00Z"
  },
  {
+  "id": "f4c9bea9cdb1",
+  "theme": "listings",
+  "title": "Singapore-based AI firm Straive files for ₹3,000 crore IPO in India | Straive earlier planned IPO of ₹3,800 crore | Inshorts",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT0hwWHFkVmg0UnBFTHdveElOTmV3N2Nya05zbXdCbVBSYWVnYV9odUoyV3gtQkNDSFJhYWZTRVJUSWJMaXZRVEtxb1BSeTk5WGJGa2tXN05yMmFzWDMxUUtIVzVFQzNuUUJETTRyN29HUk9DeDFPWUNjc0ZjUWRrdzdWSXVBa1Y4aXhvZ1BPLURSU1dsY21sQzY4eVZkRWJ3ODM1Mk9fc2dNS2Z4Q2cw0gG0AUFVX3lxTFBDTWdPMnJVSWhmQlpqSTRqUjIyQzVBdFRBUGFYQmY4SWZBNkp4T1FyckRrVlVXU2hId1NmQThWOU5DNC1Wb2hCY1NxVTAtXzhsQWxROFRIYmtQT1REZmpjdTFXU1poQ0h5LVZWTnpmaXdNZFF5RU0xaFMtUWtaRlRERVFTXzJPbHQzUjdobTlwekd2OUZua2pXRWVRcGhSXzB6VXZIelo4OVlfV25RTm1QVWxZYg?oc=5",
+  "date": "2026-12-25T11:00:50.000Z",
+  "summary": "",
+  "publisher": "Inshorts",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-25T23:46:31Z"
+ },
+ {
   "id": "f4ccbaee42f7",
   "theme": "listings",
   "title": "Korea’s Stonebridge Ventures begins exiting Japan tech bets with Allganize Tokyo IPO",
@@ -49366,6 +49570,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-11-09T23:48:03.959Z"
+ },
+ {
+  "id": "fda1cb6947d4",
+  "theme": "listings",
+  "title": "Anthropic rebounds 10% to retake $2T market cap after worst two-day drop since IPO",
+  "url": "https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/",
+  "date": "2026-12-23T00:00:00.000Z",
+  "summary": "AI lab Anthropic's shares rose 10% on 23 Dec, back above a $2 trillion market value and 2.1% below the record close, after an 11.1% two-day fall that followed its Nasdaq-100 entry; the stock listed in November.",
+  "publisher": "StockAnalysis",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-25T22:51:41Z"
  },
  {
   "id": "fdc6e01cf070",
