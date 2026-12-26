@@ -8916,6 +8916,18 @@
   "firstSeen": "2026-12-07T23:46:27Z"
  },
  {
+  "id": "2a705add035c",
+  "theme": "listings",
+  "title": "Anthropic IPO fails to calm AI jitters as tech stocks plummet",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMVhDZEFuejcwUDEwV1VmUWZRaTRaNnk3eGpkSkkzV1dlWUFMTmRlLVZwX3drSndaUVFBaFNpdU1XWUYyOXNBOGdWNHdqbG5SOTdqWHNqTGhIUVBhM1MtMzNiUm1zSkxiYk40ZGxNWmd1UUtNbHBkUkdVRTRLTnp1eEl3SmtwSFM2OTNERVJQUVNUT2pFcnNWR0xrNEx0ekh0cTJLUUh1M0gtb1Z1T0NQTHBWTFNLZ1FlQkgxUEpPMnMxNjRnVWtNSQ?oc=5",
+  "date": "2026-11-21T08:00:00.000Z",
+  "summary": "",
+  "publisher": "Le Monde.fr",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
+ },
+ {
   "id": "2a79bd9dbf23",
   "theme": "listings",
   "title": "Hollywood's canniest investor Ashton Kutcher set to become a billionaire if Anthropic goes public as AI giant rockets to $1.5 trillion valuation",
@@ -13908,6 +13920,18 @@
   "firstSeen": "2026-10-16T22:51:47Z"
  },
  {
+  "id": "457f3212da94",
+  "theme": "listings",
+  "title": "South Korea's IPO Market Freezes in 2026: Kospi Listings Hit 26-Year Low, Big-Name Debuts Eyed for 2027 Rebound",
+  "url": "https://finance.biggo.com/news/a3064d2d-52c3-4dc0-bc9d-606ad38fed22",
+  "date": "2026-12-24T00:00:00.000Z",
+  "summary": "Korea's IPO market closed 2026 weak, with the fewest KOSPI listings in 26 years; generative AI firm Xenon, the year's last listing, rose about 133% on its 24 Dec KOSDAQ debut, and large debuts are expected to drive a 2027 rebound.",
+  "publisher": "BigGo Finance",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
+ },
+ {
   "id": "4598805fd94d",
   "theme": "ma",
   "title": "Zenta Group Signs Binding MOU for Strategic Acquisition of Controlling Stake in SE Asia-Based AI Technology Start-Up",
@@ -15094,6 +15118,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-12T22:51:22Z"
+ },
+ {
+  "id": "4c4d87a7a6c8",
+  "theme": "targets",
+  "title": "Brain Co lands $150m Series B at $1b valuation to scale AI agents",
+  "url": "https://dealroom.co/news/180078-brain-co-lands-150m-series-b-at-1b-valuation-to-scale-ai-agents/",
+  "date": "2026-12-08T00:00:00.000Z",
+  "summary": "AI agent startup Brain Co. raised a $150m Series B led by Kleiner Perkins, valuing the two-year-old company at $1bn.",
+  "publisher": "Dealroom",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
  },
  {
   "id": "4c68a55dd969",
@@ -17256,6 +17292,18 @@
   "firstSeen": "2026-12-02T23:46:50Z"
  },
  {
+  "id": "571da2f8d3da",
+  "theme": "ma",
+  "title": "TOTM to buy 80% of DPP firm Orobo in $1.55m cash-and-share deal",
+  "url": "https://dealroom.co/news/177357-totm-to-buy-80-of-dpp-firm-orobo-in-1-55m-cash-and-share-deal/",
+  "date": "2026-12-01T00:00:00.000Z",
+  "summary": "SGX-listed TOTM Technologies agreed to take an 80% stake in Orobo, a Singapore developer of digital product passport and traceability software, for about US$1.55m (S$2m) in cash and new TOTM shares.",
+  "publisher": "Dealroom",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
+ },
+ {
   "id": "571f5a79fa0a",
   "theme": "targets",
   "title": "Viktor Secures $100M Series B at $2B Valuation for Workplace AI Agents",
@@ -17734,18 +17782,6 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-16T23:49:38.774Z"
- },
- {
-  "id": "59c068b061c9",
-  "theme": "listings",
-  "title": "India's Assetgro FinTech Files For IPO Via Confidential Route - Filing",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYXFJdWwydHNhUmhnOXY1aDZOVTVUMVI4YVpiRXE3YmNkaFpGVUdHUGgyNEtpV0J3M1p0cElCTlVXdEdxdXZVRF80N3p2OEQ5ZUJKWDJtdFN4ZWZmVEQ1dHlteVczZ1dvQ09nRlBEdlJaX0ZYSENsQ09tUWpQZFMwVHFXbV9iQzZEOXVoYzJIT05CZ25CS2R3QUhaOFdPYVdlZjAwQ0Y5S2U3TkJUdWNQZzlBaWhUd2RoQzFQS29DeVBlcDhXa19qOXRJb05lcWZZSWExcw?oc=5",
-  "date": "2026-09-27T07:00:00.000Z",
-  "summary": "",
-  "publisher": "TradingView",
-  "source": "apac",
-  "official": false,
-  "firstSeen": "2026-10-09T23:48:08.047Z"
  },
  {
   "id": "59c71f1daf8d",
@@ -20580,6 +20616,18 @@
   "firstSeen": "2026-10-14T23:46:58.861Z"
  },
  {
+  "id": "68fabbba05a5",
+  "theme": "ma",
+  "title": "ORIX announces results of tender offer for network monitoring software firm IBC",
+  "url": "https://www.orix.co.jp/grp/en/newsrelease/pdf/261225_ORIXTE.pdf",
+  "date": "2026-12-25T00:00:00.000Z",
+  "summary": "ORIX unit OPI IT Holdings published the results of its tender offer for Tokyo-listed IT monitoring software company Internetworking & Broadband Consulting (IBC) after the offer closed on 24 Dec; the ¥1,490-a-share bid aims to make IBC a wholly owned subsidiary.",
+  "publisher": "ORIX",
+  "source": "official",
+  "official": true,
+  "firstSeen": "2026-12-26T22:51:25Z"
+ },
+ {
   "id": "6910432391a6",
   "theme": "listings",
   "title": "MakeMyTrip India IPO receives Sebi observation letter for $1 billion offer",
@@ -20686,6 +20734,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-12-10T23:46:28Z"
+ },
+ {
+  "id": "695f5e9b0fcf",
+  "theme": "listings",
+  "title": "Anthropic IPO, AI wealth spawn a new, leaner kind of family office",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUlCck41bVlFamthWGZnMXNTRG8wSm1KejZibkVvRHk1RWhpRHlMRENjTUVVZXZ1M2ZLdUkzZ3BnczZDY0JRU0t0d1J4LWZ5NndLNDdQX1BmNE1iblFHQkFpSDZlWmpTUVBOZ0t4NVZfYzh2dTduZFBvV1VibTlwNVZaaWg2QVc0MjUtMWpDNXd6OVRuNkg1QnJjSzg0WWFDQnlz0gGoAUFVX3lxTE0yc1BGd2w2T3FZY0owLXVKc1dNdTVCaDFTOGZxeDhuV2RzN0lsZjFBTDN6NThodlZEU2pMcHZZenktUzRLVFVPeDJjRmQyS3dOSy1PTkkwM2xaNVBXSlpGNUN4U0ZOUl85dVUxLXZwWVBDMFBtSE1YOGtwR3dIOENxUDVhRFZTNkJNQjFVUHhsTjh3dC1FZnNsQTR3QTBfd2ZZYVlrenQwRg?oc=5",
+  "date": "2026-11-19T08:00:00.000Z",
+  "summary": "",
+  "publisher": "CNBC",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
  },
  {
   "id": "6962b2af3169",
@@ -22426,6 +22486,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-12-22T23:46:39Z"
+ },
+ {
+  "id": "71d3efef1a45",
+  "theme": "ma",
+  "title": "SpaceX on Track to Buy About $250 Billion of Nvidia Chips in 2027, Times Reports",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanR3eURUUFc0NUxNN1kwTFcyTmNQZENtVUxJMnVaZ1J3RXE5bGwzR01HOEZveUxpNmlRckRqamhSeTVOYlRRcG4zV1MxTU5pTmt6NmItT0ZPWk1tcW5xanh1eW1oV0FJUWNLY0VJQmM0RVpHOEo5b3A5Z2pzMjdzVTU2SnlOR2thZW5HaktlN1dWMENLN253?oc=5",
+  "date": "2026-12-26T16:56:59.000Z",
+  "summary": "",
+  "publisher": "immigration-analytics.com",
+  "source": "strategics",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
  },
  {
   "id": "71f15ae452e5",
@@ -28260,6 +28332,18 @@
   "firstSeen": "2026-12-21T23:46:39Z"
  },
  {
+  "id": "8ff1eb464c6b",
+  "theme": "platforms",
+  "title": "Huawei Cloud Deepens Ecosystem Collaboration in Asia Pacific to Build an Open Agentic Cloud",
+  "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/10/huawei-cloud-deepens-ecosystem-collaboration-in-asia-pacific-to-build-an-open-agentic-cloud/507502",
+  "date": "2026-12-10T00:00:00.000Z",
+  "summary": "At INSPIRE APAC 2026 in Singapore, Huawei Cloud launched its AgentArts enterprise AI agent platform and open-source openJiuwen edition for Asia-Pacific, with AgentArts due outside China on 30 Dec plus co-innovation and CodeArts Agent accelerator programmes for partners.",
+  "publisher": "Malay Mail (Media OutReach)",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
+ },
+ {
   "id": "8ffa08949225",
   "theme": "platforms",
   "title": "Mistral releases its first open multimodal embedding model and it rivals systems six times its size",
@@ -30370,6 +30454,18 @@
   "source": "labs",
   "official": false,
   "firstSeen": "2026-12-15T23:46:28Z"
+ },
+ {
+  "id": "9adeb82c8490",
+  "theme": "ma",
+  "title": "LINE Yahoo and Bain Capital Consortium Raises Kakaku.com Tender Offer to ¥3,850 Per Share",
+  "url": "https://longbridge.com/en/news/309726190",
+  "date": "2026-12-25T00:00:00.000Z",
+  "summary": "Japan price-comparison site Kakaku.com said the Bain Capital–LY Corp consortium lifted its proposed tender offer to ¥3,850 a share, above the EQT-led group's ¥3,750, and may go to ¥3,900 with a Digital Garage or KDDI non-tender deal. Kakaku is assessing it.",
+  "publisher": "Longbridge",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
  },
  {
   "id": "9afeb1b7db1d",
@@ -32976,6 +33072,18 @@
   "firstSeen": "2026-12-15T22:51:36Z"
  },
  {
+  "id": "a85b96c0bf3b",
+  "theme": "listings",
+  "title": "EQT-backed AI firm Straive files $323m India IPO",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVV6akZNOXozaXNQSUVSdGNhRUJEQ3FSU3FNMUZwUE1zNXpBQTNlbzdJQ2syZklVa2ZGLWh5S080TEpqVTltQUNUWjhCelVGZEpzaUdobG91NjdGaDFETzB6UGsxZVR0Y2RSb0J1UnlLcXRrdmVPQThaY2tFdXBmY1RqYk8?oc=5",
+  "date": "2026-12-25T23:53:00.000Z",
+  "summary": "",
+  "publisher": "Tech in Asia",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
+ },
+ {
   "id": "a868eb60871a",
   "theme": "capital",
   "title": "Arivihan Raises $10 Million Series A, Plans Vernacular Push as 80% of Subscribers Come From Smaller Towns and Rural India",
@@ -34042,6 +34150,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-19T23:46:50Z"
+ },
+ {
+  "id": "ad71435e5e78",
+  "theme": "listings",
+  "title": "Xenon debuts on KOSDAQ via general listing; shares more than double 8,000 won IPO price",
+  "url": "https://www.digitaltoday.co.kr/en/view/143702/xenon-kosdaq-general-listing-jan-nov-operating-profit-2-2-billion-won",
+  "date": "2026-12-24T00:00:00.000Z",
+  "summary": "Korean generative AI platform company Xenon (GenOS) listed on KOSDAQ on 24 Dec after raising about ₩14.08bn at ₩8,000 a share (market cap about ₩111bn); the stock traded up roughly 146% at ₩19,690 in the first morning. It was Korea's last new listing of 2026.",
+  "publisher": "DigitalToday",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
  },
  {
   "id": "ad84bf6b7723",
@@ -36910,6 +37030,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-27T23:51:51.619Z"
+ },
+ {
+  "id": "bce5fd2ce4a2",
+  "theme": "sponsors",
+  "title": "SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRjRxUERNWWhobWhibXJmUmtJSGJSLVVHSUF1T0tOODRZWTFYbVFPTXFXUFJrT0xPYjh2ektIYk9Sd0FBWFA3QnhpT2xKM1VWdmdnc1lHMHg2RF9ZTktNRFVmRHZfZXo1R2dlWklJMWFhdkF3ckthWGtrcVd5RXFKSGVWbFFrRmRZN1ZDV1p2aUIwSmZfWVJEN29tNGtvSjlYeTQzbkZwZ1ZmdklTejJMQ04xMGlDOHR4RktaNUt3VnJlY2FNWnpScmgzS05zLWo1RnZvRkxqcFhCZ9IB3wFBVV95cUxPa0RMNkRzYTVJWGFBOVFqdHZVWjVwbTRmczBvZXpENkFiQ25qYzdGTHJVYzF1RURGZkJXalRMQzBpN2RoUjZXNnBWMXhaNkMtSGVNN0RPMGFXSjNpT1hvQUZRNDQxTDc4eDR3VVJKUjlkQVZMdWxOUlpsSVlSTk5aNHkzaWdZNGdDbkVvTTJ2eXVYUEJwRGFFT09na0Q5eDNuMW90WHUySDRoWGdQRk5PNlBNdjZ4X0p6OGZNZFc5YkJQOFpLQVRLdmYyeUZPRUtBQi1PazZDMzFjNW04c0t3?oc=5",
+  "date": "2026-12-26T11:36:50.000Z",
+  "summary": "",
+  "publisher": "Livemint",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
  },
  {
   "id": "bcec0478a980",
@@ -41844,6 +41976,18 @@
   "firstSeen": "2026-11-11T00:05:42.750Z"
  },
  {
+  "id": "d625f07e1d7d",
+  "theme": "listings",
+  "title": "Masayoshi Son's 669 Trillion Won AI Bet Wavers as SB Energy IPO Delay Raises Funding Red Flags",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUDViaE1Zc3M0cE9RcFZ1ay10YlJQLVppMHdQZkZIOHExUHlvZDdrN0x5SzFNdGlNZWJHNlNLNE5CRl9MdVRfdDZEU3RNSUhVMWphUlk4NXR6ZWhXdXZmdTFHdTd4SHpDVURCZDdlcG9NZDQtZFE?oc=5",
+  "date": "2026-12-25T07:25:00.000Z",
+  "summary": "",
+  "publisher": "BigGo Finance",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
+ },
+ {
   "id": "d627eb841155",
   "theme": "platforms",
   "title": "OpenAI launches Skydive feature to let ChatGPT users control Mac computers",
@@ -42322,6 +42466,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-05T07:46:33.871Z"
+ },
+ {
+  "id": "d86898b852ac",
+  "theme": "listings",
+  "title": "Salesforce earnings weigh on U.S. software stocks, intensifying anxiety over AI monetization",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXUyQ3h5bUF5TGVZeVlfUlBSeEs1TXI3OWRnMHRVeWZFOE5Dbk9zRm9kLUJyNDZKWHk2LVlPZGhwOGdHRzY3RzhSWk1vOENjZ040RGJxOVlIWC0xc21PUy1JeUpCQmtuaE9pREdkREIwc2lrTHYwMmJKOWZ0bW9VM2VOY2E4MTZ4a0Z2YmFMUDZuTEk2OVRVVVZySTNILUVxRjMzbFV6cTFOR2I0Q0FGeWEtRmNvZnM?oc=5",
+  "date": "2026-12-03T08:00:00.000Z",
+  "summary": "",
+  "publisher": "富途牛牛",
+  "source": "comps",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
  },
  {
   "id": "d869ccef9a89",
@@ -45708,6 +45864,18 @@
   "firstSeen": "2026-12-16T23:50:56Z"
  },
  {
+  "id": "ea6673085817",
+  "theme": "ma",
+  "title": "Ixigo to Acquire Yatra in $150 Million Deal, Betting On Corporate Travel and AI",
+  "url": "https://skift.com/2026/12/14/ixigo-to-buy-control-of-yatra-in-bid-for-indias-corporate-travel-market/",
+  "date": "2026-12-14T00:00:00.000Z",
+  "summary": "India online travel platform ixigo (Le Travenues Technology) will pay about ₹9.6bn ($104m) for 55.59% of Yatra Online at ₹110 a share, with an open offer for up to 26% more taking the total to about ₹14.08bn ($153m).",
+  "publisher": "Skift",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
+ },
+ {
   "id": "ea7be058b928",
   "theme": "platforms",
   "title": "OpenAI launches ChatGPT for Real Estate with partner tools for staging and closings",
@@ -46234,6 +46402,18 @@
   "source": "apac",
   "official": false,
   "firstSeen": "2026-10-05T07:46:33.871Z"
+ },
+ {
+  "id": "ed1b997a19aa",
+  "theme": "platforms",
+  "title": "Dynamics 365 Agent Credit Use Will Vary by Task Complexity From January",
+  "url": "https://erp.today/dynamics-365-agent-credit-use-will-vary-by-task-complexity-from-january/",
+  "date": "2026-12-03T00:00:00.000Z",
+  "summary": "Microsoft will meter Dynamics 365 ERP and CRM agents in Copilot Credits by task complexity instead of fixed per-action charges, phased in from January 2027 (set out in a 3 Dec licensing update); a consumption-pricing move that makes enterprise software budgets harder to predict.",
+  "publisher": "ERP Today",
+  "source": "coverage",
+  "official": false,
+  "firstSeen": "2026-12-26T22:51:25Z"
  },
  {
   "id": "ed240bca506b",
@@ -47316,6 +47496,18 @@
   "firstSeen": "2026-11-11T00:05:42.750Z"
  },
  {
+  "id": "f2575cd119e0",
+  "theme": "platforms",
+  "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5",
+  "date": "2026-12-26T08:00:06.000Z",
+  "summary": "",
+  "publisher": "The Decoder",
+  "source": "labs",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
+ },
+ {
   "id": "f25a016433b7",
   "theme": "platforms",
   "title": "Anthropic Launches Claude Managed Agents Beta on Amazon Bedrock",
@@ -47878,6 +48070,18 @@
   "source": "incumbents",
   "official": false,
   "firstSeen": "2026-10-13T23:47:46.538Z"
+ },
+ {
+  "id": "f49f4ffb445a",
+  "theme": "listings",
+  "title": "OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjZURUhWaE9oRFZXV0IyZlVndkUxeDd6djVSc0RxRDFZMTdjQmR4em44LUM3bG9nam5wd0hjbWI5WFN2ektETTIzQUt3M2piMV9OUWNTbTJORmJScUVRaUU0Q1JKVE5lZEFlM2ZBUWtJanlrU0x5UGFUbF9ETUpFcg?oc=5",
+  "date": "2026-12-26T21:00:00.000Z",
+  "summary": "",
+  "publisher": "Fortune",
+  "source": "ipos",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
  },
  {
   "id": "f4bfff2ae148",
@@ -49138,6 +49342,18 @@
   "source": "coverage",
   "official": false,
   "firstSeen": "2026-10-06T00:02:17.930Z"
+ },
+ {
+  "id": "fbf07af47176",
+  "theme": "targets",
+  "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5",
+  "date": "2026-12-26T12:25:06.000Z",
+  "summary": "",
+  "publisher": "Indian Startup News",
+  "source": "apac",
+  "official": false,
+  "firstSeen": "2026-12-26T23:46:42Z"
  },
  {
   "id": "fbf31ed082c5",
