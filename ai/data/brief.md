@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Sun 27 Dec, 07:46 SGT
-11 new stories since the last publish, 2 hot.
+SSG Newstracker · Morning Brief · AI & Tech · Mon 28 Dec, 07:46 SGT
+60 new stories since the last publish.
 
-1. [HOT 77] EQT-backed AI firm Straive files $323m India IPO
-   IPOs · Tech in Asia · 26 Dec
-   Why: EQT AI has filed to list in India or ANZ ($323m) in AI.
-   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMihAFBVV95cUxOcVV6akZNOXozaXNQSUVSdGNhRUJEQ3FSU3FNMUZwUE1zNXpBQTNlbzdJQ2syZklVa2ZGLWh5S080TEpqVTltQUNUWjhCelVGZEpzaUdobG91NjdGaDFETzB6UGsxZVR0Y2RSb0J1UnlLcXRrdmVPQThaY2tFdXBmY1RqYk8?oc=5
+1. [WARM 62] Coforge-Cigniti Merger Turns Effective: $2.50B AI-Native Engineering Entity Formed
+   M&A · scanx.trade · 25 Dec
+   Why: An acquisition involving AI-Native Engineering Entity Formed in India or ANZ ($2.50B) in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYXpFaUl5M09WY3pTcklST3FtaFZyczdtVjV1T2NqWDVpdmQ4S003YTJJTVhOMVVBMHFtN0dUM1FRTFRQdFhhcGdKNzI3aWh5Wm9YNC1NTWZKUHJ4cDlrQ1pnVmlTV180ZXZzb3dYS0ZCN0JtcVQzQWg2eTk5NlFnVzQ4R1B3OHZTcGdzN2F4VjU2SXBxZGFDa2NGOGlEaTB2X18yNnRFLW5nZUVtZUE1enBPVWZxMzUyVTdicDUtbjFsUjlHWFZyNXh1LXdFVnN1elNQdUFUaUwwV2IwSzNOUTFra28xVzNvVWFtOW1ROVF5Tnk0RkgyNTRn?oc=5
 
-2. [HOT 65] SoftBank hits pause on SB Energy IPO as Masayoshi Son’s $500 billion AI dream runs into a funding hurdle
-   Sponsors · Livemint · 26 Dec
-   Why: SoftBank has filed to list in Asia ($500 billion) in AI.
-   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRjRxUERNWWhobWhibXJmUmtJSGJSLVVHSUF1T0tOODRZWTFYbVFPTXFXUFJrT0xPYjh2ektIYk9Sd0FBWFA3QnhpT2xKM1VWdmdnc1lHMHg2RF9ZTktNRFVmRHZfZXo1R2dlWklJMWFhdkF3ckthWGtrcVd5RXFKSGVWbFFrRmRZN1ZDV1p2aUIwSmZfWVJEN29tNGtvSjlYeTQzbkZwZ1ZmdklTejJMQ04xMGlDOHR4RktaNUt3VnJlY2FNWnpScmgzS05zLWo1RnZvRkxqcFhCZ9IB3wFBVV95cUxPa0RMNkRzYTVJWGFBOVFqdHZVWjVwbTRmczBvZXpENkFiQ25qYzdGTHJVYzF1RURGZkJXalRMQzBpN2RoUjZXNnBWMXhaNkMtSGVNN0RPMGFXSjNpT1hvQUZRNDQxTDc4eDR3VVJKUjlkQVZMdWxOUlpsSVlSTk5aNHkzaWdZNGdDbkVvTTJ2eXVYUEJwRGFFT09na0Q5eDNuMW90WHUySDRoWGdQRk5PNlBNdjZ4X0p6OGZNZFc5YkJQOFpLQVRLdmYyeUZPRUtBQi1PazZDMzFjNW04c0t3?oc=5
+2. [WARM 59] CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance
+   M&A · Entrackr · 26 Dec
+   Why: An acquisition involving CRED in India or ANZ in fintech: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVtQ2dkb0F4aENCcTVmWGItVUxGTUhiN3ZhUkpkRWNwckg1RkhTdTdVOHlqVUVLdTlHTndHRlNuRElJTW9QaVVrajQyLUNvRmZzRXN5SUFtM1lLcGRhaTl3c21NdFBlUEQydjZrb3hLUHZMSjJBQTRLTFAwb0FibC1JY3F3RklUbTJzc0hsTTQ1N1RXMlFGQ0JjTUdOOThKMTcxZdIBpAFBVV95cUxOVTVtQ2dkb0F4aENCcTVmWGItVUxGTUhiN3ZhUkpkRWNwckg1RkhTdTdVOHlqVUVLdTlHTndHRlNuRElJTW9QaVVrajQyLUNvRmZzRXN5SUFtM1lLcGRhaTl3c21NdFBlUEQydjZrb3hLUHZMSjJBQTRLTFAwb0FibC1JY3F3RklUbTJzc0hsTTQ1N1RXMlFGQ0JjTUdOOThKMTcxZQ?oc=5
 
-3. [WARM 57] LINE Yahoo and Bain Capital Consortium Raises Kakaku.com Tender Offer to ¥3,850 Per Share
-   M&A · Longbridge · 25 Dec
-   Why: Bain raised a round in North Asia: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://longbridge.com/en/news/309726190
-
-4. [WARM 56] Xenon debuts on KOSDAQ via general listing; shares more than double 8,000 won IPO price
-   IPOs · DigitalToday · 24 Dec
-   Why: Xenon has listed in North Asia (14.08bn) in AI: a public comp from today.
-   Call: Update the comps set; tell the sponsors holding similar assets.
-   https://www.digitaltoday.co.kr/en/view/143702/xenon-kosdaq-general-listing-jan-nov-operating-profit-2-2-billion-won
-
-5. [WARM 54] Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence
-   Targets · Indian Startup News · 26 Dec
-   Why: Tradomate raised a round in India or ANZ ($2.5 million) in fintech: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5
-
-6. [WARM 49] ORIX announces results of tender offer for network monitoring software firm IBC
-   M&A · ORIX · 25 Dec
-   Why: ORIX raised a round in North Asia in software: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://www.orix.co.jp/grp/en/newsrelease/pdf/261225_ORIXTE.pdf
-
-7. [WARM 48] SpaceX on Track to Buy About $250 Billion of Nvidia Chips in 2027, Times Reports
-   M&A · immigration-analytics.com · 27 Dec
-   Why: An acquisition involving SpaceX ($250 Billion): a fresh comp for the targets SSG watches.
+3. [WARM 54] PLDT unit to acquire AyalaLand Logistics' Laguna data center campus
+   M&A · Manila Standard · 26 Dec
+   Why: An acquisition involving PLDT in Southeast Asia: a fresh comp for the targets SSG watches.
    Call: Record the multiple and the buyer’s rationale; use it in the next pitch.
-   https://news.google.com/rss/articles/CBMilwFBVV95cUxOanR3eURUUFc0NUxNN1kwTFcyTmNQZENtVUxJMnVaZ1J3RXE5bGwzR01HOEZveUxpNmlRckRqamhSeTVOYlRRcG4zV1MxTU5pTmt6NmItT0ZPWk1tcW5xanh1eW1oV0FJUWNLY0VJQmM0RVpHOEo5b3A5Z2pzMjdzVTU2SnlOR2thZW5HaktlN1dWMENLN253?oc=5
+   https://news.google.com/rss/articles/CBMipAFBVV95cUxQb0Y0WGwtN3YwbG44VFVsYlFUNjgzbUoyT2M0UGhBOERWZ044Z0dMNjlPRDNENlRzcXdEbjJ3bnRUb2h4VU1WMGNxOXppUzQxTm52WEV0bW1BcGxVX3JKWEowODFWVEZUa0wtS2I0ZlA0cW1QMFRRaEN4MDE4OUt0bnNWd2VhalVzclhQdXdPTzhSMVMxTmd6ajNqT1pHR2ZlU0E0bg?oc=5
 
-8. [WARM 47] Masayoshi Son's 669 Trillion Won AI Bet Wavers as SB Energy IPO Delay Raises Funding Red Flags
-   IPOs · BigGo Finance · 25 Dec
-   Why: Masayoshi Son has pulled or delayed its listing (669 Trillion) in AI: the window is shut for now.
-   Call: A pulled IPO is a future sale: note the owner and the asset, and who the sponsors in the sector are.
-   https://news.google.com/rss/articles/CBMidkFVX3lxTE8zUDViaE1Zc3M0cE9RcFZ1ay10YlJQLVppMHdQZkZIOHExUHlvZDdrN0x5SzFNdGlNZWJHNlNLNE5CRl9MdVRfdDZEU3RNSUhVMWphUlk4NXR6ZWhXdXZmdTFHdTd4SHpDVURCZDdlcG9NZDQtZFE?oc=5
+4. [WARM 53] Palo Alto Networks Acquires Israeli Startup Terra Security In Deal Worth Up To $550 Million
+   M&A · VINnews · 26 Dec
+   Why: An acquisition involving Israeli ($550 Million) in cybersecurity: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next cybersecurity pitch.
+   https://news.google.com/rss/articles/CBMivwFBVV95cUxPSTBvZ01aQW83X0gzMm94eDJCRDhPVUo1M2ZzUXMyQ2ljTjFINGpSaEMzNEJlMmhTbzBEY0Q5WEpPelphNVNMSHJMazJ6NGhQUDJSX0hyY2w1YTRydU9KZk1maXZ3bUMxamxYZTdZSGp2RXBaNmxrcm9uX1lUU1phZlpEZENyNjd1VFZ1Q0xRd1pMR3gxVUZtSTEweUMzM3Z4MWFNMGF0dkpJbmtwU1BVRzRSckZmUXI1V0UxX21Tcw?oc=5
 
-9. [WARM 47] South Korea's IPO Market Freezes in 2026: Kospi Listings Hit 26-Year Low, Big-Name Debuts Eyed for 2027 Rebound
-   IPOs · BigGo Finance · 24 Dec
-   Why: South has listed in North Asia in AI: a public comp from today.
-   Call: Update the comps set; tell the sponsors holding similar assets.
-   https://finance.biggo.com/news/a3064d2d-52c3-4dc0-bc9d-606ad38fed22
-
-10. [37] OpenAI’s Greg Brockman on the road to an IPO—and the race to keep humans in control of AI
-   IPOs · Fortune · 27 Dec
-   Why: OpenAI Greg Brockman has filed to list in AI.
+5. [WARM 53] Quest Global files papers with Sebi for ₹10,766-crore IPO
+   IPOs · ET Telecom · 25 Dec
+   Why: Quest Global has filed to list in India or ANZ (₹10,766 crore).
    Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjZURUhWaE9oRFZXV0IyZlVndkUxeDd6djVSc0RxRDFZMTdjQmR4em44LUM3bG9nam5wd0hjbWI5WFN2ektETTIzQUt3M2piMV9OUWNTbTJORmJScUVRaUU0Q1JKVE5lZEFlM2ZBUWtJanlrU0x5UGFUbF9ETUpFcg?oc=5
+   https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY25aeW9MZ2ZFS3lTbVpqS0tuNW9TNjJobFVWcUdqUkJKMGRGZjMxaHVYQ1NUdnM4UkhQcDJTLW5PVVU4MTNYbjZ3d3diT3p1cXRnUURBb3FGZUszTWFzWDNJeVFMNDlxclZKUlZ2OWhVNWpyTDRvc1REQVB4aEVJVkljdS1FZlRLY2dKWEJjaEN1eThVVTJCU3lTTUtGZDRzTmswQW80VkNiRzdPOGhkOVhWOW42Z2Nfc2VUVWQ1WFrSAcYBQVVfeXFMUFFjRFUtMEdjbFdUMFo4NXFHMGktZTBRN1I2TWRlNjRhR0Q4RG1fcFd5Y0JxdzFSTDhjbGkzNUVBOXl2LXRja2JVVzB3ckNDTEctaVBSM2paRU9iNlhSMXRKQmRQMktwb3o4dl9kWVhfYnRranJybFl4MHFRd1ZsWm45WFlfUGFBODZLTUJPV0U5Rkxud1h5aF9RanFqU1dITnVsMzRNcG5yY09sb2ZIWTNQUmJERmUyRW5mOFp3TnJna1NaaTJR?oc=5
+
+6. [WARM 53] Sudu Technology hits $3.5B valuation as CATL deepens embodied-AI bet
+   Targets · Dealroom · 25 Dec
+   Why: Sudu Technology raised a round in North Asia ($3.5B) in AI: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxPVm5rZ2p1YVlLRGMwc1lwMjF1WXQzVTVHNnNid2drRzZXcl9EUEVDVHlwZ3RUeGs4ay1ROWZyUWowei1ia3NFWHpxVFl5LV9yU2VTMF9iOWQyYzFjMnhvSXhpT0ZSS2NMNmVsVVMwVF94SlFEeUhUekFjdTV2WDdyTlB1ajRJNzZFVzBCNklTbUwxUlZNTVNjcGRCVmlNMXlpMGw4?oc=5
+
+7. [WARM 52] Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026
+   IPOs · Inc42 · 25 Dec
+   Why: Uneven Rewards has filed to list in India or ANZ (₹32,860 Cr).
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpkaHViZ3UteEpTRk12aTVkYnRSM0dPMU9rcmtBQk5DOHFpd3gtM3YyMkVQdmFCMC14NVJ5TDRuaEg0eEVYRWFOSTBOQ1Brc1haTXRDWDBlNjBRZHlTNE5DOTkxUWJtWHk5UkhRdGZuQjY3TlppUjVpd1NXT1d6SmpuOVR1RmYwd2NlaHQtWFlKZjFRWHlyLUZ1azExX2h0cl9FNlZQRUtnUXZrLWxkMzNSNmlpNHBzTW91aQ?oc=5
+
+8. [WARM 51] Elephantech Raises ¥11.1B Series F for AI Server Circuit Board Tech
+   Targets · Wowtale · 27 Dec
+   Why: Elephantech raised a round in North Asia (¥11.1B) in AI: a future target, priced today.
+   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTE93WE55Y2hYUHlkZVVjSjFSWGFkdlRqcF95NlhFM1NXUzdZelpfQWlYcDB6cXVCWHJjdTc2VkpNZ2dTUUNsNUhPekJTS3ZoZjlZNjYw?oc=5
+
+9. [WARM 51] SoftBank Puts SB Energy IPO on Hold as Doubts Grow Over AI Megaproject
+   Sponsors · International Business Times · 25 Dec
+   Why: SoftBank has filed to list in Asia in AI.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE95ejhOc240VGRSTDl4VzBPcXJUTGpCdlV3VE10R0xCSl9EZktyUWZtWDhVR2NaWFRKdkl4QkpBV1JBSWxTWV9iYWJXUmlXRHpHWGRFZ1k0MmhvZ0NtazhBUlEzeFdNOFJ6MG1aVEM4YnhQWU9W?oc=5
+
+10. [WARM 51] Frontline | AI cooking brand Huyi Technology acquires a brand under a NYSE-listed public company
+   M&A · 36Kr · 25 Dec
+   Why: An acquisition involving Frontline AI in North Asia in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wNEJubmFkbkl6Q0VjUkptdWY3TXhaX2UxLS1Fd2xzNWZyelRPbVgtS0xpWm9qU3cwS0g3TnVQdmRQRGpmdkJPNFVaVzZ1VV93MHM0?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
