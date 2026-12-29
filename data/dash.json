@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T23:36:40Z",
+ "at": "2026-12-29T23:36:30Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,8 +83,8 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 18428,
- "candidates": 356,
+ "archived": 18487,
+ "candidates": 359,
  "fromSignals": 34,
  "boltons": [
   {
@@ -100,7 +100,7 @@
    "stage": "signed"
   },
   {
-   "n": 4,
+   "n": 5,
    "date": "2026-12-17",
    "month": "2026-12",
    "firm": "tpg",
@@ -710,6 +710,18 @@
    "title": "Delinea acquires StrongDM (March 2026)",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXU3NlRGUnd6UWY3eVM3VVZ2Q0tPOXdGU3owSXdlSHFkTEQ2TXVrMEgyNXd4M2c1SzVDeXE4OFBvVjlTUnZjTzdjM3JUMHBLS1ctNjVXM2xYUDR1ZnYyR3RRemxPOW1TeUZ3TnVUd0t0WVZwMV81U3c1TmdtcW43dnJRSGZJdU1Hd3JsLUZ4MWUyUQ?oc=5",
    "publisher": "Dealroom",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
+   "date": "2026-09-21",
+   "month": "2026-09",
+   "firm": "eqt",
+   "portco": "sitecore",
+   "buyer": "Sitecore",
+   "title": "Matheson Advises Sitecore On Its Acquisition Of Boxever",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYWJnLWx6WDYyZ2lxS3FlSHpwZnhfU1JQVnh2YTV6RGJBdFFodGtOSWJXWkF3TDhOclpsWmhza1NlWFVzU1BWN3pQc0pzclNxVmNtQUpiNjYtOTUwdGJxUjZIbTYycm9kME5yWHE3UzBLVDUzZzRIMG9zYmVud0ZHNUlrUGY1eTJFSVhyb1ExbzlUTUJpWGJhUTA2TFVZdzJnZ2ZvVFhSNjlSYzRISk5fYkExT1EzWjdOSmdHM2ZGTW41UUE2?oc=5",
+   "publisher": "Legal 500",
    "stage": "signed"
   },
   {
@@ -1790,7 +1802,7 @@
    "fromSignal": true
   },
   {
-   "n": 4,
+   "n": 5,
    "date": "2025-01-06",
    "month": "2025-01",
    "firm": "ta-associates",
