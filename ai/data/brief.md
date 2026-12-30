@@ -1,64 +1,64 @@
-SSG Newstracker · Morning Brief · AI & Tech · Wed 30 Dec, 07:46 SGT
-64 new stories since the last publish.
+SSG Newstracker · Morning Brief · AI & Tech · Thu 31 Dec, 07:46 SGT
+55 new stories since the last publish, 2 hot.
 
-1. [WARM 63] Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi
-   IPOs · The Economic Times · 29 Dec · 2 outlets
-   Why: FarEye Technologies has filed to list in India or ANZ (4.82 crore) in software.
+1. [HOT 65] South Korea blocks Naver's $11 billion takeover of crypto exchange operator
+   M&A · The Economic Times · 30 Dec
+   Why: An acquisition involving South in North Asia ($11 billion) in fintech: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
+   https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbmUtSGRSRzFWakRuZmtBa0hDemFpMkZ2U1FLSTB6cUFSMWlIM2tQMHd2WnFTaTdPb2tCX3U0cU4taks4dlFMMnpiMUh3QTJDaGNDcGgyb2tqYWx1S2xIaVQzNWVOdFZBWXVFMXBLNzZ2a2c0dmIyREVrNkhZSVpod3NFekR2bExqRUt4OG42bVA4T28tVjBTSTFLQnBaOHgyWVhoZ1N2Y3Foa2hTQTVCZnRmVGlEM3BVRWphUjJmbElTRFBMdEhhZUxwMVhRcy1UUFN5b3IyZzJTaG1YOHVadXZLREVWV0RLcUtFbFVjSG5MLUhr0gH6AUFVX3lxTE43dVkxVmk4QTJFVDhBSU96dV9ESm1acDYxWU9YcWh6OW1FaGJIWk5feGlKbW1ZeXhuWHFUQUN1YnFxSDBHV0VoTXl4UlZvYm9RUzNocURCSjRxY2poRXFNSXBaUjlOLTJjTnlQQ2hpVTZKVXBUUkVpbkNHcmhtbUloV3lTR2xRNGRnTGdaNVVtQ3BtX0xadjBBaUIzT2Vfa2VJQzJKTnowRFo1SEN2TTNJVThTM2pZQTlQdlNsZ0E5bmVBbHozSUdCc1cyVVhUdE5uek9kcVNYNUs1QWN4b0U2VW16a3RUQXpmU3NCTXFuZTVkNk5qT0k4OUE?oc=5
+
+2. [HOT 65] Watchdog rejects Naver Financial-Dunamu merger over competition concerns
+   M&A · Yonhap News Agency · 30 Dec
+   Why: An acquisition involving Watchdog in North Asia ($11.3bn) in fintech: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next fintech pitch.
+   https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwNTkxTGxuTElndURfaV80T21LYnNKNl9JQklKRnF5TGFhVXZjcVVtb09nUHFuR3Q3aFlXdlZOOFppV3lMNS1qazFHWC15SHFsYk5WWmlIakprUQ?oc=5
+
+3. [WARM 64] Nexus Venture Partners, Qualcomm-backed MoveInSync Technology Solutions files IPO papers
+   IPOs · The Economic Times · 30 Dec
+   Why: Nexus has filed to list in India or ANZ (Rs 320 crore) in software.
    Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
-   https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVTQ0TjFna1NVWFZJRlZNTDRzeDFqUkhhdi1qQlBsdzdraloySURidHdOS01DTW1GQ1FtVXl4WkZoUURkQ1otWThqMzE0TDBhY0ROT1hnNGhGdHlVYmhGYlRENlliZ0JnRmh2NVUyS0gybEx5OTN0NVhqc241a2ZwaUFTakVhclFrQ3hiOVhnZXo2UzRlQkxCWnBuOEVBU1Y3VXRhNms2RlNBSEdMaUc4OWtxQWhmemhPTy15aFhQYjl5czhJWk1fLUJUSHpYSFVBNzFfaVp0WmVBQTJuWFFpa2pOS3lueTdSWFFLZktRVnU0SFV60gH6AUFVX3lxTE9Dem1ySG5xenY4QU0wMi1JNE1KaUN0YlF1dHctMlA2cDRtNFJmbmRwdTJpOS1JNlhWT1gxRThhQVVBaVlSZW5yVkw4dzFTdU5UNV9PbG50dUlzWFJXcXl5UXByWUZlOFpOaWJOc2J5Rk9OZk5LT3JBYVZsaWZhc3ZkbFpfLXdBd0FwajNCcXpTQ2RJQzJleFhWczM1dHlxSW9RSzZQTy1ZaUVUY2kyZmg2LXktTEQyNGFpN1h1T2MyR2hSdEs1QjdyN2pvVENqOGZ2QUxldm5Mck14ckd2VnYtV2xDTGRoUmd5cmV1NTVqTk5haHRSTllKcnc?oc=5
+   https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2JDT1owOTZ4bzItaXVjSjE5MXpONTFFMXVCS1Q3ZmxHLTcycjVQcFBhb3ZCX1BGMmlVWVEzVTROZXkwT2pyRHY3S2ZzREJNNkJxVnFTTUdwYVVwbk9zNlhqajRtdlVLQklPZkVJVENBQUs0VUlEZVhmekRkeUFIcnVUaEMwZ1k5ZEU4cVFmNnVWMVVCWXdWN2QzdExET1d1NWxPSEpyYmRGNFJEclUxV0xqVDlCVHF4c3I2c2JMa2RKV3ZoSlRsTV9maHBncVNhdzFqV0pSb1V3WFpWaUxJctIB5gFBVV95cUxOOUNTdTFsNk84ZzR3V1ZFSkRyTWtJaVdmZDk3c0ZyNjRvcnVrZkt1QjA5ZmNHS3NRODA0eFFhVVRfbXRQM0VUVUNPOU5fQk5EZFZoc2t4WHFLcjVVeXN3cloyMWM5azlvZ1loVUF0UjNFa2hFdkdCQkV6azdxbEx3anh0UGIyQVFoVDZ4WU0zRUZuZVgzU2Mxb0hTUkZxNHdpU3pMdmd2Yi1PbThJVkdOVk0xSkREa3IxOWp5bjFSRF9qZmk0NlNIX043RVlWdGNoRUFFUDN2WTk4V3ZWbEtlSUxpN01VZw?oc=5
 
-2. [WARM 60] PhysicsWallah to acquire up to 65.85% stake in SmartSchool
-   M&A · The Economic Times · 29 Dec
-   Why: An acquisition involving PhysicsWallah in India or ANZ (10 lakh) in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEgxa0Uwc290OG4xeW5iTHJRTDJfSHgwOENrTm0tSnBGZWpZZE90S1JaT25zcnU0TEwySlh1NnJYWjBsSnZTdEVPck1nb0E4bjVQOXRIUXNqSlFRYmM5amZrNjByd21IbFN2MjdFRVhpSkozRURjOXRlU0d5R1kwaENQQnZiQm5waDFIUVpQSkoycm8wU3JFYUw2M0FfTDl3dmFDU0J3eDVoVWV3cHJzVzc1Y3RZMVZOVTM2dXFTdUdVYWvSAcgBQVVfeXFMUE5hdGxvZWxYMHBUcTFqUVc2TzQ3YjB2QXZ5UEpUYTBVWmlBbWhrTDQ3bkN3VEhqazZsZmxMcVpqTEk3Q1VhVGlXc0k0UjF5OGk0aWNJaDMyamRDNi1IMXRpMV9nNE1meHNnS09NYUhrRnV6ZnVFMjJxeWh4V3MxdkNBZzRXZWVVRXJoaUhzSWRFNWJ4bTBQUExlWmVxUUV0Q2RZVzNuN1lfR3BkdURJZGZNNERTUnhYR01ieTVjRFVYNjl3YV9zUm0?oc=5
+4. [WARM 62] EROAD rejects takeover approach from Omegro
+   Targets · TransportTalk · 27 Dec
+   Why: A running sale involving EROAD in India or ANZ in software.
+   Call: Map which sponsors are natural buyers and get the tech view ready before they call.
+   https://news.google.com/rss/articles/CBMiggFBVV95cUxPVjFwV18xYUFSTVc4ODQ3SzlFTTdhSFJscWxBNVBOWmNvN2FNUFJia1BUanV4b3ZzU0NWbnJqUklzUEczT2Nvb2VKX0ZMci1pak9uVlRYTS1BNTdfcHE3Z2JScmdGeW5oaExpZERUOWc1QWVmZzU2VXpkcktEbDh4MUFB?oc=5
 
-3. [WARM 59] Exclusive: MoveInSync to acquire MTAP Technologies, plans public company conversion
-   M&A · Entrackr · 29 Dec
-   Why: An acquisition involving MoveInSync in India or ANZ in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMivgFBVV95cUxOU01ncVhLbXJheE9jNVpiZnhPcWwwRl9iWWg4VXJGUFlWUXcxYXY3TFJ1eV9kbWJBOFJyZE1GNXlLOGdoNXFya09yWmp5YmtQbnE2NHdNSzJKVnpsYTlrc20wVE9wbTl4WEItOVpYdFd2UldvOU5yYk04ZGFoLWlIOThidXZZcmc4aXl1c2lUcmxSZHhfejZ0Sm41bzR3Ym9jemRIeFFwZDZiS1FJRndmVXZnLVZGMXRocG9QcGNB0gG-AUFVX3lxTE5TTWdxWEttcmF4T2M1WmJmeE9xbDBGX2JZaDhVckZQWVZRdzFhdjdMUnV5X2RtYkE4UnJkTUY1eUs4Z2g1cXJrT3Jaanlia1BucTY0d01LMkpWemxhOWtzbTBUT3BtOXhYQi05Wlh0V3ZSV285TnJiTThkYWgtaUg5OGJ1dllyZzhpeXVzaVRybFJkeF96NnRKbjVvNHdib2N6ZEh4UXBkNmJLUUlGd2ZVdmctVkYxdGhwb1BwY0E?oc=5
+5. [WARM 59] Transline Technologies IPO booked over 12 times on Day 3. Check allotment date and other key details
+   IPOs · The Economic Times · 30 Dec
+   Why: Transline Technologies has filed to list in India or ANZ (Rs 429 crore) in AI.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM1p0a0NRQkR4V1VVbXN1WlNSZVJiSFY1ZzVUbXI4dlRiSWdyRVRIRHJjMzNuWXZnUFk0MllEUElVRmwtZFByZzZZM19wV2VkcllYaFFzaXlnVTgxd3pURmpVUk80QmtCN015YlQzS0ZJSzR1OGhYcnJpZmY0X0lCZmZrTGFhdGZjUWJSRlRVNC1MNFlzdW9WRC03d19Jdnh2VjRuT2s0Yk5vYlItY0hIbm41Qng5T0F2N1VmTE9zeE55ZTU3VjVDeno1X2t4cUJUVWdZaU96MldULTM4Ym84cFg4cWFDVHpvOV9tQ0hTZnA0QUZJb3lIVHprQdIBgAJBVV95cUxOSVBCelNWTkJfZ0JWWkNFZHNPVjlMdFR0T1pjMWh0RWNTNExTRDc3REo4MGxzU3hPY3RQZEVTa1VDNjhxVk1uSVRWUkQwSTFGek4yWnhjNU5JemZQUTBxRUVsTlAtMk45MWo0NGd1LXE2SlAtRU5FdmtqX0dxSWloeHNkcWw2QjJLTXdiV0JnNy1WLWpBZ0ptS2l5LVRDN0poTlhEOEtXSWVQT2hyQ2RnR09NanotSGFNN2xhRGlaYVBqbk1NbDRLbUQ4WXJoY3JfcmVkLVBmVmZqNm9HVjdvS3cxRjM2OXpBdHR4YkFvNlpsa3Y1ektzcEYyU1VSTUhi?oc=5
 
-4. [WARM 59] Singapore's health tech startup Ordinary Folk raises $7 M in Series B round
-   Targets · BioSpectrum Asia · 28 Dec
-   Why: Ordinary Folk raised a round in Southeast Asia ($7 M) in health IT: a future target, priced today.
+6. [WARM 58] We Doctor to take new shot at Hong Kong IPO
+   IPOs · Bamboo Works · 30 Dec
+   Why: We Doctor has filed to list in North Asia in software.
+   Call: Check the sponsor-backed names in the same sector; a listing window reopens exits.
+   https://news.google.com/rss/articles/CBMie0FVX3lxTFBOd290SkhhQW5KeTBVM0JidFEyVkpjTXZEMGx0ZDA5N2FxNFlEMkNvemVFeXFya1dEU0dEWnJPckxGUEFyaFFycG15OTFGLUN0UXl1Ym04SFNxeXp1aWFxckEtVUtjU1lZaHltcHJnelhjZFljSnFibnloNA?oc=5
+
+7. [WARM 56] BambooCloud raises $45M Series D for AI-agent identity management
+   Targets · Dealroom · 30 Dec · 2 outlets
+   Why: BambooCloud raised a round in North Asia ($45M) in cybersecurity: a future target, priced today.
    Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUDZHM0ZHTHZvOE9XLTJXbnRXbm1DeVFLc0lTTTIwUkxTUno1NF8wTzRjQ0NhNERPcE1vUUM3UUdHOXQtZWtLTE41YzJ2ZkVnYmJWc0JaeG9pcHlJYnAzSmEwOWJ0cGE1R2hjNkpnMFNWcXpPajltT09fTVNpRHhJNlYxek9qY250em1CZGNhc3pPVlBBeEtqd3kwMEJJMWZqaHlGT1U4Ylg1ellTSVBSVFFnaFhVMWt0MFpWbFdwT3VBdw?oc=5
+   https://news.google.com/rss/articles/CBMinwFBVV95cUxPMjRkeXcyNXFmUFF5SXFnTzQ5YmpaSEtPLVBVcHBPaW1sNEM0NWNXYjIyR0tNUUVEREtOajZIT2dzM3JTRWR0c1d1ZFVKMWpqOHJFS3lpRndnMUFYNU1rR2N6dlppMjhua2tyZktHeWtzRXpkZEhkN2VNNlVPTEdwSUdyYWRVMlFrZUtfa0pkT0RrTXViZnB5aXkyencyaXM?oc=5
 
-5. [WARM 58] AI Outdoor Ad Startup Draftype Raises 3 Billion Won in Series B
-   Targets · Seoul Economic Daily · 29 Dec
-   Why: Outdoor Ad raised a round in North Asia (3 Billion) in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMingFBVV95cUxNaGNHT05TNldiOTNZS1hldGIzNTBqV2xjRE1WXzZLZ2c1NGN5Y2NILUI5cGgyY1lhTEZZX1diOWZ6bmp4RHItREYwOFVBaHMyUHdUWi1haHQ5c3hsaU12Y24wa0U2YXhPbFN1STBvc3JTT1lLdjlscDdwOGxVcEJhVVZwaHBCbEQ2SURzRDdoQzRmU2YwX2Y4dFR4SjhkUQ?oc=5
+8. [WARM 55] NAVER Logistics Acquires Deliverus to Strengthen Delivery Edge
+   M&A · Seoul Economic Daily · 30 Dec
+   Why: An acquisition involving NAVER in North Asia in AI: a fresh comp for the targets SSG watches.
+   Call: Record the multiple and the buyer’s rationale; use it in the next AI pitch.
+   https://news.google.com/rss/articles/CBMiogFBVV95cUxNck9lbDRLaUpXUHI0ei00UXluTDNXSUdMUTNnb1JndHR3NThtOW5kamZVaHkwVTk3TjdfaVVQZnR4Z243WTVZRmhaR29RckMtd1NVcEFzLVVTTE10MS01X0phWXo4eFE4Y1JVUzFhdDR1dWlkRWRNNl9HcGNOakdMek1WNXNyaWE0cngwSEFTUEN4dWxFNTBfSk50bHJnT29PdUE?oc=5
 
-6. [WARM 58] WonderMind Funding: Series A Worth Several Million Dollars for AI-Supported Classes in Indonesia
-   Targets · AI Funding Tracker · 28 Dec
-   Why: Several raised a round in Southeast Asia in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMimgFBVV95cUxOWWpwQ2pOSm44elhBWGZRd0s3dXE0eGttVGxKRGtXQkFXUVZjMERJUUtMN2NJdnBZTVBEQkdkMDhVZktJSHBUNGZsQmIwSjh4RUlIZ3RXVHlXZFlCcHI3bXMycjNPclB1cHl4aUNUU3I3YWk3WENWUXVkaHlIVGtsdFZIR09RaUNpMTdLT1NFcE5MTFhPWGh3YzF3?oc=5
-
-7. [WARM 58] Down the Hatch: CMC Markets in $28.6m takeover, eyes KiwiSaver market
-   M&A · BusinessDesk · 28 Dec
-   Why: A reported deal involving CMC in India or ANZ ($28.6m): a comp in the making.
+9. [WARM 54] Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips
+   M&A · SiliconANGLE · 31 Dec · 3 outlets
+   Why: A reported deal involving Broadcom ($15.7B): a comp in the making.
    Call: Note the mooted multiple and who is bidding; call any sponsor in the frame.
-   https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVDFMd2c4NGxMSjl3T2xxMG1Hd1ZXS2ljM0ZubHAtMS1jVkR3cVhPWDgtQXZhY1pwT045YWRzVkhWLWtsWjAwVnc0bVBpRm5xMFVhQ0VtQjNUVHJJVXd5R1J1X3NZelVGQ0JUdTVpQ1dUd1VjLVZSU0k4NjFXaVZGLWY4cFhoYWR5Uk9WYWdwZnZhVnRQcl9aZ05zaENodjAwUmlQTGVFOWdWWGRMZkNxU2NUZVYzWURrMXZyM3RnZDFCZ3pQeFJ6LTVGaU9lZkFaRUE?oc=5
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5
 
-8. [WARM 57] Chinese AI companion Tipsy Chat doubled valuation past $1b
-   Targets · Tech in Asia · 29 Dec
-   Why: Tipsy Chat raised a round in North Asia ($1b) in AI: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMijAFBVV95cUxQalRXQTVrMmE2cTBBYmpwV3BNY3o0d0tXaUhRblFVMTBRNU1QUkFkNFNvRTM5MDNsZUZrR1NwZjRfUmZTWTkxVEE4Y2c5TDlUaG9mZ212Ym5qWmdqSUlHSjduLVZwRHJDbVlSX3FBZDc5Q0luNHJydk1ScDFrbnF1WGRRcVhVSTdXY18xZA?oc=5
-
-9. [WARM 57] FangDD To Acquire Online Consumer Platform For $96 Mln To Expand Digital Business
-   M&A · Nasdaq · 28 Dec
-   Why: An acquisition involving FangDD in North Asia (US$96 million) in software: a fresh comp for the targets SSG watches.
-   Call: Record the multiple and the buyer’s rationale; use it in the next software pitch.
-   https://news.google.com/rss/articles/CBMipAFBVV95cUxNanNVZEZLMkVlanlqb0hVeGF1b0JvTTVJWXQteVhQWl9EUHZiWUFBMWwxTVByd09tWXNrelI3MXFFZFYtbTBaamlkeUpOMFNUS1ZwQXZfckhVMXZPV055SHIyY2JWbUxUYVdta0UzeXFNRXpVSTdUcjh1REVEOEl1UHdUX1ZWOWU1OVpqYjBDVVQwQ0ljMjVnMHAxVTZxVGNWR19ZWg?oc=5
-
-10. [WARM 57] EQT raises its tender offer price for Kakaku.com to 3,751 yen from 3,750 yen and extends the offer period to January 18, 2027
-   M&A · marketscreener.com · 28 Dec
-   Why: EQT raised a round in North Asia: a future target, priced today.
-   Call: Add it to the watchlist and note the investors; the next round or exit is where SSG comes in.
-   https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWTV4ZGNVQ2V0cFFrYjhkTnR0cnNiNmZpY29HVlBNU3M5RzZEd2ptckZIRHgxUkpLX0hzcEd6VlIwd21SdFh3TUZrSW92TVdXUzJJaXNRZmJSR2dKNXhqS0c5amRsclNUS3NwM3p2M0ZoWUlrZXl6c3pqSElRbkw5TWw4Rl9KQ1pHaE5FTm15MFpvQjZXc3NWekRXUHZrN3VEU21rMi1hLXpYX3QtUkNkaDZMR2x0Y0FwRzB4YzQ1elRPNXlNQU5LbF9pQjNJY25jMFlwYllUX0hER05CS3dCQlN5bU4yLWx5?oc=5
+10. [WARM 53] Genon shares surge 526% from IPO price over 4 trading days
+   IPOs · Chosunbiz · 30 Dec
+   Why: Genon has listed in North Asia in AI: a public comp from today.
+   Call: Update the comps set; tell the sponsors holding similar assets.
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDlrVDhlcjIzS1ZlcHZCRUd4T0dSbXlZVjRNcjJXTTQxMW9GdGc1UE9hYVlud0VMV1haOTE2MUo1bGtRa0dKRDlyU1BPcGxEaXR2SXNtcnRJbjZlVVZhT0FnWGVyQkxzTEZWNXkza2VTWXdRY043bDJFZkVDZmpSatIBlAFBVV95cUxQX3VUdFhkcG94V3psX0tXVmF1Q0VDc25Td1phc25UX2JCWnBHMUZnQklFcVN6NmFfTnhaRFVBRTVpeWUtdE1GVExqUk5fN21vR1lCUVh4YkJ4UHM2RnRvalBZUjMwV2kzRndTSEpFWnhvQzNhYlUtNnFEdVpBeXBoTkVhdWhGdGp1ZkV4cG1ZOU5ZZjRt?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/
