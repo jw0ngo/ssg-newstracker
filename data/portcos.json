@@ -6751,6 +6751,12 @@
   "summary": "PLDT-founded Philippine fintech (Maya Bank, PayMaya wallet) that turned profitable in Dec 2024; KKR first invested Oct 2018 alongside Tencent and holds c.20-30%; KKR hired Goldman in Jan 2025 to sell its stake and PLDT is negotiating with KKR over a Philippines/US IPO targeted for H2 2026, with a trade sale as the alternative.",
   "signals": [
    {
+    "date": "2026-12-29",
+    "publisher": "Abante TNT",
+    "title": "Maya hinikayat ng SEC na mag-IPO sa 'Pinas",
+    "url": "https://tnt.abante.com.ph/2026/12/29/maya-hinikayat-ng-sec-na-mag-ipo-sa-pinas/news"
+   },
+   {
     "date": "2026-10-29",
     "publisher": "Philstar",
     "title": "Maya's potential listing 2027",
@@ -6776,7 +6782,7 @@
    }
   ],
   "exit": {
-   "note": "Philstar, 29 Oct 2026: Maya IPO now seen as a 2027 event (PH and possibly US listing); an IPO would let KKR (investor since 2018) exit. Earlier: BusinessMirror, 10 Jun 2026, PLDT-KKR talks on IPO issues.",
+   "note": "Abante TNT, 29 Dec 2026: SEC chair Francis Lim urging Maya to IPO in the Philippines rather than abroad, in talks with the PSE; Maya reportedly weighing other markets. Philstar, 29 Oct 2026: IPO seen as a 2027 event (PH and possibly US listing); an IPO would let KKR (investor since 2018) exit.",
    "status": "process"
   },
   "firstSeen": "2026-10-09T07:11:58Z"
@@ -20569,6 +20575,12 @@
   },
   "summary": "Indonesia's largest tech group (Gojek on-demand, GoTo Financial, Tokopedia stake), IDX-listed since April 2022; Warburg Pincus co-led Gojek's 2016 Series D and remains on its active portfolio as of June 2026, while Grab's proposed c.US$7bn takeover, a shareholder-driven CEO change (Nov–Dec 2025) and Indonesian government conditions keep a liquidity event live.",
   "signals": [
+   {
+    "date": "2026-12-29",
+    "publisher": "Journal Arta",
+    "title": "Saham GOTO Ditutup Rp25, Isu Grab Rp100 Menggantung",
+    "url": "https://journalarta.com/news/2026/12/29/saham-goto-ditutup-stagnan-rp25-pada-29-desember-2026"
+   },
    {
     "date": "2025-12-17",
     "publisher": "Free Malaysia Today / Bloomberg",
