@@ -3314,7 +3314,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2020-11",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3382,7 +3382,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2022-08",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3552,7 +3552,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2012",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3620,7 +3620,7 @@
    "Philippines"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-07",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3908,7 +3908,7 @@
    "Malaysia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-03",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -3976,7 +3976,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2018-12",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -4316,7 +4316,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2017-10",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -7489,7 +7489,7 @@
    "Asia-Pacific"
   ],
   "apac": false,
-  "heldSince": null,
+  "heldSince": "2023",
   "stake": "minority",
   "valuation": {
    "amount": "US$1.3bn EV (May 2024); ~US$2.4bn sale to Visa (Jul 2026)",
@@ -7556,6 +7556,49 @@
    "status": "none"
   },
   "firstSeen": "2026-10-26T11:44:27Z"
+ },
+ {
+  "id": "macquarie-capital-coralogix",
+  "firm": "macquarie-capital",
+  "name": "Coralogix",
+  "slug": "coralogix",
+  "industry": "software",
+  "industryLabel": "Observability / data and AI monitoring SaaS",
+  "hq": "Boston, United States",
+  "geos": [
+   "United States",
+   "Israel",
+   "Australia",
+   "New Zealand"
+  ],
+  "apac": false,
+  "heldSince": "2026-08",
+  "stake": "minority",
+  "valuation": {
+   "amount": "US$1.6bn",
+   "basis": "June 2026 US$200m Series F (Macquarie joined via an extension of that round; its cheque size undisclosed)",
+   "url": "https://techcrunch.com/2026/06/03/coralogix-raises-200m-in-race-to-build-the-monitoring-layer-for-ai-agents/"
+  },
+  "summary": "Israeli-founded, Boston-based observability platform; Macquarie Capital Venture Capital joined the Series F via an extension announced 25 Aug 2026 to back expansion in Australia and New Zealand.",
+  "signals": [
+   {
+    "date": "2026-08-25",
+    "publisher": "Coralogix",
+    "title": "Coralogix Adds Macquarie Capital Venture Capital as Investor to Accelerate Expansion Across Australia and New Zealand",
+    "url": "https://coralogix.com/coralogix-adds-macquarie-capital-venture-capital-as-investor-to-accelerate-expansion-across-australia-and-new-zealand/"
+   },
+   {
+    "date": "2026-06-03",
+    "publisher": "TechCrunch",
+    "title": "Coralogix raises $200M in race to build the monitoring layer for AI agents",
+    "url": "https://techcrunch.com/2026/06/03/coralogix-raises-200m-in-race-to-build-the-monitoring-layer-for-ai-agents/"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-12-31T22:05:48Z"
  },
  {
   "id": "macquarie-capital-estatexchange",
@@ -7767,6 +7810,42 @@
    "status": "process"
   },
   "firstSeen": "2026-10-06T00:58:19Z"
+ },
+ {
+  "id": "macquarie-capital-octonomy",
+  "firm": "macquarie-capital",
+  "name": "octonomy",
+  "slug": "octonomy",
+  "industry": "ai",
+  "industryLabel": "Agentic AI for technical support and service workflows",
+  "hq": "Cologne, Germany",
+  "geos": [
+   "Germany"
+  ],
+  "apac": false,
+  "heldSince": "2025-11",
+  "stake": "minority (seed lead)",
+  "valuation": null,
+  "summary": "Cologne agentic-AI startup automating complex technical support work; Macquarie Capital Venture Capital led its US$20m seed round announced 3 Nov 2025 (BCLP says the round completed in Oct 2025).",
+  "signals": [
+   {
+    "date": "2025-11-03",
+    "publisher": "Tech.eu",
+    "title": "octonomy raises $20M to accelerate agentic AI for complex service workflows",
+    "url": "https://tech.eu/2025/11/03/octonomy-raises-20m-to-accelerate-agentic-ai-for-complex-service-workflows/"
+   },
+   {
+    "date": "2025-11-03",
+    "publisher": "SiliconANGLE",
+    "title": "Industrial AI startup octonomy raises $20M seed funding",
+    "url": "https://siliconangle.com/2025/11/03/industrial-ai-startup-octonomy-raises-20m-seed-funding/"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-12-31T22:05:48Z"
  },
  {
   "id": "macquarie-capital-sakana-ai",
@@ -8219,7 +8298,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2023-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8321,7 +8400,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2015-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8423,7 +8502,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2020-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8493,7 +8572,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2024-05",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8613,7 +8692,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2014",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8933,7 +9012,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2023-11",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -8950,8 +9029,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: KrASIA deals in brief, Nov 2025: CapitaLand Investment acquired LXA Capital (PitchBook dates completion 18 Nov 2025)",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -8967,7 +9046,7 @@
    "Vietnam"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-05",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -9150,7 +9229,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2019-02",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -9184,7 +9263,7 @@
    "Australia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -9711,8 +9790,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: YourStory / TechCrunch, 23 Jun 2026: MoEngage acquired Aampe in an all-cash deal",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -14831,8 +14910,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: Inside Retail Asia, 28 Aug 2023: Petico acquired the assets of Perromart, in receivership since Mar 2023",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -16509,8 +16588,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "Business Wire / YourStory, 8 Sep 2026: Circle signed a definitive agreement to acquire Tazapay (reported ~US$400M in stock); close expected 2027 subject to MAS and other approvals",
+   "status": "process"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -18370,6 +18449,49 @@
   "firstSeen": "2026-10-06T00:58:19Z"
  },
  {
+  "id": "ta-associates-vee-healthtek",
+  "firm": "ta-associates",
+  "name": "Vee Healthtek",
+  "slug": "vee-healthtek",
+  "industry": "healthit",
+  "industryLabel": "Tech-enabled healthcare revenue-cycle management (RCM) services, India delivery",
+  "hq": "North Texas, United States",
+  "geos": [
+   "United States",
+   "India"
+  ],
+  "apac": true,
+  "heldSince": "2024-11",
+  "stake": "majority",
+  "valuation": null,
+  "summary": "Technology-enabled revenue-cycle management and healthcare services provider (former healthcare division of Vee Technologies, Indian entity Vee Healthtek Pvt. Ltd.) backed by TA since November 2024; acquired Precision Practice Management in September 2025.",
+  "signals": [
+   {
+    "date": "2025-09-29",
+    "publisher": "Privsource",
+    "title": "Vee Healthtek Acquires Precision Practice Management",
+    "url": "https://www.privsource.com/acquisitions/deal/vee-healthtek-acquires-precision-practice-management-ane_9zSbmz"
+   },
+   {
+    "date": "2024-11-26",
+    "publisher": "K&L Gates",
+    "title": "K&L Gates Advises Vee Healthtek on Strategic Investment by TA Associates",
+    "url": "https://www.klgates.com/KL-Gates-Advises-Vee-Healthtek-on-Strategic-Investment-by-TA-Associates-11-26-2024"
+   },
+   {
+    "date": "2024-11-19",
+    "publisher": "Business Wire",
+    "title": "TA Announces Strategic Investment in Vee Healthtek to Support Continued Growth and Innovation",
+    "url": "https://businesswire.com/news/home/20241118213925/en/TA-Announces-Strategic-Investment-in-Vee-Healthtek-to-Support-Continued-Growth-and-Innovation"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-12-31T22:05:48Z"
+ },
+ {
   "id": "ta-associates-veracode",
   "firm": "ta-associates",
   "name": "Veracode",
@@ -18660,6 +18782,82 @@
    "status": "none"
   },
   "firstSeen": "2026-10-05T10:37:52Z"
+ },
+ {
+  "id": "tpg-arka-fincap",
+  "firm": "tpg",
+  "name": "Arka Fincap",
+  "slug": "arka-fincap",
+  "industry": "fintech",
+  "industryLabel": "Secured retail & SME lender (NBFC, Kirloskar group), India",
+  "hq": "India",
+  "geos": [
+   "India"
+  ],
+  "apac": true,
+  "heldSince": "2026-11",
+  "stake": "minority",
+  "valuation": null,
+  "summary": "Kirloskar-backed NBFC (about Rs 8,000 crore AUM, 146 branches) in which TPG's The Rise Funds signed definitive agreements on 6 Nov 2026 to invest Rs 525 crore, with up to Rs 275 crore more in a later tranche; closing/regulatory approval not separately confirmed.",
+  "signals": [
+   {
+    "date": "2026-12-08",
+    "publisher": "SCC Online",
+    "title": "Cyril Amarchand Mangaldas advises TPG Rise Funds on investment in Arka Fincap",
+    "url": "https://www.scconline.com/blog/post/2026/12/08/cyril-amarchand-mangaldas-advises-tpg-rise-funds-investment-arka-fincap/"
+   },
+   {
+    "date": "2026-11-08",
+    "publisher": "Legal Suvidha",
+    "title": "TPG pumps Rs 525 crore into Kirloskar-backed Arka Fincap",
+    "url": "https://legalsuvidha.com/latest-updates/tpg-pumps-525-crore-into-kirloskar-backed-arka-fincap-081126"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-12-31T22:05:48Z"
+ },
+ {
+  "id": "tpg-aseem-infrastructure-finance",
+  "firm": "tpg",
+  "name": "Aseem Infrastructure Finance",
+  "slug": "aseem-infrastructure-finance",
+  "industry": "fintech",
+  "industryLabel": "Infrastructure / renewable-energy finance NBFC, India",
+  "hq": "Mumbai, India",
+  "geos": [
+   "India"
+  ],
+  "apac": true,
+  "heldSince": "2026-04",
+  "stake": "majority (TPG Rise Climate-led consortium with GIC and ICICI Bank buying 100% from NIIF)",
+  "valuation": {
+   "amount": "about Rs 40 billion (US$425m) for 100%",
+   "basis": "Bloomberg report of the agreed deal, 24 Apr 2026 (law.asia cites US$467m; Mint via Venture Intelligence cites Rs 5,000 crore)",
+   "url": "https://www.bloomberg.com/news/articles/2026-04-24/tpg-led-consortium-to-buy-india-s-top-green-finance-shadow-bank"
+  },
+  "summary": "Indian infrastructure-finance NBFC that a TPG Rise Climate-led consortium (with GIC and ICICI Bank) agreed in Apr 2026 to buy from NIIF; CCI approved 1 Sep 2026, but a closing announcement was not found (heldSince is the signing month).",
+  "signals": [
+   {
+    "date": "2026-09-01",
+    "publisher": "Press Information Bureau (CCI)",
+    "title": "CCI approves acquisition of Aseem Infrastructure Finance Limited by TPG Nicobar SG Pte. Ltd.",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2305743"
+   },
+   {
+    "date": "2026-04-24",
+    "publisher": "Bloomberg",
+    "title": "TPG-Led Consortium to Buy India's Top Green Finance Shadow Bank",
+    "url": "https://www.bloomberg.com/news/articles/2026-04-24/tpg-led-consortium-to-buy-india-s-top-green-finance-shadow-bank"
+   }
+  ],
+  "exit": {
+   "note": "",
+   "status": "none"
+  },
+  "firstSeen": "2026-12-31T22:05:48Z"
  },
  {
   "id": "tpg-aven-hospitality",
@@ -21732,8 +21930,8 @@
    }
   ],
   "exit": {
-   "note": "",
-   "status": "none"
+   "note": "SOLD: MergerLinks / SecurityWeek M&A roundup, 2025-05-29: Borneo acquired by Atlassian (folded into Atlassian Guard); deal value undisclosed",
+   "status": "partial"
   },
   "firstSeen": "2026-11-05T04:22:12Z"
  },
@@ -22157,7 +22355,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2021-05",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -22633,7 +22831,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-09",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -22803,7 +23001,7 @@
    "Indonesia"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2020-02",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -23007,7 +23205,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-01",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -24299,7 +24497,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2019-11",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -24367,7 +24565,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2016-06",
   "stake": "unknown",
   "valuation": {
    "amount": null,
@@ -25149,7 +25347,7 @@
    "Singapore"
   ],
   "apac": true,
-  "heldSince": null,
+  "heldSince": "2023-07",
   "stake": "unknown",
   "valuation": {
    "amount": null,

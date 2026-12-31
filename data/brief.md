@@ -1,40 +1,34 @@
-SSG Newstracker · Morning Brief · PE Clients · Thu 31 Dec, 07:36 SGT
-6 new stories since the last publish, 1 hot.
+SSG Newstracker · Morning Brief · PE Clients · Fri 1 Jan, 07:36 SGT
+5 new stories since the last publish.
 
-1. [HOT 85] Maya hinikayat ng SEC na mag-IPO sa 'Pinas
-   KKR · Abante TNT · 29 Dec
-   Why: KKR is preparing a listing of Maya (ex-Voyager Innovations) in Southeast Asia after 8y 3m, in the exit window: pre-IPO tech VDD and the equity story get scoped now.
-   Call: Call the KKR portfolio team this week: pitch the pre-IPO tech VDD and the technology chapter of the equity story.
-   https://tnt.abante.com.ph/2026/12/29/maya-hinikayat-ng-sec-na-mag-ipo-sa-pinas/news
+1. [WARM 63] Exclusive: Kakao Mobility pours W40b into e-bikes, raising questions over TPG's influence
+   TPG · 헤럴드경제 · 31 Dec
+   Why: TPG is backing Kakao Mobility in Asia (40b): confirmatory DD is likely done.
+   Call: Offer the TPG team an AI-readiness or scale-up diagnostic as the follow-on.
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTFByRnRlQ0VWUm5SYzFUT1JSb184Ynd2cHVqYzk4V0VQeGxjek5TTWlhNlRkQlNJZ0NNM2V6TVV3SHRLakUzR3NSd2xXNnRvM2dBcG1TTndHZw?oc=5
 
-2. [WARM 59] Warburg Pincus exits Apollo Tyres; pares entire stake for Rs 1,073 crore
-   Warburg Pincus · Press Trust of India · 31 Dec
-   Why: Warburg Pincus has agreed to sell Apollo Tyres in India or ANZ (Rs 1,073 crore): VDD is spent; the buyer owns integration and Warburg Pincus has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the Warburg Pincus team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2JsUmhkaGktZnZfdTZaTTM0elFMUHBIZWx0clBTZ2lQSWliQXlxUy1nVl9kR3I5UGhoUi1NTmdvaTNaUU4tZVR0WlptRTJ5U21IWFhUNVEyelotN0FMRTlEcUEwQ050anNUbHI2WXI1cHpWdXpaRkg0dm1DX0JCUXRjQkV1ajBmVnlzS2J0MGF6b3ZzOXhnRHlHNGdEWmhCdVRRdHZENndaOXlKSUI3TWZxQmhRdjdsVzU2elVn?oc=5
-
-3. [WARM 56] Peak XV, MUFG-backed Neo Asset to raise Rs 1,000-1,500 cr via roads InvIT fund
-   Peak XV Partners · FlipItMoney · 30 Dec
-   Why: Peak XV Partners has raised a fund (1,500 cr) in India or ANZ: fresh dry powder and a deployment pipeline about to fill.
-   Call: Relationship touchpoint: congratulate the Peak XV Partners team and ask where the new fund deploys in APAC.
-   https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2RDNWJjaVRlOWFNanc0c2FuMURsaC1vUTBwRXNmWlFwZS1mc2hxOWpJeENwTDRqZnFCQzJ5R19RUzJ5bGQ0bW5YRU9pZlBmY1dNYlNpOVQ5bFFCeDc3T0V5UlAtVWVLaHZzMTZIcTRjUWhHRkhnZ2hUS0VKTDFnT1pWM19kaUJIU1BMQlNxZUpLVllKckZBMEs0ZjdVdVM1VWdvNQ?oc=5
-
-4. [WARM 53] TPG Angelo Gordon, Mastern Sell Seoul Hotel and Retail Block for $53M
-   TPG · Mingtiandi · 30 Dec
-   Why: TPG has agreed to sell Angelo Gordon Mastern in North Asia ($53M): VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
-   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
-   https://news.google.com/rss/articles/CBMitgFBVV95cUxNMlNiamYwdC1ZTy16d0NPbW5iOU53djJmT0dxRnFLYTJWdlJpQTVraEFnVGU3ZlBHbFNCcFVQaFQ3VU43dW54bVc3Vy1qWWFic0FEZWllcUswUmJTamZkc2NZRTFsRXBYV2FxQ3ZQeGZ4QjVXVmVTMjU4Q1B2aGJvTVcxQ0VFTWFaRjlaQzlJU25vdmpuNDdneU0yaFk3RXBFOHhoOFRyTkVmRHIweG1ELUdYMEFZQQ?oc=5
-
-5. [WARM 48] Renn Fund director Alice C. Brennan acquires shares for $56 By Investing.com
-   Macquarie Capital · Investing.com India · 30 Dec
-   Why: Brennan, a Macquarie Capital portfolio company, is buying Renn: the integration plan is the open question.
-   Call: Call the Macquarie Capital deal team covering Brennan: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1hwa0gzUE4yNkp1WlFDRi1JdjB4Y0J4eEg4bEZKVmFya25iWDlpQUNVamJhQnNhNklVODBaeG9kbzBSZERFQkVlT1M1M1M5TloyUEVnQ2llakFjMlZlZW1YSDJYN0x4bTVSUVFIUFVMRU96cUhsMzhhVGtNN0NlaEtBRF82WkJ5ZmlpZE1mSHA1dGVfN09lcFBNZ2hVSFV2XzRvOUxyRERlajN3Ym5kUzdKZGlmV1pZZkE?oc=5
-
-6. [WARM 44] ByteDance’s Wu Yonghui reportedly resigns weeks after CEO takes over AI division
-   KKR · Superpower Daily · 26 Dec
-   Why: ByteDance, a KKR portfolio company, is buying ByteDance Wu Yonghui in Asia: the integration plan is the open question.
+2. [WARM 62] Doubao: ByteDance's Recently Acquires Domestic Computing Power Not Used for Seedance Inference
+   KKR · AASTOCKS.com · 31 Dec
+   Why: ByteDance, a KKR portfolio company, is buying ByteDance Recently in Asia: the integration plan is the open question.
    Call: Call the KKR deal team covering ByteDance: stack consolidation, data migration and product overlap.
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxNengwZWxmXzlVRjNjNFZycVcwX1ZWaXF0cWNCV1lHTlhQSVdoUnA5ZlNyZjdHNVZZYUlfUEphbFBCZ2Z0R3VYMWlBTWlqUS1UQTZwa1hNRFV6YmczbGZMWm1xN21FVV9kNXpidkIwb2d2bVNrVi1Fc1dpVVRfdmctdEpVOFB4RWFvWWtfMGdwTHlCTGhqM2tzQ3daSXpNVVN0d0djNTI1S1lXX0E4Rzh1U0VKME0?oc=5
+   https://news.google.com/rss/articles/CBMihgFBVV95cUxPZkVZZlJKQ05QNEQwNGo3bmtyNmRUdExPcy1aVW9tbXFud2xZSG5OY3lDTkhmQ0VCMGl3aUo2NUI3YnlOMW1CQVdpem8tRzQ1TjJaakxJcV9lX2FoMFdJUHY2ZkpWWm1lT3RjMF9NOHAteDdBVjhUQXFXT3N5UzBYRmsySVZwdw?oc=5
+
+3. [WARM 53] Warburg Pincus explores sale of majority stake in Imperial Auto; eyes $1 billion-plus valuation
+   Warburg Pincus · Moneycontrol.com · 31 Dec · 2 outlets
+   Why: Warburg Pincus is preparing to sell Imperial Auto ($1 billion): sell-side tech VDD gets scoped before banks are picked.
+   Call: Call the Warburg Pincus portfolio team this week and pitch the sell-side tech VDD.
+   https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNncyWWgyclNnTlNFVXFHbkd6djN6S01nalNwTFNjTDh6YlF5MndUNFhTSk9xcVVPQmQ4R3ZSYUt0NXVpYXluZkIwRnZ5eFZNMjlBTjZGbkVVQmFFMmtUUF9EdE1MX0tva2ZnNlFCTzgtQmZtREdnR1M3V1VZV3R2T3Jsd2JOQXFQNjAtWHA4MldQUTJvLXZZdXAzZmgzdGdldXlKMnRGbUl1SVpwWjNQa1o3azd6M0plc1drY0hnbGNCMXZYeDZhaTkxcGdhNzBGb3JCQmo0TEZMN3dsVGduMm5SMmnSAeoBQVVfeXFMUEhtREF5UnIycDBYcVR4X1ItNUZPb1BnM2tOcHczR25SeV9JZU83RTJFalhwRWh1WHFrOF9TM3NUMmtqc01mbDJJNmxWazlhNGhwMEJ1RWphelFXY1ZBV3dxVEh4ajBmZndLUUNvQU05SGFaNktQV2E1WG51a2I0TkVsMEprQi0zbGZiYS1XRUpIQTBsRl9fZDhZUGJWYzhvUjh2ZWxnTDY5VzlHcThnOE1IUUU2Y2Z2Sk15T0o5Tm5UcDNIVzk1UUM1YW5DSmhucm1LNlBqS19vYV81Q000cXV2Z1hzOXVuU2VR?oc=5
+
+4. [WARM 53] Asia Real Estate Tracker (31-Dec-2026): TPG Angelo Gordon sells Seoul hotel and retail for $53M.
+   TPG · Smartkarma · 31 Dec
+   Why: TPG has agreed to sell Tracker Angelo Gordon in North Asia ($53M): VDD is spent; the buyer owns integration and TPG has proceeds to redeploy.
+   Call: Two calls: the buyer’s deal team on integration, and the TPG team on what the proceeds go into next.
+   https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMWhfbkNkcVhtTVJHeUZjVnppSDJNR3d1Z1ZSS2pVSlFaSUtQTUpUb1BGOWJ2X2JhTng1VGFNV2I0R3RvY2dydC04X2steTg5VVFzbl9HWFo2WGhhWEppOU84SFdHVkdYRU9LbkR0MEtubWJ4QXhrSi03aU82U0FmY2lIYVJRM1o0UkFudmdlQkpjUjJIeHFWTnZDVkVvSWxTcjNRc3JmOGIxUWtEemcxOTVlTlZsd1ZJZ2dUR1FhZ3NiZDhsRmUwQ1ZLR1c3SkdpUkVNMkU1V3FzdTBaSDlrRl9kN09HSGdOSmJfLUw3TQ?oc=5
+
+5. [WARM 52] Race for Baazar Kolkata’s parent: TPG Capital enters exclusive talks for majority stake buy at Rs 4,700-crore valuation
+   TPG · Moneycontrol.com · 28 Dec
+   Why: TPG is in a live process for Baazar Kolkata in India or ANZ: bids are moving and the diligence window is open.
+   Call: Call the TPG India or ANZ deal team now: confirmatory tech DD, and a red-flag view on the stack if they are not yet in exclusivity.
+   https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcHJnNGlLVlFDemdoWWY0TzI0QUFZeENKd2VDallrVXNSUlRoY004akVickp2T1JzX1ltVlMyQkIwdnJva3dTLVBHN0ZmVFg1TXdKVFF6LWhHNnpQU1VHR3pNWHRGTmd3QVVHUkNsYW53aUhFMGY0ZGhBUVJjUnZuT3IzZWpPYkFDVGlTQXo2ajB2YzkxamRVVUY0TTBQMlpFeFBQZlNEbm9oOWVVMVhqUGExRk01LTZSTkFVdFhzU1NPM2hEdnVpeXYxaHk4Y2NkRXVRQTd1Y2JUWFRZa3RibW4tcG1ocTV3NEFlekZzTkFVRGNTdUE0ZDZvQWk2RFZwQS1tTU41ME1RbDA?oc=5
 
 Full page: https://jw0ngo.github.io/ssg-newstracker/brief/

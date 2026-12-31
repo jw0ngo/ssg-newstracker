@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T23:36:32Z",
+ "at": "2026-12-31T23:36:41Z",
  "from": "2020-06",
  "to": "2026-12",
  "months": [
@@ -83,9 +83,9 @@
   "2026-11",
   "2026-12"
  ],
- "archived": 18553,
- "candidates": 359,
- "fromSignals": 34,
+ "archived": 18622,
+ "candidates": 360,
+ "fromSignals": 35,
  "boltons": [
   {
    "n": 1,
@@ -1104,6 +1104,18 @@
   },
   {
    "n": 1,
+   "date": "2026-05-01",
+   "month": "2026-05",
+   "firm": "warburg-pincus",
+   "portco": "epassi-group",
+   "buyer": "Epassi Group",
+   "title": "ePassi Acquires Alleo",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaWFpX3Z1NzBqVy13TFJ4UkNySm1hUnlSY2p2Y2w3VGllLXJoVTNWWFo3cU5Gay1PNVZneHpCZEJMUzBhbU41cHJvNldRM3NwWmFIZlR6OTJXb2xZeTR2V0p2UE1kLWtsTzMyZVB4U1RrTmg1Unh5WmgxMEU2alJObXZhYmJWajBoOXJnU2dQYmIteXNWOUNucDlrcXJ1QUVfU2cyZEdVWVdZeGxRd255bThQOGlpOGlSQXdRWTdXMGVKWjU0N1lB?oc=5",
+   "publisher": "Tracxn",
+   "stage": "signed"
+  },
+  {
+   "n": 1,
    "date": "2026-04-30",
    "month": "2026-04",
    "firm": "partners-group",
@@ -1403,6 +1415,19 @@
    "title": "Houlihan Lokey advises Perficient, a portfolio company of EQT, on its acquisition of Kelley Austin",
    "url": "https://hl.com/about-us/transactions/perficient-eqt-kelley-austin/",
    "publisher": "Houlihan Lokey",
+   "stage": "signed",
+   "fromSignal": true
+  },
+  {
+   "n": 1,
+   "date": "2025-09-29",
+   "month": "2025-09",
+   "firm": "ta-associates",
+   "portco": "vee-healthtek",
+   "buyer": "Vee Healthtek",
+   "title": "Vee Healthtek Acquires Precision Practice Management",
+   "url": "https://www.privsource.com/acquisitions/deal/vee-healthtek-acquires-precision-practice-management-ane_9zSbmz",
+   "publisher": "Privsource",
    "stage": "signed",
    "fromSignal": true
   },
