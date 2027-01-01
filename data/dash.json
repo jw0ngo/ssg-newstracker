@@ -1,7 +1,7 @@
 {
- "at": "2026-12-31T23:36:41Z",
+ "at": "2027-01-01T23:36:37Z",
  "from": "2020-06",
- "to": "2026-12",
+ "to": "2027-01",
  "months": [
   "2020-06",
   "2020-07",
@@ -81,12 +81,25 @@
   "2026-09",
   "2026-10",
   "2026-11",
-  "2026-12"
+  "2026-12",
+  "2027-01"
  ],
- "archived": 18622,
- "candidates": 360,
+ "archived": 18697,
+ "candidates": 363,
  "fromSignals": 35,
  "boltons": [
+  {
+   "n": 1,
+   "date": "2026-12-31",
+   "month": "2026-12",
+   "firm": "kkr",
+   "portco": "bytedance",
+   "buyer": "ByteDance",
+   "title": "Doubao: ByteDance's Recently Acquires Domestic Computing Power Not Used for Seedance Inference",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZkVZZlJKQ05QNEQwNGo3bmtyNmRUdExPcy1aVW9tbXFud2xZSG5OY3lDTkhmQ0VCMGl3aUo2NUI3YnlOMW1CQVdpem8tRzQ1TjJaakxJcV9lX2FoMFdJUHY2ZkpWWm1lT3RjMF9NOHAteDdBVjhUQXFXT3N5UzBYRmsySVZwdw?oc=5",
+   "publisher": "AASTOCKS.com",
+   "stage": "signed"
+  },
   {
    "n": 1,
    "date": "2026-12-19",
@@ -1419,7 +1432,7 @@
    "fromSignal": true
   },
   {
-   "n": 1,
+   "n": 3,
    "date": "2025-09-29",
    "month": "2025-09",
    "firm": "ta-associates",
